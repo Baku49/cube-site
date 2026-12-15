@@ -37,16 +37,17 @@ const EX_ORD = ["融合","シンクロ","エクシーズ","リンク"];
 
 let DATA = null, view = "img", query = "";
 
-function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function brz(s){ return esc(s).replace(/\n/g,"<br>"); }
 function kanaN(s){
   return (s||"").toLowerCase().replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0)-0x60));
 }
 function card(name){ return DATA.cards[name] || {name:name, ruby:"", types:[], text:""}; }
 function disp(name){ const c = card(name); return c.name || name; }
-function imgSrc(c){ return c.cid && c.img ? "../assets/ygo/"+c.cid+".jpg" : ""; }
+function imgSrc(c){ return c.cid && c.img ? "../assets/ygo/"+c.cid+"."+(c.imageExt||"jpg") : ""; }
 function blankHtml(name, cls){
-  return '<div class="cl-blank '+(cls||"")+'"><span>'+esc(disp(name))+'</span><span class="cl-blank-sub">未発売</span></div>';
+  const label = card(name).unreleased ? "未発売・画像なし" : "画像なし";
+  return '<div class="cl-blank '+(cls||"")+'"><span>'+esc(disp(name))+'</span><span class="cl-blank-sub">'+label+'</span></div>';
 }
 
 function typeOrd(u){
@@ -92,7 +93,7 @@ function render(){
     if(!vis.length) return;
     shown += vis.reduce((a,u)=>a+u.count,0);
     const secEl = document.createElement("section");
-    secEl.innerHTML = '<h2 class="g-section-title">'+sec[1]+' <span class="cl-seccount">'+vis.reduce((a,u)=>a+u.count,0)+'枚</span></h2>';
+    secEl.innerHTML = '<h2 class="g-section-title">'+sec[1]+' <span class="cl-seccount">'+vis.reduce((a,u)=>a+u.count,0)+'枠</span></h2>';
     const wrap = document.createElement("div");
     wrap.className = view==="img" ? "cl-grid" : "cl-names";
     vis.forEach(function(u){
@@ -136,7 +137,7 @@ function render(){
     root.appendChild(secEl);
   });
   document.getElementById("cl-empty").classList.toggle("hidden", shown>0);
-  document.getElementById("cl-count").textContent = query ? (shown+" / "+total+"枚") : (total+"枚");
+  document.getElementById("cl-count").textContent = query ? (shown+" / "+total+"枠") : (total+"枠");
 }
 
 function lvLine(c){
@@ -166,11 +167,11 @@ function cardBlock(name, idx, total){
     info += '<div class="cl-ovnote">このカードには<strong>代替テキスト</strong>が適用される。本来のテキストの代わりに以下のテキストを用いる。</div>';
     info += '<div class="cl-text">'+brz(alt)+'</div>';
     if(c.text) info += '<details class="cl-orig"><summary>現在の公式テキストを表示</summary><div class="cl-text">'+brz(c.text)+'</div></details>';
-  } else if(c.unreleased){
-    info += '<div class="cl-text" style="color:var(--muted)">未発売カード（公式データベース未収録のため、データは未登録）</div>';
   } else {
     info += '<div class="cl-text">'+brz(c.text||"(テキストなし)")+'</div>';
   }
+  if(c.unreleased) info += '<div class="cl-metainfo">未発売カード。公開済みのカード情報を掲載しています。</div>';
+  if(c.sourceUrl) info += '<div class="cl-metainfo"><a href="'+esc(c.sourceUrl)+'" target="_blank" rel="noopener noreferrer">カード情報の出典</a></div>';
   const img = imgSrc(c)
     ? '<div class="cl-detail-imgs"><img src="'+imgSrc(c)+'" alt="'+esc(disp(name))+'"></div>'
     : '<div class="cl-detail-imgs">'+blankHtml(name, "cl-blank-lg")+'</div>';
@@ -198,8 +199,9 @@ document.addEventListener("DOMContentLoaded", function(){
     DATA = d;
     const nUnits = d.units.length, nCards = Object.keys(d.cards).length;
     const nTotal = d.units.reduce((a,u)=>a+u.count,0);
+    const nPhysical = d.units.reduce((a,u)=>a+u.count*u.names.length,0);
     document.getElementById("cl-meta").textContent =
-      "最終更新日: "+(d.updated||"")+" ｜ 全"+nTotal+"枚(ユニット"+nUnits+"種・カード"+nCards+"種) ｜ カードをクリックで詳細表示";
+      "最終更新日: "+(d.updated||"")+" ｜ 全"+nTotal+"枠（セット展開後"+nPhysical+"枚／ユニット"+nUnits+"種・カード"+nCards+"種） ｜ カードをクリックで詳細表示";
     render();
   }).catch(function(e){
     document.getElementById("cl-meta").textContent = "データの読み込みに失敗しました";

@@ -305,13 +305,13 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem
 </header>
 <main class="cl-main">
 <h1 class="page">オールイン パックシミュレーター</h1>
-<div class="updated">カードリスト(全1000枚)からランダムに16枚を取り出したパックを表示します。カードをクリックで詳細表示。</div>
+<div class="updated" id="pk-meta">読み込み中…</div>
 
 <div class="cl-btnrow" style="margin:0 0 1.2rem">
   <button id="pk-reroll" class="btn" style="cursor:pointer;font-family:inherit;background:none">↻ 再開封</button>
 </div>
 
-<h2 class="g-section-title">パック <span class="cl-seccount">16枚</span></h2>
+<h2 class="g-section-title">パック <span class="cl-seccount">16枠</span></h2>
 <div id="pk-pack" class="cl-grid"></div>
 </main>
 
@@ -327,13 +327,14 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem
 (function(){
 let DATA = null;
 
-function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function brz(s){ return esc(s).replace(/\n/g,"<br>"); }
 function card(name){ return DATA.cards[name] || {name:name, ruby:"", types:[], text:""}; }
 function disp(name){ const c = card(name); return c.name || name; }
-function imgSrc(c){ return c.cid && c.img ? "../assets/ygo/"+c.cid+".jpg" : ""; }
+function imgSrc(c){ return c.cid && c.img ? "../assets/ygo/"+c.cid+"."+(c.imageExt||"jpg") : ""; }
 function blankHtml(name, cls){
-  return '<div class="cl-blank '+(cls||"")+'"><span>'+esc(disp(name))+'</span><span class="cl-blank-sub">未発売</span></div>';
+  const label = card(name).unreleased ? "未発売・画像なし" : "画像なし";
+  return '<div class="cl-blank '+(cls||"")+'"><span>'+esc(disp(name))+'</span><span class="cl-blank-sub">'+label+'</span></div>';
 }
 function lvLine(c){
   const parts = [];
@@ -362,11 +363,11 @@ function cardBlock(name, idx, total){
     info += '<div class="cl-ovnote">このカードには<strong>代替テキスト</strong>が適用される。本来のテキストの代わりに以下のテキストを用いる。</div>';
     info += '<div class="cl-text">'+brz(alt)+'</div>';
     if(c.text) info += '<details class="cl-orig"><summary>現在の公式テキストを表示</summary><div class="cl-text">'+brz(c.text)+'</div></details>';
-  } else if(c.unreleased){
-    info += '<div class="cl-text" style="color:var(--muted)">未発売カード（公式データベース未収録のため、データは未登録）</div>';
   } else {
     info += '<div class="cl-text">'+brz(c.text||"(テキストなし)")+'</div>';
   }
+  if(c.unreleased) info += '<div class="cl-metainfo">未発売カード。公開済みのカード情報を掲載しています。</div>';
+  if(c.sourceUrl) info += '<div class="cl-metainfo"><a href="'+esc(c.sourceUrl)+'" target="_blank" rel="noopener noreferrer">カード情報の出典</a></div>';
   const img = imgSrc(c)
     ? '<div class="cl-detail-imgs"><img src="'+imgSrc(c)+'" alt="'+esc(disp(name))+'"></div>'
     : '<div class="cl-detail-imgs">'+blankHtml(name, "cl-blank-lg")+'</div>';
@@ -420,7 +421,7 @@ function unitEl(u){
   return el;
 }
 function reroll(){
-  // 1000枚の実物カード(ワイルドは1枚扱い)に展開してから16枚引く
+  // 同名の採用数を保ち、ワイルドは1枠として16枠を抽選する
   const pool = [];
   DATA.units.forEach(u => { for(let i=0;i<(u.count||1);i++) pool.push(u); });
   const root = document.getElementById("pk-pack");
@@ -435,6 +436,8 @@ document.addEventListener("DOMContentLoaded", function(){
   document.getElementById("pk-reroll").addEventListener("click", reroll);
   fetch("data/cards.json?v="+Date.now()).then(r=>r.json()).then(function(d){
     DATA = d;
+    const total = d.units.reduce((n,u)=>n+u.count,0);
+    document.getElementById("pk-meta").textContent = "カードリスト（全"+total+"枠）からランダムに16枠を取り出したパックを表示します。ワイルドカードは1枠として抽選します。カードをクリックで詳細表示。";
     reroll();
   }).catch(function(e){
     document.getElementById("pk-pack").innerHTML = "<p>データの読み込みに失敗しました</p>";
@@ -444,7 +447,7 @@ document.addEventListener("DOMContentLoaded", function(){
 </script>
 
 <footer class="site">
-  最終更新日: 2026年10月29日<br>
+  最終更新日: 2026年12月15日<br>
   本サイトはファンコンテンツです。各カードゲームの名称・カード情報はそれぞれの権利者に帰属します。
 </footer>
 </body>

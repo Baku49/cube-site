@@ -49,7 +49,7 @@ CUBES = [
     {
         "slug": "dm-powdra",
         "name": "デュエマパワドラ",
-        "tags": ["デュエル・マスターズ", "殿堂ゼロ", "3〜6人"],
+        "tags": ["デュエル・マスターズ", "殿堂ゼロ", "3〜8人"],
         "desc": "殿堂ゼロルールで遊ぶ、デュエル・マスターズのパワードキューブドラフト。",
         "cardlist_url": None,
         "cardlist_label": None,
@@ -64,7 +64,7 @@ CUBES = [
         "glossary_style": "dm",
         "cards_app": True,
         "pack": "ready",
-        "pack_size": 20,
+        "pack_size": 22,
     },
     {
         "slug": "all-in",

@@ -42,20 +42,28 @@ function secOf(row){
 }
 let DATA = null, UNITS = [], view = "img", query = "";
 
-function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;"); }
+function esc(s){ return (s||"").replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/>/g,"&gt;").replace(/"/g,"&quot;"); }
 function brz(s){ return esc(s).replace(/\n/g,"<br>"); }
 function kanaN(s){
   return (s||"").toLowerCase().replace(/[ァ-ヶ]/g, ch => String.fromCharCode(ch.charCodeAt(0)-0x60));
 }
 function card(name){ return DATA.cards[name] || null; }
-function imgSrc(name){ const c = card(name); return c && c.img && c.id ? "../assets/dm/"+(c.imgId||c.id)+".jpg" : ""; }
-function blankHtml(name){
-  return '<div class="cl-blank"><span>'+esc(name)+'</span><span class="cl-blank-sub">画像なし</span></div>';
+function setMembers(name, c){ return c.compositeSet ? c.set : [name].concat(c.set); }
+function imgSrc(name){ const c = card(name); return c && c.img ? (c.imageUrl || (c.id ? "../assets/dm/"+(c.imgId||c.id)+".jpg" : "")) : ""; }
+function backImgSrc(c){ return c && c.img2 ? (c.imageBackUrl || (c.id ? "../assets/dm/"+(c.imgId||c.id)+"b.jpg" : "")) : ""; }
+function extraImagesHtml(c, name){
+  if(!c || !c.img) return "";
+  const urls = c.imageUrls && c.imageUrls.length ? c.imageUrls.slice(1) : [backImgSrc(c)].filter(Boolean);
+  return urls.map((src,i)=>'<img src="'+esc(src)+'" alt="'+esc(name)+' '+(i+2)+'面目">').join("");
+}
+function blankHtml(name, cls){
+  const label = (card(name)||{}).unreleased ? "未発売・画像なし" : "画像なし";
+  return '<div class="cl-blank '+(cls||"")+'"><span>'+esc(name)+'</span><span class="cl-blank-sub">'+label+'</span></div>';
 }
 function matches(u){
   if(!query) return true;
   const c = card(u.name);
-  return kanaN(u.name+" "+(c?c.offName:"")).includes(query);
+  return kanaN([u.name, c?c.offName:""].concat(c&&c.set?c.set:[]).join(" ")).includes(query);
 }
 
 function render(){
@@ -70,7 +78,7 @@ function render(){
     if(!vis.length) return;
     shown += vis.reduce((a,u)=>a+u.count,0);
     const secEl = document.createElement("section");
-    secEl.innerHTML = '<h2 class="g-section-title">'+sec[1]+' <span class="cl-seccount">'+vis.reduce((a,u)=>a+u.count,0)+'枚</span></h2>';
+    secEl.innerHTML = '<h2 class="g-section-title">'+sec[1]+' <span class="cl-seccount">'+vis.reduce((a,u)=>a+u.count,0)+'枠</span></h2>';
     const wrap = document.createElement("div");
     wrap.className = view==="img" ? "cl-grid" : "cl-names";
     vis.forEach(function(u){
@@ -79,12 +87,13 @@ function render(){
         const c = card(u.name);
         if(c && c.set){
           el.className = "cl-card cl-set";
-          const all = [u.name].concat(c.set);
+          const all = setMembers(u.name, c);
           el.innerHTML = '<div class="cl-set-stack">'+all.map(function(n,i){
               const s = imgSrc(n);
-              return s ? '<img loading="lazy" class="cl-set-img cl-si'+i+' cl-sn'+all.length+'" src="'+s+'" alt="'+esc(n)+'">' : '';
+              const cls = 'cl-set-img cl-si'+i+' cl-sn'+all.length;
+              return s ? '<img loading="lazy" class="'+cls+'" src="'+esc(s)+'" alt="'+esc(n)+'">' : blankHtml(n, cls);
             }).join('')+'</div>' +
-            '<span class="cl-wtag">セット</span>' +
+            '<span class="cl-wtag">'+all.length+'枚セット</span>' +
             (u.count>1 ? '<span class="cl-badge">×'+u.count+'</span>' : "");
         } else {
           el.className = "cl-card";
@@ -104,7 +113,7 @@ function render(){
     root.appendChild(secEl);
   });
   document.getElementById("cl-empty").classList.toggle("hidden", shown>0);
-  document.getElementById("cl-count").textContent = query ? (shown+" / "+total+"枚") : (total+"枚("+UNITS.length+"種)");
+  document.getElementById("cl-count").textContent = query ? (shown+" / "+total+"枠") : (total+"枠("+UNITS.length+"種)");
 }
 
 const FACE_FIELDS = [["文明","文明"],["カードの種類","カードの種類"],["コスト","コスト"],["パワー","パワー"],["マナ","マナ"],["種族","種族"],["レアリティ","レアリティ"]];
@@ -128,19 +137,20 @@ function detailHtml(name, count){
   let h = '<div class="cl-detail">';
   h += '<div class="cl-detail-imgs">'+(imgSrc(name)
     ? '<img src="'+imgSrc(name)+'" alt="'+esc(name)+'">'
-    : '<div class="cl-blank cl-blank-lg"><span>'+esc(name)+'</span></div>')+
-    (c && c.img2 ? '<img src="../assets/dm/'+esc(c.imgId||c.id)+'b.jpg" alt="'+esc(name)+' 裏面">' : '')+'</div>';
+    : blankHtml(name, "cl-blank-lg"))+
+    extraImagesHtml(c, name)+'</div>';
   h += '<div class="cl-detail-info">';
   if(!c){
     h += '<div class="cl-cardname">'+esc(name)+'</div><div class="cl-text" style="color:var(--muted)">データ未取得</div>';
   } else {
-    const faceNames = (c.offName||name).split("/").map(s=>s.trim());
+    const faceNames = c.faceNames || c.officialFaceNames || (c.offName||name).split(/[／/]/).map(s=>s.trim());
     c.faces.forEach(function(f,i){
       if(i>0) h += '<hr class="cl-hr">';
       h += faceHtml(f, c.faces.length>1 ? (faceNames[i]||"") : (c.offName||name));
     });
     h += '<div class="cl-metainfo">'+(c.orig ? 'ゲームオリジナルカード' : c.unreleased ? 'カード版未発売' : '公式DB: '+esc(c.id))+
-      (count>1 ? ' ｜ キューブに'+count+'枚' : '')+'</div>';
+      (count>1 ? ' ｜ キューブに'+count+'枠' : '')+'</div>';
+    if(c.sourceUrl) h += '<div class="cl-metainfo"><a href="'+esc(c.sourceUrl)+'" target="_blank" rel="noopener noreferrer">カード情報の出典</a></div>';
   }
   h += '</div></div>';
   return h;
@@ -150,7 +160,9 @@ function openModal(u){
   const box = document.getElementById("cl-modal-content");
   let h = detailHtml(u.name, u.count);
   if(c && c.set){
-    h += '<div class="cl-set-no" style="margin-top:1.2rem">セット内容（'+c.set.length+'枚）</div>';
+    h += '<div class="cl-set-no" style="margin-top:1.2rem">'+(c.compositeSet
+      ? '1ドラフト枠から受け取る構成カード：'+c.set.length+'枚セット（上記は合体後の情報）'
+      : 'このカードと合わせて'+(c.set.length+1)+'枚セット（追加の'+c.set.length+'枚）')+'</div>';
     c.set.forEach(function(n,i){
       if(i>0) h += '<hr class="cl-hr">';
       h += detailHtml(n, 1);
@@ -200,7 +212,7 @@ document.addEventListener("DOMContentLoaded", function(){
     UNITS.sort((a,b)=> cmp(ck(a),ck(b)) || cmp(a.type,b.type) || cmp(a.cost,b.cost) || cmp(a.name,b.name));
     const total = d.rows.length;
     document.getElementById("cl-meta").textContent =
-      "最終更新日: "+(d.updated||"")+" ｜ 全"+total+"枚("+UNITS.length+"種) ｜ カードをクリックで詳細表示 ｜ データ・画像はデュエル・マスターズ公式カードデータベースより";
+      "最終更新日: "+(d.updated||"")+" ｜ 全"+total+"枠("+UNITS.length+"種) ｜ セットは1枠として集計 ｜ カードをクリックで詳細表示 ｜ 情報：公式カードDB・デュエマWiki／画像：Cube Builderの選択版を優先（未登録カードは公式画像）";
     render();
   }).catch(function(e){
     document.getElementById("cl-meta").textContent = "データの読み込みに失敗しました";
