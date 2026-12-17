@@ -9244,34 +9244,6 @@
    "wgSrc": "MTG Wiki"
   },
   {
-   "set": "fdn",
-   "cn": "176",
-   "count": 1,
-   "cat": "Black",
-   "lang": "ja",
-   "name": "Liliana, Dreadhorde General",
-   "printed_name": "戦慄衆の将軍、リリアナ",
-   "mana_cost": "{4}{B}{B}",
-   "cmc": 6,
-   "type_line": "Legendary Planeswalker — Liliana",
-   "printed_type_line": "伝説のプレインズウォーカー — リリアナ",
-   "oracle_text": "Whenever a creature you control dies, draw a card.\n+1: Create a 2/2 black Zombie creature token.\n−4: Each player sacrifices two creatures of their choice.\n−9: Each opponent chooses a permanent they control of each permanent type and sacrifices the rest.",
-   "printed_text": "あなたがコントロールしているクリーチャー１体が死亡するたび、カード１枚を引く。\n+1：黒の２/２のゾンビ・クリーチャー・トークン１体を生成する。\n-4：各プレイヤーはそれぞれ、自分が選んだクリーチャー２体を生け贄に捧げる。\n-9：各対戦相手はそれぞれ、各パーマネント・タイプにつきそれぞれ、そのタイプであり自分がコントロールしているパーマネント１つを選び、残りを生け贄に捧げる。",
-   "flavor_text": null,
-   "power": null,
-   "toughness": null,
-   "loyalty": "6",
-   "defense": null,
-   "rarity": "mythic",
-   "set_name": "Foundations",
-   "artist": "Chris Rallis",
-   "layout": "normal",
-   "scryfall_uri": "https://scryfall.com/card/fdn/176/ja/%E6%88%A6%E6%85%84%E8%A1%86%E3%81%AE%E5%B0%86%E8%BB%8D%E3%80%81%E3%83%AA%E3%83%AA%E3%82%A2%E3%83%8A-(liliana-dreadhorde-general)?utm_source=api",
-   "img": "https://cards.scryfall.io/normal/front/7/7/77f604f6-7b7f-404c-811a-e177587afe57.jpg?1791687442",
-   "faces": null,
-   "ci": "B"
-  },
-  {
    "set": "ecc",
    "cn": "88",
    "count": 1,
@@ -11146,6 +11118,34 @@
    "faces": null,
    "ci": "B",
    "wg": true
+  },
+  {
+   "set": "nph",
+   "cn": "62",
+   "count": 1,
+   "cat": "Black",
+   "lang": "ja",
+   "name": "Glistening Oil",
+   "printed_name": "ぎらつく油",
+   "mana_cost": "{B}{B}",
+   "type_line": "Enchantment — Aura",
+   "printed_type_line": "エンチャント — オーラ",
+   "oracle_text": "Enchant creature\nEnchanted creature has infect.\nAt the beginning of your upkeep, put a -1/-1 counter on enchanted creature.\nWhen this Aura is put into a graveyard from the battlefield, return it to its owner's hand.",
+   "printed_text": "エンチャント（クリーチャー）\nエンチャントされているクリーチャーは感染を持つ。\nあなたのアップキープの開始時に、エンチャントされているクリーチャーの上に－１/－１カウンターを１個置く。\nぎらつく油が戦場からいずれかの墓地に置かれたとき、ぎらつく油をオーナーの手札に戻す。",
+   "flavor_text": null,
+   "power": null,
+   "toughness": null,
+   "loyalty": null,
+   "defense": null,
+   "cmc": 2,
+   "rarity": "rare",
+   "set_name": "New Phyrexia",
+   "artist": "Steven Belledin",
+   "layout": "normal",
+   "scryfall_uri": "https://scryfall.com/card/nph/62/ja/%E3%81%8E%E3%82%89%E3%81%A4%E3%81%8F%E6%B2%B9-(glistening-oil)?utm_source=api",
+   "img": "https://cards.scryfall.io/normal/front/8/e/8eeefa3f-c607-4b04-bad7-51acd24fef3a.jpg?1782992316",
+   "faces": null,
+   "ci": "B"
   },
   {
    "set": "mbs",
@@ -28733,5 +28733,5 @@
    "ci": ""
   }
  ],
- "revisionId": "r-001797471438-611104000-842070e5f8744e67-2900dc38c847"
+ "revisionId": "r-001797495145-809026000-7b0084ee7974da5a-a7b3d4992024"
 }

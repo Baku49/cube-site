@@ -2233,13 +2233,6 @@
   "cat": "Black"
  },
  {
-  "set": "fdn",
-  "cn": "176",
-  "name": "Liliana, Dreadhorde General",
-  "count": 1,
-  "cat": "Black"
- },
- {
   "set": "ecc",
   "cn": "88",
   "name": "Vraska, Betrayal's Sting",
@@ -2691,6 +2684,13 @@
   "set": "ice",
   "cn": "118",
   "name": "Dance of the Dead",
+  "count": 1,
+  "cat": "Black"
+ },
+ {
+  "set": "nph",
+  "cn": "62",
+  "name": "Glistening Oil",
   "count": 1,
   "cat": "Black"
  },
