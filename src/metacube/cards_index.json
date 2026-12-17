@@ -14,8 +14,8 @@
   "cat": "White"
  },
  {
-  "set": "ema",
-  "cn": "22",
+  "set": "ddo",
+  "cn": "20",
   "name": "Mother of Runes",
   "count": 1,
   "cat": "White"
@@ -31,13 +31,6 @@
   "set": "one",
   "cn": "427",
   "name": "Skrelv, Defector Mite",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "2x2",
-  "cn": "34",
-  "name": "Weathered Wayfarer",
   "count": 1,
   "cat": "White"
  },
@@ -77,13 +70,6 @@
   "cat": "White"
  },
  {
-  "set": "mma",
-  "cn": "14",
-  "name": "Ethersworn Canonist",
-  "count": 1,
-  "cat": "White"
- },
- {
   "set": "spm",
   "cn": "7",
   "name": "Flash Thompson, Spider-Fan",
@@ -98,23 +84,16 @@
   "cat": "White"
  },
  {
-  "set": "onc",
-  "cn": "73",
-  "name": "Grateful Apparition",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "eld",
-  "cn": "18",
-  "name": "Hushbringer",
-  "count": 1,
-  "cat": "White"
- },
- {
   "set": "neo",
   "cn": "367",
   "name": "Light-Paws, Emperor's Voice",
+  "count": 1,
+  "cat": "White"
+ },
+ {
+  "set": "mh3",
+  "cn": "35",
+  "name": "Metastatic Evangel",
   "count": 1,
   "cat": "White"
  },
@@ -253,7 +232,7 @@
  },
  {
   "set": "woe",
-  "cn": "39",
+  "cn": "329",
   "name": "Werefox Bodyguard",
   "count": 1,
   "cat": "White"
@@ -329,13 +308,6 @@
   "cat": "White"
  },
  {
-  "set": "fra",
-  "cn": "210",
-  "name": "Yuriko, Blade of the Mighty",
-  "count": 1,
-  "cat": "White"
- },
- {
   "set": "clb",
   "cn": "2",
   "name": "Abdel Adrian, Gorion's Ward",
@@ -357,13 +329,6 @@
   "cat": "White"
  },
  {
-  "set": "fdc",
-  "cn": "41",
-  "name": "Norn's Choirmaster",
-  "count": 1,
-  "cat": "White"
- },
- {
   "set": "ulst",
   "cn": "7",
   "name": "Rules Lawyer",
@@ -378,8 +343,8 @@
   "cat": "White"
  },
  {
-  "set": "pca",
-  "cn": "3",
+  "set": "rav",
+  "cn": "1",
   "name": "Auratouched Mage",
   "count": 1,
   "cat": "White"
@@ -388,13 +353,6 @@
   "set": "frc",
   "cn": "4",
   "name": "Dack Fayden, Helping Hand",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "afc",
-  "cn": "9",
-  "name": "Radiant Solar",
   "count": 1,
   "cat": "White"
  },
@@ -413,9 +371,9 @@
   "cat": "White"
  },
  {
-  "set": "neo",
-  "cn": "42",
-  "name": "The Wandering Emperor",
+  "set": "fra",
+  "cn": "195",
+  "name": "Ajani Resolute",
   "count": 1,
   "cat": "White"
  },
@@ -511,6 +469,13 @@
   "cat": "White"
  },
  {
+  "set": "cmr",
+  "cn": "3",
+  "name": "Akroma's Will",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "mmq",
   "cn": "44",
   "name": "Reverent Mantra",
@@ -518,8 +483,8 @@
   "cat": "White"
  },
  {
-  "set": "mh2",
-  "cn": "25",
+  "set": "soa",
+  "cn": "72",
   "name": "Prismatic Ending",
   "count": 1,
   "cat": "White"
@@ -532,23 +497,9 @@
   "cat": "White"
  },
  {
-  "set": "uds",
-  "cn": "9",
-  "name": "Flicker",
-  "count": 1,
-  "cat": "White"
- },
- {
   "set": "mh3",
   "cn": "49",
   "name": "Wrath of the Skies",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "spg",
-  "cn": "129",
-  "name": "Idyllic Tutor",
   "count": 1,
   "cat": "White"
  },
@@ -581,6 +532,13 @@
   "cat": "White"
  },
  {
+  "set": "snc",
+  "cn": "10",
+  "name": "Depopulate",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "pip",
   "cn": "354",
   "name": "Ravages of War",
@@ -595,6 +553,13 @@
   "cat": "White"
  },
  {
+  "set": "ecc",
+  "cn": "66",
+  "name": "Shatter the Sky",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "pmei",
   "cn": "2025-3",
   "name": "Wrath of God",
@@ -602,9 +567,23 @@
   "cat": "White"
  },
  {
+  "set": "khm",
+  "cn": "9",
+  "name": "Doomskar",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "blb",
   "cn": "34",
   "name": "Starfall Invocation",
+  "count": 1,
+  "cat": "White"
+ },
+ {
+  "set": "frc",
+  "cn": "36",
+  "name": "Sunfall",
   "count": 1,
   "cat": "White"
  },
@@ -623,9 +602,23 @@
   "cat": "White"
  },
  {
+  "set": "dsc",
+  "cn": "70",
+  "name": "Terminus",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "sta",
   "cn": "64",
   "name": "Approach of the Second Sun",
+  "count": 1,
+  "cat": "White"
+ },
+ {
+  "set": "cmm",
+  "cn": "60",
+  "name": "Sublime Exhalation",
   "count": 1,
   "cat": "White"
  },
@@ -647,6 +640,13 @@
   "set": "msh",
   "cn": "21",
   "name": "The Mind Stone",
+  "count": 1,
+  "cat": "White"
+ },
+ {
+  "set": "fdn",
+  "cn": "5",
+  "name": "Celestial Armor",
   "count": 1,
   "cat": "White"
  },
@@ -693,9 +693,23 @@
   "cat": "White"
  },
  {
+  "set": "plst",
+  "cn": "CMR-13",
+  "name": "Benevolent Blessing",
+  "count": 1,
+  "cat": "White"
+ },
+ {
   "set": "fic",
   "cn": "454",
   "name": "Brilliant Wings",
+  "count": 1,
+  "cat": "White"
+ },
+ {
+  "set": "mh3",
+  "cn": "22",
+  "name": "Dog Umbra",
   "count": 1,
   "cat": "White"
  },
@@ -721,8 +735,8 @@
   "cat": "White"
  },
  {
-  "set": "soc",
-  "cn": "175",
+  "set": "m12",
+  "cn": "35",
   "name": "Spirit Mantle",
   "count": 1,
   "cat": "White"
@@ -731,13 +745,6 @@
   "set": "neo",
   "cn": "40",
   "name": "Touch the Spirit Realm",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "tor",
-  "cn": "5",
-  "name": "Floating Shield",
   "count": 1,
   "cat": "White"
  },
@@ -752,13 +759,6 @@
   "set": "und",
   "cn": "9",
   "name": "Look at Me, I'm R&D",
-  "count": 1,
-  "cat": "White"
- },
- {
-  "set": "soc",
-  "cn": "157",
-  "name": "Monologue Tax",
   "count": 1,
   "cat": "White"
  },
@@ -784,9 +784,9 @@
   "cat": "White"
  },
  {
-  "set": "kld",
-  "cn": "8",
-  "name": "Captured by the Consulate",
+  "set": "fdc",
+  "cn": "14",
+  "name": "Angelic Destiny",
   "count": 1,
   "cat": "White"
  },
@@ -799,7 +799,7 @@
  },
  {
   "set": "tdc",
-  "cn": "16",
+  "cn": "56",
   "name": "Tempest Technique",
   "count": 1,
   "cat": "White"
@@ -812,16 +812,16 @@
   "cat": "White"
  },
  {
-  "set": "woc",
-  "cn": "70",
-  "name": "Mantle of the Ancients",
+  "set": "spm",
+  "cn": "24",
+  "name": "With Great Power . . .",
   "count": 1,
   "cat": "White"
  },
  {
-  "set": "m15",
-  "cn": "36",
-  "name": "Spectra Ward",
+  "set": "pip",
+  "cn": "165",
+  "name": "Mantle of the Ancients",
   "count": 1,
   "cat": "White"
  },
@@ -903,13 +903,6 @@
   "cat": "Blue"
  },
  {
-  "set": "unh",
-  "cn": "37",
-  "name": "Magical Hacker",
-  "count": 1,
-  "cat": "Blue"
- },
- {
   "set": "m12",
   "cn": "72",
   "name": "Phantasmal Image",
@@ -941,20 +934,6 @@
   "set": "thb",
   "cn": "73",
   "name": "Thassa's Oracle",
-  "count": 1,
-  "cat": "Blue"
- },
- {
-  "set": "eoc",
-  "cn": "80",
-  "name": "Thrummingbird",
-  "count": 1,
-  "cat": "Blue"
- },
- {
-  "set": "mh3",
-  "cn": "404",
-  "name": "Volatile Stormdrake",
   "count": 1,
   "cat": "Blue"
  },
@@ -1044,7 +1023,7 @@
  },
  {
   "set": "blb",
-  "cn": "79",
+  "cn": "308",
   "name": "Valley Floodcaller",
   "count": 1,
   "cat": "Blue"
@@ -1099,9 +1078,23 @@
   "cat": "Blue"
  },
  {
+  "set": "msh",
+  "cn": "62",
+  "name": "Kang the Conqueror",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
   "set": "spe",
   "cn": "7",
   "name": "Lyla, Holographic Assistant",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
+  "set": "vow",
+  "cn": "68",
+  "name": "Mirrorhall Mimic // Ghastly Mimicry",
   "count": 1,
   "cat": "Blue"
  },
@@ -1323,16 +1316,16 @@
   "cat": "Blue"
  },
  {
-  "set": "jmp",
-  "cn": "14",
-  "name": "Scholar of the Lost Trove",
+  "set": "bbd",
+  "cn": "134",
+  "name": "Tidespout Tyrant",
   "count": 1,
   "cat": "Blue"
  },
  {
-  "set": "bbd",
-  "cn": "134",
-  "name": "Tidespout Tyrant",
+  "set": "fra",
+  "cn": "212",
+  "name": "Chandra, Chill of Compliance",
   "count": 1,
   "cat": "Blue"
  },
@@ -1403,6 +1396,13 @@
   "set": "ons",
   "cn": "73",
   "name": "Chain of Vapor",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
+  "set": "mh3",
+  "cn": "54",
+  "name": "Consign to Memory",
   "count": 1,
   "cat": "Blue"
  },
@@ -1512,6 +1512,13 @@
   "cat": "Blue"
  },
  {
+  "set": "plst",
+  "cn": "VOW-87",
+  "name": "Wash Away",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
   "set": "ltr",
   "cn": "350",
   "name": "Borne Upon a Wind",
@@ -1543,13 +1550,6 @@
   "set": "tsr",
   "cn": "61",
   "name": "Delay",
-  "count": 1,
-  "cat": "Blue"
- },
- {
-  "set": "uma",
-  "cn": "51",
-  "name": "Disrupting Shoal",
   "count": 1,
   "cat": "Blue"
  },
@@ -1592,6 +1592,13 @@
   "set": "tsr",
   "cn": "87",
   "name": "Snapback",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
+  "set": "tsp",
+  "cn": "88",
+  "name": "Trickbind",
   "count": 1,
   "cat": "Blue"
  },
@@ -1652,13 +1659,6 @@
   "cat": "Blue"
  },
  {
-  "set": "hho",
-  "cn": "7†",
-  "name": "Gifts Given",
-  "count": 1,
-  "cat": "Blue"
- },
- {
   "set": "chk",
   "cn": "62",
   "name": "Gifts Ungiven",
@@ -1708,6 +1708,13 @@
   "cat": "Blue"
  },
  {
+  "set": "plst",
+  "cn": "M19-306",
+  "name": "Nexus of Fate",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
   "set": "nph",
   "cn": "35",
   "name": "Gitaxian Probe",
@@ -1715,23 +1722,9 @@
   "cat": "Blue"
  },
  {
-  "set": "hop",
-  "cn": "9",
-  "name": "Fabricate",
-  "count": 1,
-  "cat": "Blue"
- },
- {
-  "set": "stx",
-  "cn": "54",
-  "name": "Solve the Equation",
-  "count": 1,
-  "cat": "Blue"
- },
- {
-  "set": "soa",
-  "cn": "89",
-  "name": "Stock Up",
+  "set": "soc",
+  "cn": "19",
+  "name": "Expansion Algorithm",
   "count": 1,
   "cat": "Blue"
  },
@@ -1792,13 +1785,6 @@
   "cat": "Blue"
  },
  {
-  "set": "usg",
-  "cn": "103",
-  "name": "Time Spiral",
-  "count": 1,
-  "cat": "Blue"
- },
- {
   "set": "mh2",
   "cn": "270",
   "name": "Upheaval",
@@ -1806,8 +1792,22 @@
   "cat": "Blue"
  },
  {
+  "set": "tsr",
+  "cn": "98",
+  "name": "Walk the Aeons",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
+  "set": "cmb2",
+  "cn": "31",
+  "name": "Time Sidewalk",
+  "count": 1,
+  "cat": "Blue"
+ },
+ {
   "set": "nec",
-  "cn": "13",
+  "cn": "49",
   "name": "Imposter Mech",
   "count": 1,
   "cat": "Blue"
@@ -1855,15 +1855,15 @@
   "cat": "Blue"
  },
  {
-  "set": "csp",
-  "cn": "31",
-  "name": "Counterbalance",
+  "set": "mh3",
+  "cn": "51",
+  "name": "Amphibian Downpour",
   "count": 1,
   "cat": "Blue"
  },
  {
-  "set": "rvr",
-  "cn": "39",
+  "set": "wot",
+  "cn": "16",
   "name": "Copy Enchantment",
   "count": 1,
   "cat": "Blue"
@@ -1918,9 +1918,9 @@
   "cat": "Blue"
  },
  {
-  "set": "exo",
-  "cn": "40",
-  "name": "Mind Over Matter",
+  "set": "uds",
+  "cn": "50",
+  "name": "Treachery",
   "count": 1,
   "cat": "Blue"
  },
@@ -1988,8 +1988,8 @@
   "cat": "Black"
  },
  {
-  "set": "spg",
-  "cn": "134",
+  "set": "shm",
+  "cn": "66",
   "name": "Faerie Macabre",
   "count": 1,
   "cat": "Black"
@@ -1998,13 +1998,6 @@
   "set": "cmr",
   "cn": "141",
   "name": "Opposition Agent",
-  "count": 1,
-  "cat": "Black"
- },
- {
-  "set": "fra",
-  "cn": "342",
-  "name": "Sanctum Lurker",
   "count": 1,
   "cat": "Black"
  },
@@ -2047,6 +2040,13 @@
   "set": "sos",
   "cn": "80",
   "name": "Emeritus of Woe // Demonic Tutor",
+  "count": 1,
+  "cat": "Black"
+ },
+ {
+  "set": "plst",
+  "cn": "MBS-42",
+  "name": "Flesh-Eater Imp",
   "count": 1,
   "cat": "Black"
  },
@@ -2198,6 +2198,20 @@
   "cat": "Black"
  },
  {
+  "set": "dmu",
+  "cn": "97",
+  "name": "Liliana of the Veil",
+  "count": 1,
+  "cat": "Black"
+ },
+ {
+  "set": "2x2",
+  "cn": "81",
+  "name": "Liliana, the Last Hope",
+  "count": 1,
+  "cat": "Black"
+ },
+ {
   "set": "sos",
   "cn": "97",
   "name": "Ral Zarek, Guest Lecturer",
@@ -2317,8 +2331,8 @@
   "cat": "Black"
  },
  {
-  "set": "otp",
-  "cn": "19",
+  "set": "nph",
+  "cn": "74",
   "name": "Surgical Extraction",
   "count": 1,
   "cat": "Black"
@@ -2383,6 +2397,13 @@
   "set": "blc",
   "cn": "113",
   "name": "Saw in Half",
+  "count": 1,
+  "cat": "Black"
+ },
+ {
+  "set": "one",
+  "cn": "116",
+  "name": "Vraska's Fall",
   "count": 1,
   "cat": "Black"
  },
@@ -2541,16 +2562,9 @@
   "cat": "Black"
  },
  {
-  "set": "m21",
-  "cn": "103",
-  "name": "Grim Tutor",
-  "count": 1,
-  "cat": "Black"
- },
- {
-  "set": "nph",
-  "cn": "71",
-  "name": "Praetor's Grasp",
+  "set": "one",
+  "cn": "97",
+  "name": "Infectious Inquiry",
   "count": 1,
   "cat": "Black"
  },
@@ -2604,9 +2618,9 @@
   "cat": "Black"
  },
  {
-  "set": "sta",
-  "cn": "97",
-  "name": "Tendrils of Agony",
+  "set": "plst",
+  "cn": "MMQ-168",
+  "name": "Unmask",
   "count": 1,
   "cat": "Black"
  },
@@ -2625,8 +2639,8 @@
   "cat": "Black"
  },
  {
-  "set": "cmm",
-  "cn": "160",
+  "set": "dom",
+  "cn": "93",
   "name": "Final Parting",
   "count": 1,
   "cat": "Black"
@@ -2635,13 +2649,6 @@
   "set": "cmd",
   "cn": "88",
   "name": "Living Death",
-  "count": 1,
-  "cat": "Black"
- },
- {
-  "set": "m21",
-  "cn": "117",
-  "name": "Peer into the Abyss",
   "count": 1,
   "cat": "Black"
  },
@@ -2667,8 +2674,8 @@
   "cat": "Black"
  },
  {
-  "set": "5ed",
-  "cn": "140",
+  "set": "ema",
+  "cn": "78",
   "name": "Animate Dead",
   "count": 1,
   "cat": "Black"
@@ -2684,13 +2691,6 @@
   "set": "ice",
   "cn": "118",
   "name": "Dance of the Dead",
-  "count": 1,
-  "cat": "Black"
- },
- {
-  "set": "nph",
-  "cn": "62",
-  "name": "Glistening Oil",
   "count": 1,
   "cat": "Black"
  },
@@ -2754,13 +2754,6 @@
   "set": "cmr",
   "cn": "197",
   "name": "Rograkh, Son of Rohgahh",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "mh2",
-  "cn": "121",
-  "name": "Dragon's Rage Channeler",
   "count": 1,
   "cat": "Red"
  },
@@ -2842,6 +2835,13 @@
   "cat": "Red"
  },
  {
+  "set": "cmm",
+  "cn": "240",
+  "name": "Loyal Apprentice",
+  "count": 1,
+  "cat": "Red"
+ },
+ {
   "set": "khm",
   "cn": "142",
   "name": "Magda, Brazen Outlaw",
@@ -2852,13 +2852,6 @@
   "set": "fra",
   "cn": "311",
   "name": "Samut, Hazoret's Champion",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "spm",
-  "cn": "92",
-  "name": "Spider-Punk",
   "count": 1,
   "cat": "Red"
  },
@@ -2933,15 +2926,15 @@
   "cat": "Red"
  },
  {
-  "set": "cn2",
-  "cn": "59",
-  "name": "Volatile Chimera",
+  "set": "thb",
+  "cn": "156",
+  "name": "Storm Herald",
   "count": 1,
   "cat": "Red"
  },
  {
-  "set": "fdc",
-  "cn": "137",
+  "set": "m3c",
+  "cn": "208",
   "name": "Anger",
   "count": 1,
   "cat": "Red"
@@ -2964,13 +2957,6 @@
   "set": "tle",
   "cn": "120",
   "name": "Longshot, Rebel Bowman",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "trk",
-  "cn": "383",
-  "name": "Q, Stacking the Deck",
   "count": 1,
   "cat": "Red"
  },
@@ -3052,6 +3038,13 @@
   "cat": "Red"
  },
  {
+  "set": "fdn",
+  "cn": "97",
+  "name": "Twinflame Tyrant",
+  "count": 1,
+  "cat": "Red"
+ },
+ {
   "set": "inr",
   "cn": "183",
   "name": "Zealous Conscripts",
@@ -3073,30 +3066,9 @@
   "cat": "Red"
  },
  {
-  "set": "hob",
-  "cn": "92",
-  "name": "Desert Were-Worm",
-  "count": 1,
-  "cat": "Red"
- },
- {
   "set": "cmm",
   "cn": "232",
   "name": "Hellkite Charger",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "c21",
-  "cn": "172",
-  "name": "Hellkite Tyrant",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "tdc",
-  "cn": "230",
-  "name": "Scourge of the Throne",
   "count": 1,
   "cat": "Red"
  },
@@ -3143,9 +3115,23 @@
   "cat": "Red"
  },
  {
+  "set": "m13",
+  "cn": "123",
+  "name": "Chandra, the Firebrand",
+  "count": 1,
+  "cat": "Red"
+ },
+ {
   "set": "q06",
   "cn": "6",
   "name": "Chandra, Torch of Defiance",
+  "count": 1,
+  "cat": "Red"
+ },
+ {
+  "set": "cmm",
+  "cn": "213",
+  "name": "Daretti, Scrap Savant",
   "count": 1,
   "cat": "Red"
  },
@@ -3220,13 +3206,6 @@
   "cat": "Red"
  },
  {
-  "set": "sos",
-  "cn": "111",
-  "name": "Choreographed Sparks",
-  "count": 1,
-  "cat": "Red"
- },
- {
   "set": "7ed",
   "cn": "182",
   "name": "Final Fortune",
@@ -3265,13 +3244,6 @@
   "set": "dsk",
   "cn": "161",
   "name": "Untimely Malfunction",
-  "count": 1,
-  "cat": "Red"
- },
- {
-  "set": "2x2",
-  "cn": "359",
-  "name": "Chaos Warp",
   "count": 1,
   "cat": "Red"
  },
@@ -3335,14 +3307,7 @@
   "set": "csp",
   "cn": "96",
   "name": "Rite of Flame",
-  "count": 8,
-  "cat": "Red"
- },
- {
-  "set": "sta",
-  "cn": "102",
-  "name": "Grapeshot",
-  "count": 1,
+  "count": 12,
   "cat": "Red"
  },
  {
@@ -3437,6 +3402,13 @@
   "cat": "Red"
  },
  {
+  "set": "fdc",
+  "cn": "145",
+  "name": "Chandra's Ignition",
+  "count": 1,
+  "cat": "Red"
+ },
+ {
   "set": "scd",
   "cn": "151",
   "name": "Mana Geyser",
@@ -3521,8 +3493,8 @@
   "cat": "Red"
  },
  {
-  "set": "c16",
-  "cn": "121",
+  "set": "rav",
+  "cn": "116",
   "name": "Breath of Fury",
   "count": 1,
   "cat": "Red"
@@ -3577,6 +3549,13 @@
   "cat": "Green"
  },
  {
+  "set": "one",
+  "cn": "192",
+  "name": "Venerated Rotpriest",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
   "set": "eoc",
   "cn": "91",
   "name": "Aftermath Analyst",
@@ -3594,6 +3573,13 @@
   "set": "2x2",
   "cn": "138",
   "name": "Bloom Tender",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "otj",
+  "cn": "157",
+  "name": "Bristly Bill, Spine Sower",
   "count": 1,
   "cat": "Green"
  },
@@ -3633,13 +3619,6 @@
   "cat": "Green"
  },
  {
-  "set": "trk",
-  "cn": "204",
-  "name": "Jadzia Dax, Living Legacy",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "blc",
   "cn": "229",
   "name": "Lotus Cobra",
@@ -3668,16 +3647,16 @@
   "cat": "Green"
  },
  {
-  "set": "one",
-  "cn": "159",
-  "name": "Bloated Contaminator",
+  "set": "fin",
+  "cn": "206",
+  "name": "Tifa Lockhart",
   "count": 1,
   "cat": "Green"
  },
  {
-  "set": "chk",
-  "cn": "205",
-  "name": "Dosan the Falling Leaf",
+  "set": "one",
+  "cn": "159",
+  "name": "Bloated Contaminator",
   "count": 1,
   "cat": "Green"
  },
@@ -3689,23 +3668,9 @@
   "cat": "Green"
  },
  {
-  "set": "sos",
-  "cn": "145",
-  "name": "Emeritus of Abundance // Regrowth",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "mh2",
   "cn": "157",
   "name": "Endurance",
-  "count": 1,
-  "cat": "Green"
- },
- {
-  "set": "dsk",
-  "cn": "176",
-  "name": "Enduring Vitality",
   "count": 1,
   "cat": "Green"
  },
@@ -3766,13 +3731,6 @@
   "cat": "Green"
  },
  {
-  "set": "ncc",
-  "cn": "63",
-  "name": "Park Heights Maverick",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "mb2",
   "cn": "581",
   "name": "Phyrexian Seedling",
@@ -3783,13 +3741,6 @@
   "set": "fra",
   "cn": "264",
   "name": "Pia, Aether Ascetic",
-  "count": 1,
-  "cat": "Green"
- },
- {
-  "set": "m3c",
-  "cn": "241",
-  "name": "Ramunap Excavator",
   "count": 1,
   "cat": "Green"
  },
@@ -3811,13 +3762,6 @@
   "set": "moc",
   "cn": "313",
   "name": "Tireless Provisioner",
-  "count": 1,
-  "cat": "Green"
- },
- {
-  "set": "clb",
-  "cn": "218",
-  "name": "Bramble Sovereign",
   "count": 1,
   "cat": "Green"
  },
@@ -3850,13 +3794,6 @@
   "cat": "Green"
  },
  {
-  "set": "zen",
-  "cn": "172",
-  "name": "Oracle of Mul Daya",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "hob",
   "cn": "136",
   "name": "Radagast of Rhosgobel",
@@ -3864,23 +3801,9 @@
   "cat": "Green"
  },
  {
-  "set": "ltr",
-  "cn": "184",
-  "name": "Radagast the Brown",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "mh3",
   "cn": "170",
   "name": "Sowing Mycospawn",
-  "count": 1,
-  "cat": "Green"
- },
- {
-  "set": "mh2",
-  "cn": "179",
-  "name": "Timeless Witness",
   "count": 1,
   "cat": "Green"
  },
@@ -4011,13 +3934,6 @@
   "cat": "Green"
  },
  {
-  "set": "fdn",
-  "cn": "222",
-  "name": "Ghalta, Primal Hunger",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "lci",
   "cn": "185",
   "name": "Ghalta, Stampede Tyrant",
@@ -4039,9 +3955,23 @@
   "cat": "Green"
  },
  {
+  "set": "war",
+  "cn": "169",
+  "name": "Nissa, Who Shakes the World",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
   "set": "snc",
   "cn": "162",
   "name": "Vivien on the Hunt",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "soa",
+  "cn": "115",
+  "name": "Berserk",
   "count": 1,
   "cat": "Green"
  },
@@ -4056,6 +3986,13 @@
   "set": "ltc",
   "cn": "537",
   "name": "Legolas's Quick Reflexes",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "plst",
+  "cn": "NPH-116",
+  "name": "Mutagenic Growth",
   "count": 1,
   "cat": "Green"
  },
@@ -4088,9 +4025,9 @@
   "cat": "Green"
  },
  {
-  "set": "c20",
-  "cn": "61",
-  "name": "Obscuring Haze",
+  "set": "plst",
+  "cn": "MMQ-254",
+  "name": "Invigorate",
   "count": 1,
   "cat": "Green"
  },
@@ -4193,13 +4130,6 @@
   "cat": "Green"
  },
  {
-  "set": "c18",
-  "cn": "30",
-  "name": "Genesis Storm",
-  "count": 1,
-  "cat": "Green"
- },
- {
   "set": "cmm",
   "cn": "327",
   "name": "Tooth and Nail",
@@ -4242,6 +4172,13 @@
   "cat": "Green"
  },
  {
+  "set": "plst",
+  "cn": "PLC-152",
+  "name": "Keen Sense",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
   "set": "dmr",
   "cn": "184",
   "name": "Wild Growth",
@@ -4277,9 +4214,23 @@
   "cat": "Green"
  },
  {
+  "set": "plst",
+  "cn": "MMQ-229",
+  "name": "Ancestral Mask",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
   "set": "mmq",
   "cn": "246",
   "name": "Food Chain",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "woc",
+  "cn": "133",
+  "name": "Snake Umbra",
   "count": 1,
   "cat": "Green"
  },
@@ -4291,6 +4242,20 @@
   "cat": "Green"
  },
  {
+  "set": "tmp",
+  "cn": "213",
+  "name": "Aluren",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "woc",
+  "cn": "121",
+  "name": "Bear Umbra",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
   "set": "2xm",
   "cn": "170",
   "name": "Greater Good",
@@ -4298,9 +4263,16 @@
   "cat": "Green"
  },
  {
-  "set": "uma",
-  "cn": "176",
+  "set": "uds",
+  "cn": "115",
   "name": "Pattern of Rebirth",
+  "count": 1,
+  "cat": "Green"
+ },
+ {
+  "set": "ons",
+  "cn": "274",
+  "name": "Mythic Proportions",
   "count": 1,
   "cat": "Green"
  },
@@ -5047,6 +5019,13 @@
   "cat": "Multicolored"
  },
  {
+  "set": "msc",
+  "cn": "77",
+  "name": "Black Widow, Agile Avenger",
+  "count": 1,
+  "cat": "Multicolored"
+ },
+ {
   "set": "mh3",
   "cn": "197",
   "name": "Phlage, Titan of Fire's Fury",
@@ -5055,7 +5034,7 @@
  },
  {
   "set": "dsk",
-  "cn": "219",
+  "cn": "359",
   "name": "The Jolly Balloon Man",
   "count": 1,
   "cat": "Multicolored"
@@ -5099,13 +5078,6 @@
   "set": "gtc",
   "cn": "143",
   "name": "Aurelia, the Warleader",
-  "count": 1,
-  "cat": "Multicolored"
- },
- {
-  "set": "eoe",
-  "cn": "226",
-  "name": "Sami, Wildcat Captain",
   "count": 1,
   "cat": "Multicolored"
  },
@@ -5572,8 +5544,8 @@
   "cat": "Multicolored"
  },
  {
-  "set": "c16",
-  "cn": "28",
+  "set": "mul",
+  "cn": "33",
   "name": "Atraxa, Praetors' Voice",
   "count": 1,
   "cat": "Multicolored"
@@ -5797,7 +5769,7 @@
  },
  {
   "set": "dsk",
-  "cn": "253",
+  "cn": "367",
   "name": "Marvin, Murderous Mimic",
   "count": 1,
   "cat": "Colorless"
@@ -5824,8 +5796,8 @@
   "cat": "Colorless"
  },
  {
-  "set": "onc",
-  "cn": "139",
+  "set": "mbs",
+  "cn": "125",
   "name": "Plague Myr",
   "count": 1,
   "cat": "Colorless"
@@ -5862,13 +5834,6 @@
   "set": "eoc",
   "cn": "19",
   "name": "Surge Conductor",
-  "count": 1,
-  "cat": "Colorless"
- },
- {
-  "set": "msh",
-  "cn": "252",
-  "name": "Ultron, Artificial Malevolence",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6076,13 +6041,6 @@
   "cat": "Colorless"
  },
  {
-  "set": "wwk",
-  "cn": "121",
-  "name": "Amulet of Vigor",
-  "count": 1,
-  "cat": "Colorless"
- },
- {
   "set": "afc",
   "cn": "202",
   "name": "Colossus Hammer",
@@ -6093,6 +6051,20 @@
   "set": "mm3",
   "cn": "221",
   "name": "Grafdigger's Cage",
+  "count": 1,
+  "cat": "Colorless"
+ },
+ {
+  "set": "ori",
+  "cn": "230",
+  "name": "Helm of the Gods",
+  "count": 1,
+  "cat": "Colorless"
+ },
+ {
+  "set": "otj",
+  "cn": "243",
+  "name": "Lavaspur Boots",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6121,6 +6093,13 @@
   "set": "unf",
   "cn": "190",
   "name": "Park Map",
+  "count": 1,
+  "cat": "Colorless"
+ },
+ {
+  "set": "2x2",
+  "cn": "312",
+  "name": "Pithing Needle",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6181,8 +6160,8 @@
   "cat": "Colorless"
  },
  {
-  "set": "dmc",
-  "cn": "178",
+  "set": "dom",
+  "cn": "211",
   "name": "Blackblade Reforged",
   "count": 1,
   "cat": "Colorless"
@@ -6230,9 +6209,9 @@
   "cat": "Colorless"
  },
  {
-  "set": "gtc",
-  "cn": "231",
-  "name": "Illusionist's Bracers",
+  "set": "isd",
+  "cn": "227",
+  "name": "Inquisitor's Flail",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6258,6 +6237,13 @@
   "cat": "Colorless"
  },
  {
+  "set": "2x2",
+  "cn": "309",
+  "name": "Nim Deathmantle",
+  "count": 1,
+  "cat": "Colorless"
+ },
+ {
   "set": "wth",
   "cn": "154",
   "name": "Null Rod",
@@ -6268,13 +6254,6 @@
   "set": "2xm",
   "cn": "281",
   "name": "Pentad Prism",
-  "count": 1,
-  "cat": "Colorless"
- },
- {
-  "set": "exo",
-  "cn": "139",
-  "name": "Sphere of Resistance",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6303,6 +6282,13 @@
   "set": "bok",
   "cn": "163",
   "name": "Umezawa's Jitte",
+  "count": 1,
+  "cat": "Colorless"
+ },
+ {
+  "set": "ema",
+  "cn": "234",
+  "name": "Winter Orb",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6356,8 +6342,8 @@
   "cat": "Colorless"
  },
  {
-  "set": "fdc",
-  "cn": "275",
+  "set": "mkc",
+  "cn": "233",
   "name": "Nettlecyst",
   "count": 1,
   "cat": "Colorless"
@@ -6380,13 +6366,6 @@
   "set": "cmr",
   "cn": "335",
   "name": "Rings of Brighthearth",
-  "count": 1,
-  "cat": "Colorless"
- },
- {
-  "set": "c21",
-  "cn": "261",
-  "name": "Sculpting Steel",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6489,8 +6468,8 @@
   "cat": "Colorless"
  },
  {
-  "set": "nph",
-  "cn": "130",
+  "set": "2xm",
+  "cn": "234",
   "name": "Batterskull",
   "count": 1,
   "cat": "Colorless"
@@ -6517,16 +6496,9 @@
   "cat": "Colorless"
  },
  {
-  "set": "cmm",
-  "cn": "958",
+  "set": "mh2",
+  "cn": "227",
   "name": "Kaldra Compleat",
-  "count": 1,
-  "cat": "Colorless"
- },
- {
-  "set": "acr",
-  "cn": "72",
-  "name": "Excalibur, Sword of Eden",
   "count": 1,
   "cat": "Colorless"
  },
@@ -6762,8 +6734,8 @@
   "cat": "White"
  },
  {
-  "set": "eoc",
-  "cn": "163",
+  "set": "war",
+  "cn": "248",
   "name": "Karn's Bastion",
   "count": 1,
   "cat": "Colorless"

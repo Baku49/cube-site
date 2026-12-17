@@ -246,11 +246,6 @@
    "name": "Wrath of Leknif"
   },
   {
-   "set": "mma",
-   "cn": "14",
-   "name": "Ethersworn Canonist"
-  },
-  {
    "set": "vma",
    "cn": "208",
    "name": "Eureka"
@@ -351,19 +346,9 @@
    "name": "Sonic Screwdriver"
   },
   {
-   "set": "hho",
-   "cn": "7†",
-   "name": "Gifts Given"
-  },
-  {
    "set": "unf",
    "cn": "307",
    "name": "Park Bleater"
-  },
-  {
-   "set": "unh",
-   "cn": "37",
-   "name": "Magical Hacker"
   },
   {
    "set": "unf",
@@ -391,19 +376,9 @@
    "name": "Trigger Happy"
   },
   {
-   "set": "exo",
-   "cn": "40",
-   "name": "Mind Over Matter"
-  },
-  {
    "set": "sum",
    "cn": "97",
    "name": "Contract from Below"
-  },
-  {
-   "set": "usg",
-   "cn": "103",
-   "name": "Time Spiral"
   },
   {
    "set": "ugl",
@@ -426,11 +401,6 @@
    "name": "Laboratory Maniac"
   },
   {
-   "set": "hop",
-   "cn": "9",
-   "name": "Fabricate"
-  },
-  {
    "set": "one",
    "cn": "427",
    "name": "Skrelv, Defector Mite"
@@ -439,11 +409,6 @@
    "set": "inr",
    "cn": "22",
    "name": "Fiend Hunter"
-  },
-  {
-   "set": "pca",
-   "cn": "3",
-   "name": "Auratouched Mage"
   },
   {
    "set": "mmq",
@@ -461,19 +426,9 @@
    "name": "Brilliant Wings"
   },
   {
-   "set": "fdc",
-   "cn": "275",
-   "name": "Nettlecyst"
-  },
-  {
    "set": "sld",
    "cn": "2081",
    "name": "Super State"
-  },
-  {
-   "set": "fdc",
-   "cn": "41",
-   "name": "Norn's Choirmaster"
   },
   {
    "set": "pip",
@@ -506,19 +461,9 @@
    "name": "Clocknapper"
   },
   {
-   "set": "jmp",
-   "cn": "14",
-   "name": "Scholar of the Lost Trove"
-  },
-  {
    "set": "sum",
    "cn": "53",
    "name": "Copy Artifact"
-  },
-  {
-   "set": "fdc",
-   "cn": "137",
-   "name": "Anger"
   },
   {
    "set": "inr",
@@ -539,6 +484,66 @@
    "set": "fdc",
    "cn": "277",
    "name": "Ornithopter of Paradise"
+  },
+  {
+   "set": "plst",
+   "cn": "CMR-13",
+   "name": "Benevolent Blessing"
+  },
+  {
+   "set": "fdc",
+   "cn": "14",
+   "name": "Angelic Destiny"
+  },
+  {
+   "set": "plst",
+   "cn": "VOW-87",
+   "name": "Wash Away"
+  },
+  {
+   "set": "plst",
+   "cn": "M19-306",
+   "name": "Nexus of Fate"
+  },
+  {
+   "set": "cmb2",
+   "cn": "31",
+   "name": "Time Sidewalk"
+  },
+  {
+   "set": "plst",
+   "cn": "MBS-42",
+   "name": "Flesh-Eater Imp"
+  },
+  {
+   "set": "plst",
+   "cn": "MMQ-168",
+   "name": "Unmask"
+  },
+  {
+   "set": "fdc",
+   "cn": "145",
+   "name": "Chandra's Ignition"
+  },
+  {
+   "set": "plst",
+   "cn": "NPH-116",
+   "name": "Mutagenic Growth"
+  },
+  {
+   "set": "plst",
+   "cn": "MMQ-254",
+   "name": "Invigorate"
+  },
+  {
+   "set": "plst",
+   "cn": "PLC-152",
+   "name": "Keen Sense"
+  },
+  {
+   "set": "plst",
+   "cn": "MMQ-229",
+   "name": "Ancestral Mask"
   }
  ],
  "ja_but_no_printed_text": [

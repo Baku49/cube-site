@@ -791,9 +791,9 @@ document.addEventListener("DOMContentLoaded", function(){
       let h = '<div class="cl-logentry"><div class="cl-logdate">'+esc(e.date)+'</div>';
       if(e.note) h += '<div class="cl-lognote">'+esc(e.note)+'</div>';
       if(e.added && e.added.length)
-        h += '<div class="cl-logadd">＋ 追加('+e.added.length+'枚): '+e.added.map(esc).join("、")+'</div>';
+        h += '<div class="cl-logadd">＋ 追加('+(e.addedCount ?? e.added.length)+'枚): '+e.added.map(esc).join("、")+'</div>';
       if(e.removed && e.removed.length)
-        h += '<div class="cl-logrem">－ 削除('+e.removed.length+'枚): '+e.removed.map(esc).join("、")+'</div>';
+        h += '<div class="cl-logrem">－ 削除('+(e.removedCount ?? e.removed.length)+'枚): '+e.removed.map(esc).join("、")+'</div>';
       return h+'</div>';
     }).join("");
   });
