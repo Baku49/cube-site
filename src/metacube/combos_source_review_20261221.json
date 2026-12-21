@@ -1,0 +1,1177 @@
+{
+ "schema_version": 1,
+ "date": "2026-12-21",
+ "purpose": "Reviewed local repairs and held source entries for the 2026-12-21 MetaCube publication. The upstream bulk was not changed.",
+ "sources": [
+  {
+   "url": "https://magic.wizards.com/en/news/feature/the-lost-caverns-of-ixalan-release-notes",
+   "claims": [
+    "Dargo cost reductions apply after commander tax.",
+    "Each sacrificed artifact and/or creature counts once.",
+    "Dargo cannot cost less than R."
+   ]
+  },
+  {
+   "url": "https://www.mtg-jp.com/gameplay/rules/docs/0006836/",
+   "rules": [
+    "601.2f: determine total costs including increases and reductions before payment",
+    "903.8: commander tax applies when casting from the command zone",
+    "903.9a: move a commander from graveyard to command zone as a state-based action"
+   ]
+  },
+  {
+   "url": "https://magic.wizards.com/en/news/feature/zendikar-rising-release-notes-2020-09-10",
+   "claims": [
+    "With Ashaya, nontoken creatures enter as lands as well as creatures."
+   ]
+  },
+  {
+   "url": "https://magic.wizards.com/en/news/feature/double-masters-2022-release-notes-2022-06-24",
+   "claims": [
+    "Nim Deathmantle returns the card whose death triggered it, not any creature card chosen from the graveyard."
+   ]
+  }
+ ],
+ "verification_checks": {
+  "dargo_twinflame": {
+   "starting_states": 404,
+   "loops_per_state": 25,
+   "passed": true
+  },
+  "dargo_corpse_dance": {
+   "starting_states": 404,
+   "loops_per_state": 25,
+   "passed": true
+  },
+  "derevi_lotus": {
+   "loops": 60,
+   "initial": {
+    "W": 2,
+    "U": 1,
+    "G": 0,
+    "C": 1
+   },
+   "final": {
+    "W": 2,
+    "U": 1,
+    "G": 0,
+    "C": 61
+   },
+   "passed": true
+  },
+  "monolith_dockside": {
+   "grim_minimum_treasures_created": 5,
+   "grim_consumed": 4,
+   "basalt_minimum_treasures_created": 4,
+   "basalt_consumed": 3,
+   "minimum_net_treasures_per_loop": 1,
+   "passed": true
+  },
+  "dargo_cursed_mirror": {
+   "repeated_steps": [
+    5,
+    6,
+    7,
+    8,
+    9
+   ],
+   "treasures_before": 3,
+   "treasures_after": 4,
+   "floating_mana_restored": "{2}{B}{R}",
+   "passed": true
+  },
+  "ashaya_deathmantle": {
+   "base_loops": 100,
+   "base_initial_mana": 2,
+   "base_final_mana": 2,
+   "haste_green_loops": 100,
+   "green_produced": 100,
+   "token_loops_using_green": 100,
+   "retained_tokens": 100,
+   "colorless_from_retained_tokens": 200,
+   "passed": true
+  },
+  "emiel_exarch_nykthos": {
+   "devotion_tested": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19,
+    20
+   ],
+   "loops_per_state": 100,
+   "net_mana_per_loop": "devotion - 5",
+   "passed": true
+  }
+ },
+ "cases": [
+  {
+   "id": "1068-2836",
+   "status": "verified_local_repair",
+   "reason": "Remove an orphaned battlefield fragment. Laboratory Maniac is already explicitly placed on the battlefield by the structured uses entry.",
+   "expected_original": {
+    "notable": "on the battlefield.You have a way to draw a card."
+   },
+   "set": {
+    "notable": "You have a way to draw a card."
+   },
+   "translations": {
+    "You have a way to draw a card.": "カードを引く手段がある。"
+   },
+   "evidence": [
+    {
+     "card": "Leveler",
+     "oracle_text": "When this creature enters, exile all cards from your library.",
+     "mana_cost": "{5}",
+     "power": "10",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/tsr/397/ja/%E5%9C%B0%E3%81%AA%E3%82%89%E3%81%97%E5%B1%8B-(leveler)?utm_source=api"
+    },
+    {
+     "card": "Laboratory Maniac",
+     "oracle_text": "If you would draw a card while your library has no cards in it, you win the game instead.",
+     "mana_cost": "{2}{U}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/inr/71/laboratory-maniac?utm_source=api"
+    }
+   ],
+   "verification": "Cast Leveler for {5}; its ETB exiles the library. A subsequent draw while Laboratory Maniac remains on the battlefield is replaced by winning the game. No new requirement is inferred from the broken fragment."
+  },
+  {
+   "id": "1235-3327-3719",
+   "status": "verified_local_repair",
+   "reason": "The source prerequisite stops at \"the number of times you have cast\". Replace it with a sufficient, precisely verified condition for the unchanged published sequence.",
+   "expected_original": {
+    "notable": "Dargo is one of your commanders.\nYou have sacrificed a number of artifacts and/or creatures this turn equal to the number of times you've cast"
+   },
+   "set": {
+    "notable": "Dargo is one of your commanders.\nBefore starting this sequence, the number of artifacts and/or creatures you have sacrificed this turn is at least the number of times you have cast Dargo from the command zone this game minus two (minimum zero)."
+   },
+   "translations": {
+    "Before starting this sequence, the number of artifacts and/or creatures you have sacrificed this turn is at least the number of times you have cast Dargo from the command zone this game minus two (minimum zero).": "この手順を始める前に、このターンに生け贄に捧げたアーティファクトやクリーチャーの合計数が、「このゲーム中に《船壊し、ダーゴ》を統率領域から唱えた回数－2」（0未満の場合は0）以上である。"
+   },
+   "evidence": [
+    {
+     "card": "Dargo, the Shipwrecker",
+     "oracle_text": "As an additional cost to cast this spell, you may sacrifice any number of artifacts and/or creatures. This spell costs {2} less to cast for each permanent sacrificed this way and {2} less to cast for each other artifact or creature you've sacrificed this turn.\nTrample\nPartner (You can have two commanders if both have partner.)",
+     "mana_cost": "{6}{R}",
+     "power": "7",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/cmr/172/ja/%E8%88%B9%E5%A3%8A%E3%81%97%E3%80%81%E3%83%80%E3%83%BC%E3%82%B4-(dargo-the-shipwrecker)?utm_source=api"
+    },
+    {
+     "card": "Ruthless Technomancer",
+     "oracle_text": "When this creature enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.\n{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0.",
+     "mana_cost": "{3}{B}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/j25/484/ja/%E7%84%A1%E6%83%85%E3%81%AA%E5%B1%8D%E6%8A%80%E8%A1%93%E5%B8%AB-(ruthless-technomancer)?utm_source=api"
+    },
+    {
+     "card": "Twinflame",
+     "oracle_text": "Strive — This spell costs {2}{R} more to cast for each target beyond the first.\nChoose any number of target creatures you control. For each of them, create a token that's a copy of that creature, except it has haste. Exile those tokens at the beginning of the next end step.",
+     "mana_cost": "{1}{R}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/2x2/129/ja/%E5%8F%8C%E3%81%A4%E8%BA%AB%E3%81%AE%E7%82%8E-(twinflame)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "definitions": "t is the number of previous casts of Dargo from the command zone at the start; n is the number of artifacts and/or creatures already sacrificed this turn before step 1. Count each sacrificed permanent once.",
+    "startup": "Before the first recast, the sequence sacrifices Dargo, three Treasures, and the original Ruthless Technomancer: n+5 sacrifices. The generic part of Dargo costs max(0, 6+2t-2(n+5)), so n >= max(0,t-2) makes it {R}. The three Treasure activations pay Twinflame {1}{R} and leave {R}; six Treasures remain after the token sacrifices the original Technomancer.",
+    "loop": "Each pass of steps 8-12 consumes four Treasures for {2}{B}{R} and two as the activation cost; returns the original Technomancer; sacrifices Dargo to create seven Treasures; then sacrifices the original Technomancer as an additional cost to recast Dargo. Each pass gains one Treasure, adds eight sacrifices, and increments t only once, so the cost reduction remains sufficient.",
+    "important_card_detail": "Ruthless Technomancer reanimates according to POWER X or less, not mana value. Its printed power is 2, so sacrificing two Treasures correctly returns it.",
+    "scope": "This is a verified condition for the source sequence as written, not a claim that no modified sequence can start with fewer prior sacrifices."
+   }
+  },
+  {
+   "id": "313-3327-3719",
+   "status": "verified_local_repair",
+   "reason": "Repair the truncated prerequisite and make clear that Treasure mana abilities are activated before announcing Dargo, when they can reduce its cost. Replace the non-mana notation {B/R} with the black mana that suffices for this sequence.",
+   "expected_original": {
+    "notable": "Dargo is one of your commanders.\nYou have sacrificed a number of artifacts and/or creatures this turn equal to the number of times you've cast",
+    "desc": "Cast Ruthless Technomancer by paying {3}{B}.\nWhen Ruthless Technomancer enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate two Treasure tokens by tapping and sacrificing them, adding {B}{R}.\nIf Dargo costs more than {2}{R} to cast, activate a Treasure by tapping and sacrificing it, adding {B/R}.\nRepeat step 5 as necessary.\nCast Dargo from the command zone by paying {R} and sacrificing Ruthless Technomancer.\nActivate a Treasure by tapping and sacrificing it, adding {B}.\nRepeat step 8 until you have {4}{B} available.\nCast Corpse Dance with buyback by paying {4}{B}, returning Ruthless Technomancer to the battlefield from your graveyard and returning Corpse Dance to your hand.\nRepeat from step 2."
+   },
+   "set": {
+    "notable": "Dargo is one of your commanders.\nBefore starting this sequence, the number of artifacts and/or creatures you have sacrificed this turn is at least the number of times you have cast Dargo from the command zone this game minus six (minimum zero).",
+    "desc": "Cast Ruthless Technomancer by paying {3}{B}.\nWhen Ruthless Technomancer enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate two Treasure tokens by tapping and sacrificing them, adding {B}{R}.\nBefore casting Dargo, if it would cost more than {2}{R} without sacrificing Ruthless Technomancer as an additional cost, activate a Treasure by tapping and sacrificing it, adding {B}.\nRepeat step 5 as necessary.\nCast Dargo from the command zone by paying {R} and sacrificing Ruthless Technomancer.\nActivate a Treasure by tapping and sacrificing it, adding {B}.\nRepeat step 8 until you have {4}{B} available.\nCast Corpse Dance with buyback by paying {4}{B}, returning Ruthless Technomancer to the battlefield from your graveyard and returning Corpse Dance to your hand.\nRepeat from step 2."
+   },
+   "translations": {
+    "Before starting this sequence, the number of artifacts and/or creatures you have sacrificed this turn is at least the number of times you have cast Dargo from the command zone this game minus six (minimum zero).": "この手順を始める前に、このターンに生け贄に捧げたアーティファクトやクリーチャーの合計数が、「このゲーム中に《船壊し、ダーゴ》を統率領域から唱えた回数－6」（0未満の場合は0）以上である。",
+    "Before casting Dargo, if it would cost more than {2}{R} without sacrificing Ruthless Technomancer as an additional cost, activate a Treasure by tapping and sacrificing it, adding {B}.": "《船壊し、ダーゴ》を唱え始める前に、《無情な屍技術師》を追加コストで生け贄に捧げない場合のコストが(2)(赤)を上回るなら、宝物1つをタップして生け贄に捧げ、(黒)を加える。"
+   },
+   "evidence": [
+    {
+     "card": "Dargo, the Shipwrecker",
+     "oracle_text": "As an additional cost to cast this spell, you may sacrifice any number of artifacts and/or creatures. This spell costs {2} less to cast for each permanent sacrificed this way and {2} less to cast for each other artifact or creature you've sacrificed this turn.\nTrample\nPartner (You can have two commanders if both have partner.)",
+     "mana_cost": "{6}{R}",
+     "power": "7",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/cmr/172/ja/%E8%88%B9%E5%A3%8A%E3%81%97%E3%80%81%E3%83%80%E3%83%BC%E3%82%B4-(dargo-the-shipwrecker)?utm_source=api"
+    },
+    {
+     "card": "Ruthless Technomancer",
+     "oracle_text": "When this creature enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.\n{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0.",
+     "mana_cost": "{3}{B}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/j25/484/ja/%E7%84%A1%E6%83%85%E3%81%AA%E5%B1%8D%E6%8A%80%E8%A1%93%E5%B8%AB-(ruthless-technomancer)?utm_source=api"
+    },
+    {
+     "card": "Corpse Dance",
+     "oracle_text": "Buyback {2} (You may pay an additional {2} as you cast this spell. If you do, put this card into your hand as it resolves.)\nReturn the top creature card of your graveyard to the battlefield. That creature gains haste until end of turn. Exile it at the beginning of the next end step.",
+     "mana_cost": "{2}{B}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/tmp/116/ja/%E6%AD%BB%E4%BD%93%E3%81%AE%E3%83%80%E3%83%B3%E3%82%B9-(corpse-dance)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "definitions": "t and n are measured before step 1, as in the Twinflame case.",
+    "startup": "After sacrificing Dargo and the first two Treasures, n+3 sacrifices have occurred, five Treasures remain, and {B}{R} is floating. Let k=max(0,t-n-1). Activating k further Treasures before announcing Dargo ensures its generic cost before the additional Technomancer sacrifice is at most {2}. Sacrificing Technomancer as the additional cost removes that remaining generic cost. The condition n>=max(0,t-6) guarantees k<=5.",
+    "mana": "After paying {R} for Dargo, 1+k black mana is floating. If k<=4, activate 4-k more Treasures to pay Corpse Dance with buyback for {4}{B}, leaving one Treasure. If k=5, pay from six black mana and retain one black mana. No mana beyond the source starting {3}{B} is required.",
+    "loop": "Corpse Dance returns the top creature card, which is the sacrificed Technomancer because Dargo has been moved to the command zone. The returning Technomancer sacrifices Dargo to create seven Treasures. Subsequent iterations consume six Treasures to pay {R} and {4}{B}, gaining one Treasure each time. Additional sacrifices outpace the commander tax."
+   }
+  },
+  {
+   "id": "2034-2605-2608",
+   "status": "verified_local_repair",
+   "reason": "The source starting mana and prerequisite are split/truncated and permit an unworkable balanced W/U/G pool. Use a fully demonstrated four-mana seed and a color cycle. This also removes the battleVale typo in the Lotus Vale variant.",
+   "expected_original": {
+    "notable": "{1} plus three additional mana in at least two colors among {W}, {U}, or",
+    "desc": "Activate Lotus Vale by tapping it, adding {W}{W}{W}, {U}{U}{U}, or {G}{G}{G}.\nActivate Derevi by paying {1}{G}{W}{U}, putting it onto the battleVale from the command zone.\nDerevi enters the battleVale, untapping Lotus Vale.\nActivate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.\nChoose to put Derevi into the command zone from your graveyard.\nRepeat.",
+    "mana": "{G}",
+    "mv": 1
+   },
+   "set": {
+    "notable": "Lotus Vale is untapped.\nThe displayed starting mana is one example: the three colored mana may instead be two mana of one color and one mana of a different color, with both colors chosen from green, white, and blue, plus one mana reserved for the generic cost.\nIf you use a different initial color pair, permute the colors in the following steps accordingly.",
+    "desc": "Activate Lotus Vale by tapping it, adding {G}{G}{G}.\nActivate Derevi by paying {1}{G}{W}{U}, using the reserved mana for the generic cost on the first iteration and colorless mana on later iterations, putting Derevi onto the battlefield from the command zone.\nResolve Derevi's enters-the-battlefield ability, untapping Lotus Vale.\nActivate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.\nPut Derevi from your graveyard into the command zone as a state-based action.\nRepeat steps 1-5, having Lotus Vale add {U}{U}{U}, then {W}{W}{W}, then {G}{G}{G}, and continuing this color cycle.\nEvery three iterations restore your original three colored mana and add three net colorless mana.",
+    "mana": "{1}{W}{W}{U}",
+    "mv": 4
+   },
+   "translations": {
+    "Lotus Vale is untapped.": "《水蓮の谷間》がアンタップ状態である。",
+    "The displayed starting mana is one example: the three colored mana may instead be two mana of one color and one mana of a different color, with both colors chosen from green, white, and blue, plus one mana reserved for the generic cost.": "表示された開始マナは一例である。色マナ3点は、緑・白・青から選んだ1色のマナ2点と、それとは別の1色のマナ1点の組合せでもよい。これに加え、最初の不特定マナ・コストを支払うためのマナ1点を用意する。",
+    "If you use a different initial color pair, permute the colors in the following steps accordingly.": "別の色の組合せで始める場合は、以下の手順中の色を対応するように入れ替える。",
+    "Activate Lotus Vale by tapping it, adding {G}{G}{G}.": "《水蓮の谷間》をタップして起動し、(緑)(緑)(緑)を加える。",
+    "Activate Derevi by paying {1}{G}{W}{U}, using the reserved mana for the generic cost on the first iteration and colorless mana on later iterations, putting Derevi onto the battlefield from the command zone.": "(1)(緑)(白)(青)を支払って《浄火の戦術家、デリーヴィー》を起動し、統率領域から戦場に出す。不特定マナの部分には、初回はあらかじめ用意したマナを、2回目以降は無色マナを充てる。",
+    "Resolve Derevi's enters-the-battlefield ability, untapping Lotus Vale.": "《浄火の戦術家、デリーヴィー》の戦場に出たときの能力を解決し、《水蓮の谷間》をアンタップする。",
+    "Activate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.": "《浄火の戦術家、デリーヴィー》を生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "Put Derevi from your graveyard into the command zone as a state-based action.": "状況起因処理により、《浄火の戦術家、デリーヴィー》を墓地から統率領域に置く。",
+    "Repeat steps 1-5, having Lotus Vale add {U}{U}{U}, then {W}{W}{W}, then {G}{G}{G}, and continuing this color cycle.": "手順1～5を繰り返す。《水蓮の谷間》から生み出すマナは、次から順に(青)(青)(青)、(白)(白)(白)、(緑)(緑)(緑)とし、この色の順序を繰り返す。",
+    "Every three iterations restore your original three colored mana and add three net colorless mana.": "3周ごとに元の色マナ3点の組合せへ戻り、無色マナが差し引き3点増える。"
+   },
+   "evidence": [
+    {
+     "card": "Derevi, Empyrial Tactician",
+     "oracle_text": "Flying\nWhen Derevi enters and whenever a creature you control deals combat damage to a player, you may tap or untap target permanent.\n{1}{G}{W}{U}: Put Derevi onto the battlefield from the command zone.",
+     "mana_cost": "{G}{W}{U}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/blc/87/ja/%E6%B5%84%E7%81%AB%E3%81%AE%E6%88%A6%E8%A1%93%E5%AE%B6%E3%80%81%E3%83%87%E3%83%AA%E3%83%BC%E3%83%B4%E3%82%A3%E3%83%BC-(derevi-empyrial-tactician)?utm_source=api"
+    },
+    {
+     "card": "Lotus Vale",
+     "oracle_text": "If this land would enter, sacrifice two untapped lands instead. If you do, put this land onto the battlefield. If you don't, put it into its owner's graveyard.\n{T}: Add three mana of any one color.",
+     "mana_cost": null,
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/wth/165/ja/%E6%B0%B4%E8%93%AE%E3%81%AE%E8%B0%B7%E9%96%93-(lotus-vale)?utm_source=api"
+    },
+    {
+     "card": "Ashnod's Altar",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "mana_cost": "{3}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/brr/4/ja/%E3%82%A2%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%83%E3%83%89%E3%81%AE%E4%BE%9B%E7%8A%A0%E5%8F%B0-(ashnods-altar)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "seed": "Start with {C}{W}{W}{U}; the colorless mana is a convenient concrete payment for the generic {1}, not a requirement that it must be colorless. The land is untapped and Derevi is in the command zone.",
+    "cycle": "Track the required W/U/G pool. Starting (2,1,0), a GGG activation followed by GWU payment leaves (1,0,2). The next UUU activation leaves (0,2,1); the next WWW activation restores (2,1,0). Each iteration spends one generic mana and gains CC from sacrificing Derevi, so colorless mana increases by one per iteration.",
+    "counterexample_to_original_wording": "A seed of {C}{W}{U}{G} has three colors and meets the source phrase \"at least two colors\", but after paying the first GWU only one color remains, and a single three-mana land activation cannot supply both other colors. The proposed 2+1 split excludes this broken case.",
+    "tax": "Derevi is put onto the battlefield by its activated ability. This is not a commander spell, so commander tax does not apply."
+   }
+  },
+  {
+   "id": "2034-2608-3664",
+   "status": "verified_local_repair",
+   "reason": "The source starting mana and prerequisite are split/truncated and permit an unworkable balanced W/U/G pool. Use a fully demonstrated four-mana seed and a color cycle. This also removes the battleVale typo in the Lotus Vale variant.",
+   "expected_original": {
+    "notable": "{1} plus three additional mana in at least two colors among {W}, {U}, or",
+    "desc": "Activate Lotus Field by tapping it, adding {W}{W}{W}, {U}{U}{U}, or {G}{G}{G}.\nActivate Derevi by paying {1}{G}{W}{U}, putting it onto the battlefield from the command zone.\nDerevi enters the battlefield, untapping Lotus Field.\nActivate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.\nChoose to put Derevi into the command zone from your graveyard.\nRepeat.",
+    "mana": "{G}",
+    "mv": 1
+   },
+   "set": {
+    "notable": "Lotus Field is untapped.\nThe displayed starting mana is one example: the three colored mana may instead be two mana of one color and one mana of a different color, with both colors chosen from green, white, and blue, plus one mana reserved for the generic cost.\nIf you use a different initial color pair, permute the colors in the following steps accordingly.",
+    "desc": "Activate Lotus Field by tapping it, adding {G}{G}{G}.\nActivate Derevi by paying {1}{G}{W}{U}, using the reserved mana for the generic cost on the first iteration and colorless mana on later iterations, putting Derevi onto the battlefield from the command zone.\nResolve Derevi's enters-the-battlefield ability, untapping Lotus Field.\nActivate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.\nPut Derevi from your graveyard into the command zone as a state-based action.\nRepeat steps 1-5, having Lotus Field add {U}{U}{U}, then {W}{W}{W}, then {G}{G}{G}, and continuing this color cycle.\nEvery three iterations restore your original three colored mana and add three net colorless mana.",
+    "mana": "{1}{W}{W}{U}",
+    "mv": 4
+   },
+   "translations": {
+    "Lotus Field is untapped.": "《睡蓮の原野》がアンタップ状態である。",
+    "The displayed starting mana is one example: the three colored mana may instead be two mana of one color and one mana of a different color, with both colors chosen from green, white, and blue, plus one mana reserved for the generic cost.": "表示された開始マナは一例である。色マナ3点は、緑・白・青から選んだ1色のマナ2点と、それとは別の1色のマナ1点の組合せでもよい。これに加え、最初の不特定マナ・コストを支払うためのマナ1点を用意する。",
+    "If you use a different initial color pair, permute the colors in the following steps accordingly.": "別の色の組合せで始める場合は、以下の手順中の色を対応するように入れ替える。",
+    "Activate Lotus Field by tapping it, adding {G}{G}{G}.": "《睡蓮の原野》をタップして起動し、(緑)(緑)(緑)を加える。",
+    "Activate Derevi by paying {1}{G}{W}{U}, using the reserved mana for the generic cost on the first iteration and colorless mana on later iterations, putting Derevi onto the battlefield from the command zone.": "(1)(緑)(白)(青)を支払って《浄火の戦術家、デリーヴィー》を起動し、統率領域から戦場に出す。不特定マナの部分には、初回はあらかじめ用意したマナを、2回目以降は無色マナを充てる。",
+    "Resolve Derevi's enters-the-battlefield ability, untapping Lotus Field.": "《浄火の戦術家、デリーヴィー》の戦場に出たときの能力を解決し、《睡蓮の原野》をアンタップする。",
+    "Activate Ashnod's Altar by sacrificing Derevi, adding {C}{C}.": "《浄火の戦術家、デリーヴィー》を生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "Put Derevi from your graveyard into the command zone as a state-based action.": "状況起因処理により、《浄火の戦術家、デリーヴィー》を墓地から統率領域に置く。",
+    "Repeat steps 1-5, having Lotus Field add {U}{U}{U}, then {W}{W}{W}, then {G}{G}{G}, and continuing this color cycle.": "手順1～5を繰り返す。《睡蓮の原野》から生み出すマナは、次から順に(青)(青)(青)、(白)(白)(白)、(緑)(緑)(緑)とし、この色の順序を繰り返す。",
+    "Every three iterations restore your original three colored mana and add three net colorless mana.": "3周ごとに元の色マナ3点の組合せへ戻り、無色マナが差し引き3点増える。"
+   },
+   "evidence": [
+    {
+     "card": "Derevi, Empyrial Tactician",
+     "oracle_text": "Flying\nWhen Derevi enters and whenever a creature you control deals combat damage to a player, you may tap or untap target permanent.\n{1}{G}{W}{U}: Put Derevi onto the battlefield from the command zone.",
+     "mana_cost": "{G}{W}{U}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/blc/87/ja/%E6%B5%84%E7%81%AB%E3%81%AE%E6%88%A6%E8%A1%93%E5%AE%B6%E3%80%81%E3%83%87%E3%83%AA%E3%83%BC%E3%83%B4%E3%82%A3%E3%83%BC-(derevi-empyrial-tactician)?utm_source=api"
+    },
+    {
+     "card": "Lotus Field",
+     "oracle_text": "Hexproof\nThis land enters tapped.\nWhen this land enters, sacrifice two lands.\n{T}: Add three mana of any one color.",
+     "mana_cost": null,
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/m20/249/ja/%E7%9D%A1%E8%93%AE%E3%81%AE%E5%8E%9F%E9%87%8E-(lotus-field)?utm_source=api"
+    },
+    {
+     "card": "Ashnod's Altar",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "mana_cost": "{3}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/brr/4/ja/%E3%82%A2%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%83%E3%83%89%E3%81%AE%E4%BE%9B%E7%8A%A0%E5%8F%B0-(ashnods-altar)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "seed": "Start with {C}{W}{W}{U}; the colorless mana is a convenient concrete payment for the generic {1}, not a requirement that it must be colorless. The land is untapped and Derevi is in the command zone.",
+    "cycle": "Track the required W/U/G pool. Starting (2,1,0), a GGG activation followed by GWU payment leaves (1,0,2). The next UUU activation leaves (0,2,1); the next WWW activation restores (2,1,0). Each iteration spends one generic mana and gains CC from sacrificing Derevi, so colorless mana increases by one per iteration.",
+    "counterexample_to_original_wording": "A seed of {C}{W}{U}{G} has three colors and meets the source phrase \"at least two colors\", but after paying the first GWU only one color remains, and a single three-mana land activation cannot supply both other colors. The proposed 2+1 split excludes this broken case.",
+    "tax": "Derevi is put onto the battlefield by its activated ability. This is not a commander spell, so commander tax does not apply."
+   }
+  },
+  {
+   "id": "914-2585-4013",
+   "status": "verified_local_repair",
+   "reason": "The original Treasure mana activation omits its sacrifice cost. Make token creation match the prerequisite threshold and state the initial untapped requirement.",
+   "expected_original": {
+    "notable": "Your opponents control at least five artifacts and/or enchantments.",
+    "desc": "Activate Grim Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Eldrazi Displacer by paying {2}{C}, blinking Dockside Extortionist, creating four Treasure tokens.\nActivate four Treasure tokens by tapping those, adding four mana of any color.\nActivate Grim Monolith's last ability by paying {4}, untapping it.\nRepeat."
+   },
+   "set": {
+    "notable": "Your opponents control at least five artifacts and/or enchantments.\nGrim Monolith is untapped.",
+    "desc": "Activate Grim Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Eldrazi Displacer by paying {2}{C}, exiling Dockside Extortionist and returning it to the battlefield tapped.\nResolve Dockside Extortionist's triggered ability, creating at least five Treasure tokens.\nActivate four Treasure tokens by tapping and sacrificing them, adding four mana of any color.\nActivate Grim Monolith's last ability by paying {4}, untapping it.\nRepeat from step 1."
+   },
+   "translations": {
+    "Grim Monolith is untapped.": "《厳かなモノリス》がアンタップ状態である。",
+    "Activate Grim Monolith's first ability by tapping it, adding {C}{C}{C}.": "《厳かなモノリス》をタップして1つ目の能力を起動し、(◇)(◇)(◇)を加える。",
+    "Activate Eldrazi Displacer by paying {2}{C}, exiling Dockside Extortionist and returning it to the battlefield tapped.": "(2)(◇)を支払って《変位エルドラージ》を起動し、《波止場の恐喝者》を追放した後、タップ状態で戦場に戻す。",
+    "Resolve Dockside Extortionist's triggered ability, creating at least five Treasure tokens.": "《波止場の恐喝者》の誘発型能力を解決し、宝物・トークンを5個以上生成する。",
+    "Activate four Treasure tokens by tapping and sacrificing them, adding four mana of any color.": "宝物・トークン4個をそれぞれタップして生け贄に捧げ、好きな色のマナを合計4点加える。",
+    "Activate Grim Monolith's last ability by paying {4}, untapping it.": "(4)を支払って《厳かなモノリス》の最後の能力を起動し、それをアンタップする。",
+    "Repeat from step 1.": "手順1から繰り返す。"
+   },
+   "evidence": [
+    {
+     "card": "Grim Monolith",
+     "oracle_text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{4}: Untap this artifact.",
+     "mana_cost": "{2}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/ulg/126/ja/%E5%8E%B3%E3%81%8B%E3%81%AA%E3%83%A2%E3%83%8E%E3%83%AA%E3%82%B9-(grim-monolith)?utm_source=api"
+    },
+    {
+     "card": "Dockside Extortionist",
+     "oracle_text": "When this creature enters, create X Treasure tokens, where X is the number of artifacts and enchantments your opponents control. (Treasure tokens are artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+     "mana_cost": "{1}{R}",
+     "power": "1",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/c19/24/ja/%E6%B3%A2%E6%AD%A2%E5%A0%B4%E3%81%AE%E6%81%90%E5%96%9D%E8%80%85-(dockside-extortionist)?utm_source=api"
+    },
+    {
+     "card": "Eldrazi Displacer",
+     "oracle_text": "Devoid (This card has no color.)\n{2}{C}: Exile another target creature, then return it to the battlefield tapped under its owner's control. ({C} represents colorless mana.)",
+     "mana_cost": "{2}{W}",
+     "power": "3",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/m3c/169/ja/%E5%A4%89%E4%BD%8D%E3%82%A8%E3%83%AB%E3%83%89%E3%83%A9%E3%83%BC%E3%82%B8-(eldrazi-displacer)?utm_source=api"
+    }
+   ],
+   "verification": "The Monolith produces CCC, exactly paying Eldrazi Displacer's 2C activation. Dockside creates N Treasures, where N>=5. Sacrifice 4 to generate the 4 mana required to untap the Monolith; N-4>=1 Treasures remain. The starting permanent configuration is restored, so each loop gains at least one Treasure. These can be converted into colored mana, or used to repeatedly untap the Monolith for colorless mana."
+  },
+  {
+   "id": "914-4013-4131",
+   "status": "verified_local_repair",
+   "reason": "The original Treasure mana activation omits its sacrifice cost. Make token creation match the prerequisite threshold and state the initial untapped requirement.",
+   "expected_original": {
+    "notable": "Your opponents control at least four artifacts and/or enchantments.",
+    "desc": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Eldrazi Displacer by paying {2}{C}, blinking Dockside Extortionist, creating four Treasure tokens.\nActivate three Treasure tokens by tapping those, adding three mana of any color.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat."
+   },
+   "set": {
+    "notable": "Your opponents control at least four artifacts and/or enchantments.\nBasalt Monolith is untapped.",
+    "desc": "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.\nActivate Eldrazi Displacer by paying {2}{C}, exiling Dockside Extortionist and returning it to the battlefield tapped.\nResolve Dockside Extortionist's triggered ability, creating at least four Treasure tokens.\nActivate three Treasure tokens by tapping and sacrificing them, adding three mana of any color.\nActivate Basalt Monolith's last ability by paying {3}, untapping it.\nRepeat from step 1."
+   },
+   "translations": {
+    "Basalt Monolith is untapped.": "《玄武岩のモノリス》がアンタップ状態である。",
+    "Activate Basalt Monolith's first ability by tapping it, adding {C}{C}{C}.": "《玄武岩のモノリス》をタップして1つ目の能力を起動し、(◇)(◇)(◇)を加える。",
+    "Activate Eldrazi Displacer by paying {2}{C}, exiling Dockside Extortionist and returning it to the battlefield tapped.": "(2)(◇)を支払って《変位エルドラージ》を起動し、《波止場の恐喝者》を追放した後、タップ状態で戦場に戻す。",
+    "Resolve Dockside Extortionist's triggered ability, creating at least four Treasure tokens.": "《波止場の恐喝者》の誘発型能力を解決し、宝物・トークンを4個以上生成する。",
+    "Activate three Treasure tokens by tapping and sacrificing them, adding three mana of any color.": "宝物・トークン3個をそれぞれタップして生け贄に捧げ、好きな色のマナを合計3点加える。",
+    "Activate Basalt Monolith's last ability by paying {3}, untapping it.": "(3)を支払って《玄武岩のモノリス》の最後の能力を起動し、それをアンタップする。",
+    "Repeat from step 1.": "手順1から繰り返す。"
+   },
+   "evidence": [
+    {
+     "card": "Basalt Monolith",
+     "oracle_text": "This artifact doesn't untap during your untap step.\n{T}: Add {C}{C}{C}.\n{3}: Untap this artifact.",
+     "mana_cost": "{3}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/2xm/232/ja/%E7%8E%84%E6%AD%A6%E5%B2%A9%E3%81%AE%E3%83%A2%E3%83%8E%E3%83%AA%E3%82%B9-(basalt-monolith)?utm_source=api"
+    },
+    {
+     "card": "Dockside Extortionist",
+     "oracle_text": "When this creature enters, create X Treasure tokens, where X is the number of artifacts and enchantments your opponents control. (Treasure tokens are artifacts with \"{T}, Sacrifice this token: Add one mana of any color.\")",
+     "mana_cost": "{1}{R}",
+     "power": "1",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/c19/24/ja/%E6%B3%A2%E6%AD%A2%E5%A0%B4%E3%81%AE%E6%81%90%E5%96%9D%E8%80%85-(dockside-extortionist)?utm_source=api"
+    },
+    {
+     "card": "Eldrazi Displacer",
+     "oracle_text": "Devoid (This card has no color.)\n{2}{C}: Exile another target creature, then return it to the battlefield tapped under its owner's control. ({C} represents colorless mana.)",
+     "mana_cost": "{2}{W}",
+     "power": "3",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/m3c/169/ja/%E5%A4%89%E4%BD%8D%E3%82%A8%E3%83%AB%E3%83%89%E3%83%A9%E3%83%BC%E3%82%B8-(eldrazi-displacer)?utm_source=api"
+    }
+   ],
+   "verification": "The Monolith produces CCC, exactly paying Eldrazi Displacer's 2C activation. Dockside creates N Treasures, where N>=4. Sacrifice 3 to generate the 3 mana required to untap the Monolith; N-3>=1 Treasures remain. The starting permanent configuration is restored, so each loop gains at least one Treasure. These can be converted into colored mana, or used to repeatedly untap the Monolith for colorless mana."
+  },
+  {
+   "id": "3327-3719-5291",
+   "status": "verified_local_repair",
+   "reason": "The final source step has an unresolved question mark. The full loop returns to the state immediately before step 5, with one more Treasure.",
+   "expected_original": {
+    "desc": "Cast Cursed Mirror by paying {2}{R}, choosing to have it enter the battlefield as a copy of Ruthless Technomancer.\nWhen Cursed Mirror enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate four Treasures by tapping and sacrificing them, adding {2}{B}{R}.\nCast Dargo from the command zone by paying {R} and sacrificing Ruthless Technomancer.\nActivate Cursed Mirror by paying {2}{B} and sacrificing two Treasures, returning Ruthless Technomancer from your graveyard to the battelfield.\nWhen Ruthless Technomancer enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate four Treasures by tapping and sacrificing them, adding {2}{B}{R}.\nRepeat from step ?."
+   },
+   "set": {
+    "desc": "Cast Cursed Mirror by paying {2}{R}, choosing to have it enter the battlefield as a copy of Ruthless Technomancer.\nWhen Cursed Mirror enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate four Treasures by tapping and sacrificing them, adding {2}{B}{R}.\nCast Dargo from the command zone by paying {R} and sacrificing Ruthless Technomancer.\nActivate Cursed Mirror by paying {2}{B} and sacrificing two Treasures, returning Ruthless Technomancer from your graveyard to the battlefield.\nWhen Ruthless Technomancer enters the battlefield, it triggers, causing you to sacrifice Dargo and create seven Treasure tokens.\nChoose to return Dargo to the command zone from your graveyard.\nActivate four Treasures by tapping and sacrificing them, adding {2}{B}{R}.\nRepeat from step 5."
+   },
+   "translations": {
+    "Repeat from step 5.": "手順5から繰り返す。",
+    "Activate Cursed Mirror by paying {2}{B} and sacrificing two Treasures, returning Ruthless Technomancer from your graveyard to the battlefield.": "(2)(黒)を支払い宝物2つを生け贄に捧げて《呪われた鏡》を起動し、《無情な屍技術師》を墓地から戦場に戻す。"
+   },
+   "evidence": [
+    {
+     "card": "Dargo, the Shipwrecker",
+     "oracle_text": "As an additional cost to cast this spell, you may sacrifice any number of artifacts and/or creatures. This spell costs {2} less to cast for each permanent sacrificed this way and {2} less to cast for each other artifact or creature you've sacrificed this turn.\nTrample\nPartner (You can have two commanders if both have partner.)",
+     "mana_cost": "{6}{R}",
+     "power": "7",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/cmr/172/ja/%E8%88%B9%E5%A3%8A%E3%81%97%E3%80%81%E3%83%80%E3%83%BC%E3%82%B4-(dargo-the-shipwrecker)?utm_source=api"
+    },
+    {
+     "card": "Ruthless Technomancer",
+     "oracle_text": "When this creature enters, you may sacrifice another creature you control. If you do, create a number of Treasure tokens equal to that creature's power.\n{2}{B}, Sacrifice X artifacts: Return target creature card with power X or less from your graveyard to the battlefield. X can't be 0.",
+     "mana_cost": "{3}{B}",
+     "power": "2",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/j25/484/ja/%E7%84%A1%E6%83%85%E3%81%AA%E5%B1%8D%E6%8A%80%E8%A1%93%E5%B8%AB-(ruthless-technomancer)?utm_source=api"
+    },
+    {
+     "card": "Cursed Mirror",
+     "oracle_text": "{T}: Add {R}.\nAs this artifact enters, you may have it become a copy of any creature on the battlefield until end of turn, except it has haste.",
+     "mana_cost": "{2}{R}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/mh3/279/ja/%E5%91%AA%E3%82%8F%E3%82%8C%E3%81%9F%E9%8F%A1-(cursed-mirror)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "before_step_5": "Dargo is in the command zone, Ruthless Technomancer is on the battlefield, Cursed Mirror is a Technomancer copy, three Treasures remain, and 2BR is floating.",
+    "step_5_to_9": "Pay R and sacrifice the original Technomancer to cast Dargo. Pay 2B and sacrifice two Treasures to return Technomancer. Its ETB sacrifices Dargo and creates seven Treasures. Move Dargo to the command zone; activate four Treasures for 2BR. This restores the pre-step-5 configuration with four rather than three Treasures. Therefore repeat from step 5.",
+    "existing_prerequisite": "The existing source prerequisite n=t-1 is stronger than the bound needed for this displayed sequence but is sufficient, so it is not changed."
+   }
+  },
+  {
+   "id": "539-2034-3534-5003",
+   "status": "verified_local_repair",
+   "reason": "Dryad Arbor is absent from uses and was not the sacrificed creature. Nim Deathmantle returns the same nontoken creature that died, so the return must be Ashaya. The advertised mana and accumulated-token results are conditional on the optional extra hasty creature; show that condition in the result labels and explain the resource distinction.",
+   "expected_original": {
+    "notable": "You control seven or more lands with different names.",
+    "desc": "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.\nWhen Ashaya dies, Nim Deathmantle triggers, causing you to pay {4} to return Dryad Arbor from your graveyard to the battlefield, and attaching Nim Deathmantle to it.\nWhen Ashaya enters the battlefield, Field of the Dead triggers, creating a creature token.\nActivate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.\nRepeat.\nIf you control a nontoken creature that has haste, you may instead sacrifice it, and then tap it each iteration to get infinite green mana and colorless mana.",
+    "produces": [
+     {
+      "name": "Infinite creature tokens",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite colorless mana",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite green mana",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite landfall triggers",
+      "quantity": 1
+     }
+    ]
+   },
+   "set": {
+    "notable": "You control seven or more lands with different names.\nThe mana and accumulated creature-token results below use the optional extension with another nontoken creature you own and control that has haste every time it returns to the battlefield.",
+    "desc": "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.\nWhen Ashaya dies, Nim Deathmantle triggers; pay {4} to return Ashaya from your graveyard to the battlefield and attach Nim Deathmantle to it.\nWhen Ashaya enters the battlefield as a land, Field of the Dead triggers, creating a 2/2 black Zombie creature token.\nActivate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.\nRepeat steps 1-4. This base loop restores the two mana used to start it; it does not accumulate mana or creature tokens.\nFor the optional mana extension, keep Ashaya on the battlefield and sacrifice and return the additional hasty nontoken creature instead.\nBefore sacrificing that creature each iteration, tap it for {G} using the Forest ability granted by Ashaya. Sacrifice the landfall token as in step 4. Each iteration then gains one green mana.\nAfter accumulating enough green mana, pay Nim Deathmantle's {4} with {C}{C} from sacrificing the hasty creature and {G}{G}, and do not sacrifice the landfall token. Each such iteration consumes one net green mana and leaves one additional creature token.\nYou can sacrifice any retained creature tokens to Ashnod's Altar for {C}{C} each, obtaining arbitrarily much colorless mana as well.",
+    "produces": [
+     {
+      "name": "Infinite creature tokens (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite colorless mana (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite green mana (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite landfall triggers",
+      "quantity": 1
+     }
+    ]
+   },
+   "translations": {
+    "The mana and accumulated creature-token results below use the optional extension with another nontoken creature you own and control that has haste every time it returns to the battlefield.": "以下のマナや蓄積するクリーチャー・トークンの結果には、あなたがオーナーでコントロールしており、戦場に戻るたびに速攻を持つ、他の非トークン・クリーチャーを使う追加手順が必要である。",
+    "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.": "《野生の魂、アシャヤ》を生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "When Ashaya dies, Nim Deathmantle triggers; pay {4} to return Ashaya from your graveyard to the battlefield and attach Nim Deathmantle to it.": "《野生の魂、アシャヤ》が死亡すると《屍賊の死のマント》が誘発する。(4)を支払い、《野生の魂、アシャヤ》を墓地から戦場に戻し、《屍賊の死のマント》をそれにつける。",
+    "When Ashaya enters the battlefield as a land, Field of the Dead triggers, creating a 2/2 black Zombie creature token.": "《野生の魂、アシャヤ》が土地として戦場に出ると、《死者の原野》が誘発し、黒の2/2のゾンビ・クリーチャー・トークン1体を生成する。",
+    "Activate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.": "生成したクリーチャー・トークンを生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "Repeat steps 1-4. This base loop restores the two mana used to start it; it does not accumulate mana or creature tokens.": "手順1～4を繰り返す。この基本ループでは開始時のマナ2点が戻るだけで、マナや戦場のクリーチャー・トークンの数は増えない。",
+    "For the optional mana extension, keep Ashaya on the battlefield and sacrifice and return the additional hasty nontoken creature instead.": "追加の無限マナ手順を使う場合は、《野生の魂、アシャヤ》を戦場に残し、代わりに速攻を持つ他の非トークン・クリーチャーを生け贄に捧げて戻す。",
+    "Before sacrificing that creature each iteration, tap it for {G} using the Forest ability granted by Ashaya. Sacrifice the landfall token as in step 4. Each iteration then gains one green mana.": "各周でそのクリーチャーを生け贄に捧げる前に、《野生の魂、アシャヤ》によって得た森の能力でタップし、(緑)を加える。上陸で生成したトークンは手順4のとおり生け贄に捧げる。これにより1周ごとに緑マナが1点増える。",
+    "After accumulating enough green mana, pay Nim Deathmantle's {4} with {C}{C} from sacrificing the hasty creature and {G}{G}, and do not sacrifice the landfall token. Each such iteration consumes one net green mana and leaves one additional creature token.": "十分な緑マナを貯めた後は、《屍賊の死のマント》の(4)を、速攻を持つクリーチャーを生け贄にして得た(◇)(◇)と(緑)(緑)で支払い、上陸で生成したトークンを生け贄に捧げず残す。この手順では1周ごとに緑マナが差し引き1点減り、クリーチャー・トークンが1体増える。",
+    "You can sacrifice any retained creature tokens to Ashnod's Altar for {C}{C} each, obtaining arbitrarily much colorless mana as well.": "残したクリーチャー・トークンを《アシュノッドの供犠台》で生け贄に捧げれば、1体につき(◇)(◇)を得られるため、無色マナも任意の量を得られる。"
+   },
+   "feature_translations": {
+    "Infinite creature tokens (with an additional hasty nontoken creature)": "無限のクリーチャー・トークン（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+    "Infinite colorless mana (with an additional hasty nontoken creature)": "無限の無色マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+    "Infinite green mana (with an additional hasty nontoken creature)": "無限の緑マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）"
+   },
+   "evidence": [
+    {
+     "card": "Ashaya, Soul of the Wild",
+     "oracle_text": "Ashaya's power and toughness are each equal to the number of lands you control.\nNontoken creatures you control are Forest lands in addition to their other types. (They're still affected by summoning sickness.)",
+     "mana_cost": "{3}{G}{G}",
+     "power": "*",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/znr/358/ja/%E9%87%8E%E7%94%9F%E3%81%AE%E9%AD%82%E3%80%81%E3%82%A2%E3%82%B7%E3%83%A3%E3%83%A4-(ashaya-soul-of-the-wild)?utm_source=api"
+    },
+    {
+     "card": "Nim Deathmantle",
+     "oracle_text": "Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhenever a nontoken creature is put into your graveyard from the battlefield, you may pay {4}. If you do, return that card to the battlefield and attach this Equipment to it.\nEquip {4}",
+     "mana_cost": "{2}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/2x2/309/ja/%E5%B1%8D%E8%B3%8A%E3%81%AE%E6%AD%BB%E3%81%AE%E3%83%9E%E3%83%B3%E3%83%88-(nim-deathmantle)?utm_source=api"
+    },
+    {
+     "card": "Ashnod's Altar",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "mana_cost": "{3}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/brr/4/ja/%E3%82%A2%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%83%E3%83%89%E3%81%AE%E4%BE%9B%E7%8A%A0%E5%8F%B0-(ashnods-altar)?utm_source=api"
+    },
+    {
+     "card": "Field of the Dead",
+     "oracle_text": "This land enters tapped.\n{T}: Add {C}.\nWhenever this land or another land you control enters, if you control seven or more lands with different names, create a 2/2 black Zombie creature token.",
+     "mana_cost": null,
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/m20/247/ja/%E6%AD%BB%E8%80%85%E3%81%AE%E5%8E%9F%E9%87%8E-(field-of-the-dead)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "base_loop": "Start with two mana. Sacrificing Ashaya produces CC, for four total; pay four to return Ashaya. Ashaya enters as a Forest and triggers the landfall token producer. Sacrifice the one token for CC. This restores the starting two mana and no token remains. ETB/LTB/death/sacrifice/landfall events repeat indefinitely, but neither mana nor the count of tokens accumulates.",
+    "optional_green_mana": "Keep Ashaya in play and loop an additional nontoken creature that you own and that is able to tap immediately every time it returns. Each cycle, tap that creature for G before sacrificing it. Pay the Deathmantle cost using four colorless mana, then sacrifice the landfall token to restore CC. The green mana is retained, adding G each cycle.",
+    "optional_tokens_and_colorless_mana": "After storing K green mana, loop the hasty creature K times while paying Deathmantle with the CC from that creature and GG. Tapping the creature adds G, so the net green cost is one per loop. Retain each token, obtaining K tokens while preserving the CC seed. Sacrificing those retained tokens adds 2K colorless mana. Because K is arbitrary, both conditional outputs are valid.",
+    "haste_requirement": "A one-time haste effect that disappears when the creature changes zones is insufficient; haste must be present on every return. The extra creature must be owned by the player so that it goes to that player's graveyard and triggers their Deathmantle.",
+    "field_of_the_dead": "For the Field of the Dead variant, keep the existing seven-different-land-names requirement. It must hold when the landfall ability triggers and resolves. Ashaya's return restores its static Forest effect; existing creatures merely becoming lands does not itself trigger landfall."
+   }
+  },
+  {
+   "id": "539-2034-5003-7705",
+   "status": "verified_local_repair",
+   "reason": "Dryad Arbor is absent from uses and was not the sacrificed creature. Nim Deathmantle returns the same nontoken creature that died, so the return must be Ashaya. The advertised mana and accumulated-token results are conditional on the optional extra hasty creature; show that condition in the result labels and explain the resource distinction.",
+   "expected_original": {
+    "notable": "",
+    "desc": "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.\nWhen Ashaya dies, Nim Deathmantle triggers, causing you to pay {4} to return Dryad Arbor from your graveyard to the battlefield, and attaching Nim Deathmantle to it.\nWhen Ashaya enters the battlefield, Mole Man triggers, creating a 1/1 Minion creature token.\nActivate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.\nRepeat.\nIf you control a nontoken creature that has haste, you may instead sacrifice it, and then tap it each iteration to get infinite green mana and colorless mana.",
+    "produces": [
+     {
+      "name": "Infinite creature tokens",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite colorless mana",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite green mana",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite landfall triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     }
+    ]
+   },
+   "set": {
+    "notable": "The mana and accumulated creature-token results below use the optional extension with another nontoken creature you own and control that has haste every time it returns to the battlefield.",
+    "desc": "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.\nWhen Ashaya dies, Nim Deathmantle triggers; pay {4} to return Ashaya from your graveyard to the battlefield and attach Nim Deathmantle to it.\nWhen Ashaya enters the battlefield as a land, Mole Man, Moloid Master triggers, creating a 1/1 green Minion creature token named Moloid.\nActivate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.\nRepeat steps 1-4. This base loop restores the two mana used to start it; it does not accumulate mana or creature tokens.\nFor the optional mana extension, keep Ashaya on the battlefield and sacrifice and return the additional hasty nontoken creature instead.\nBefore sacrificing that creature each iteration, tap it for {G} using the Forest ability granted by Ashaya. Sacrifice the landfall token as in step 4. Each iteration then gains one green mana.\nAfter accumulating enough green mana, pay Nim Deathmantle's {4} with {C}{C} from sacrificing the hasty creature and {G}{G}, and do not sacrifice the landfall token. Each such iteration consumes one net green mana and leaves one additional creature token.\nYou can sacrifice any retained creature tokens to Ashnod's Altar for {C}{C} each, obtaining arbitrarily much colorless mana as well.",
+    "produces": [
+     {
+      "name": "Infinite creature tokens (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite colorless mana (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite green mana (with an additional hasty nontoken creature)",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite landfall triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     }
+    ]
+   },
+   "translations": {
+    "The mana and accumulated creature-token results below use the optional extension with another nontoken creature you own and control that has haste every time it returns to the battlefield.": "以下のマナや蓄積するクリーチャー・トークンの結果には、あなたがオーナーでコントロールしており、戦場に戻るたびに速攻を持つ、他の非トークン・クリーチャーを使う追加手順が必要である。",
+    "Activate Ashnod's Altar by sacrificing Ashaya, adding {C}{C}.": "《野生の魂、アシャヤ》を生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "When Ashaya dies, Nim Deathmantle triggers; pay {4} to return Ashaya from your graveyard to the battlefield and attach Nim Deathmantle to it.": "《野生の魂、アシャヤ》が死亡すると《屍賊の死のマント》が誘発する。(4)を支払い、《野生の魂、アシャヤ》を墓地から戦場に戻し、《屍賊の死のマント》をそれにつける。",
+    "When Ashaya enters the battlefield as a land, Mole Man, Moloid Master triggers, creating a 1/1 green Minion creature token named Moloid.": "《野生の魂、アシャヤ》が土地として戦場に出ると、《モロイドの支配者、モールマン》が誘発し、モロイドという名前の緑の1/1のミニオン・クリーチャー・トークン1体を生成する。",
+    "Activate Ashnod's Altar by sacrificing the creature token, adding {C}{C}.": "生成したクリーチャー・トークンを生け贄に捧げて《アシュノッドの供犠台》を起動し、(◇)(◇)を加える。",
+    "Repeat steps 1-4. This base loop restores the two mana used to start it; it does not accumulate mana or creature tokens.": "手順1～4を繰り返す。この基本ループでは開始時のマナ2点が戻るだけで、マナや戦場のクリーチャー・トークンの数は増えない。",
+    "For the optional mana extension, keep Ashaya on the battlefield and sacrifice and return the additional hasty nontoken creature instead.": "追加の無限マナ手順を使う場合は、《野生の魂、アシャヤ》を戦場に残し、代わりに速攻を持つ他の非トークン・クリーチャーを生け贄に捧げて戻す。",
+    "Before sacrificing that creature each iteration, tap it for {G} using the Forest ability granted by Ashaya. Sacrifice the landfall token as in step 4. Each iteration then gains one green mana.": "各周でそのクリーチャーを生け贄に捧げる前に、《野生の魂、アシャヤ》によって得た森の能力でタップし、(緑)を加える。上陸で生成したトークンは手順4のとおり生け贄に捧げる。これにより1周ごとに緑マナが1点増える。",
+    "After accumulating enough green mana, pay Nim Deathmantle's {4} with {C}{C} from sacrificing the hasty creature and {G}{G}, and do not sacrifice the landfall token. Each such iteration consumes one net green mana and leaves one additional creature token.": "十分な緑マナを貯めた後は、《屍賊の死のマント》の(4)を、速攻を持つクリーチャーを生け贄にして得た(◇)(◇)と(緑)(緑)で支払い、上陸で生成したトークンを生け贄に捧げず残す。この手順では1周ごとに緑マナが差し引き1点減り、クリーチャー・トークンが1体増える。",
+    "You can sacrifice any retained creature tokens to Ashnod's Altar for {C}{C} each, obtaining arbitrarily much colorless mana as well.": "残したクリーチャー・トークンを《アシュノッドの供犠台》で生け贄に捧げれば、1体につき(◇)(◇)を得られるため、無色マナも任意の量を得られる。"
+   },
+   "feature_translations": {
+    "Infinite creature tokens (with an additional hasty nontoken creature)": "無限のクリーチャー・トークン（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+    "Infinite colorless mana (with an additional hasty nontoken creature)": "無限の無色マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+    "Infinite green mana (with an additional hasty nontoken creature)": "無限の緑マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）"
+   },
+   "evidence": [
+    {
+     "card": "Ashaya, Soul of the Wild",
+     "oracle_text": "Ashaya's power and toughness are each equal to the number of lands you control.\nNontoken creatures you control are Forest lands in addition to their other types. (They're still affected by summoning sickness.)",
+     "mana_cost": "{3}{G}{G}",
+     "power": "*",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/znr/358/ja/%E9%87%8E%E7%94%9F%E3%81%AE%E9%AD%82%E3%80%81%E3%82%A2%E3%82%B7%E3%83%A3%E3%83%A4-(ashaya-soul-of-the-wild)?utm_source=api"
+    },
+    {
+     "card": "Nim Deathmantle",
+     "oracle_text": "Equipped creature gets +2/+2, has intimidate, and is a black Zombie. (A creature with intimidate can't be blocked except by artifact creatures and/or creatures that share a color with it.)\nWhenever a nontoken creature is put into your graveyard from the battlefield, you may pay {4}. If you do, return that card to the battlefield and attach this Equipment to it.\nEquip {4}",
+     "mana_cost": "{2}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/2x2/309/ja/%E5%B1%8D%E8%B3%8A%E3%81%AE%E6%AD%BB%E3%81%AE%E3%83%9E%E3%83%B3%E3%83%88-(nim-deathmantle)?utm_source=api"
+    },
+    {
+     "card": "Ashnod's Altar",
+     "oracle_text": "Sacrifice a creature: Add {C}{C}.",
+     "mana_cost": "{3}",
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/brr/4/ja/%E3%82%A2%E3%82%B7%E3%83%A5%E3%83%8E%E3%83%83%E3%83%89%E3%81%AE%E4%BE%9B%E7%8A%A0%E5%8F%B0-(ashnods-altar)?utm_source=api"
+    },
+    {
+     "card": "Mole Man, Moloid Master",
+     "oracle_text": "You may play lands from your graveyard.\nLandfall — Whenever a land you control enters, create a 1/1 green Minion creature token named Moloid with \"Whenever this token attacks, you may mill a card.\"",
+     "mana_cost": "{2}{G}",
+     "power": "1",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/msh/177/ja/%E3%83%A2%E3%83%AD%E3%82%A4%E3%83%89%E3%81%AE%E6%94%AF%E9%85%8D%E8%80%85%E3%80%81%E3%83%A2%E3%83%BC%E3%83%AB%E3%83%9E%E3%83%B3-(mole-man-moloid-master)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "base_loop": "Start with two mana. Sacrificing Ashaya produces CC, for four total; pay four to return Ashaya. Ashaya enters as a Forest and triggers the landfall token producer. Sacrifice the one token for CC. This restores the starting two mana and no token remains. ETB/LTB/death/sacrifice/landfall events repeat indefinitely, but neither mana nor the count of tokens accumulates.",
+    "optional_green_mana": "Keep Ashaya in play and loop an additional nontoken creature that you own and that is able to tap immediately every time it returns. Each cycle, tap that creature for G before sacrificing it. Pay the Deathmantle cost using four colorless mana, then sacrifice the landfall token to restore CC. The green mana is retained, adding G each cycle.",
+    "optional_tokens_and_colorless_mana": "After storing K green mana, loop the hasty creature K times while paying Deathmantle with the CC from that creature and GG. Tapping the creature adds G, so the net green cost is one per loop. Retain each token, obtaining K tokens while preserving the CC seed. Sacrificing those retained tokens adds 2K colorless mana. Because K is arbitrary, both conditional outputs are valid.",
+    "haste_requirement": "A one-time haste effect that disappears when the creature changes zones is insufficient; haste must be present on every return. The extra creature must be owned by the player so that it goes to that player's graveyard and triggers their Deathmantle.",
+    "field_of_the_dead": "For the Field of the Dead variant, keep the existing seven-different-land-names requirement. It must hold when the landfall ability triggers and resolves. Ashaya's return restores its static Forest effect; existing creatures merely becoming lands does not itself trigger landfall."
+   }
+  },
+  {
+   "id": "2198-4249-4499",
+   "status": "verified_local_repair",
+   "reason": "The source swaps the relevant actions: Emiel blinks Deceiver Exarch; Exarch untaps Nykthos. Nykthos must produce the color whose devotion is at least six, rather than arbitrarily choosing an unrelated color.",
+   "expected_original": {
+    "notable": "You have at least six devotion to any color.",
+    "desc": "Activate Nykthos' second ability by paying {2} and tapping it, adding at least six mana of any color.\nActivate Emiel by paying {3}, untapping Deceiver Exarch.\nWhen Deceiver Exarch enters the battlefield, it triggers, blinking Nykthos.\nRepeat."
+   },
+   "set": {
+    "notable": "You have at least six devotion to any color.\nNykthos is untapped.",
+    "desc": "Activate Nykthos' second ability by paying {2} and tapping it, choosing a color to which your devotion is at least six and adding that much mana of that color.\nActivate Emiel by paying {3}, exiling Deceiver Exarch and returning it to the battlefield.\nWhen Deceiver Exarch enters the battlefield, resolve its triggered ability to untap Nykthos.\nDo not pay for Emiel's optional +1/+1 counter trigger.\nRepeat steps 1-4. Each iteration spends five mana and produces at least six, gaining at least one mana of the chosen color.\nAfter accumulating arbitrarily much mana, you can repeatedly blink Deceiver Exarch and choose to untap any other permanent you control instead."
+   },
+   "translations": {
+    "Nykthos is untapped.": "《ニクスの祭殿、ニクソス》がアンタップ状態である。",
+    "Activate Nykthos' second ability by paying {2} and tapping it, choosing a color to which your devotion is at least six and adding that much mana of that color.": "(2)を支払い《ニクスの祭殿、ニクソス》をタップして2つ目の能力を起動する。信心が6以上ある色を選び、その信心に等しい点数の、その色のマナを加える。",
+    "Activate Emiel by paying {3}, exiling Deceiver Exarch and returning it to the battlefield.": "(3)を支払って《祝福されたエミエル》を起動し、《詐欺師の総督》を追放してから戦場に戻す。",
+    "When Deceiver Exarch enters the battlefield, resolve its triggered ability to untap Nykthos.": "《詐欺師の総督》が戦場に出たときの誘発型能力を解決し、《ニクスの祭殿、ニクソス》をアンタップする。",
+    "Do not pay for Emiel's optional +1/+1 counter trigger.": "《祝福されたエミエル》の+1/+1カウンターを置く任意の誘発型能力には、マナを支払わない。",
+    "Repeat steps 1-4. Each iteration spends five mana and produces at least six, gaining at least one mana of the chosen color.": "手順1～4を繰り返す。1周につきマナを5点消費して6点以上生成するので、選んだ色のマナが差し引き1点以上増える。",
+    "After accumulating arbitrarily much mana, you can repeatedly blink Deceiver Exarch and choose to untap any other permanent you control instead.": "任意の量のマナを貯めた後は、《詐欺師の総督》を繰り返し明滅させ、代わりにあなたの他のパーマネントを選んでアンタップできる。"
+   },
+   "evidence": [
+    {
+     "card": "Emiel the Blessed",
+     "oracle_text": "{3}: Exile another target creature you control, then return it to the battlefield under its owner's control.\nWhenever another creature you control enters, you may pay {G/W}. If you do, put a +1/+1 counter on it. If it's a Unicorn, put two +1/+1 counters on it instead. ({G/W} can be paid with either {G} or {W}.)",
+     "mana_cost": "{2}{W}{W}",
+     "power": "4",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/j22/180/ja/%E7%A5%9D%E7%A6%8F%E3%81%95%E3%82%8C%E3%81%9F%E3%82%A8%E3%83%9F%E3%82%A8%E3%83%AB-(emiel-the-blessed)?utm_source=api"
+    },
+    {
+     "card": "Deceiver Exarch",
+     "oracle_text": "Flash (You may cast this spell any time you could cast an instant.)\nWhen this creature enters, choose one —\n• Untap target permanent you control.\n• Tap target permanent an opponent controls.",
+     "mana_cost": "{2}{U}",
+     "power": "1",
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/c13/37/ja/%E8%A9%90%E6%AC%BA%E5%B8%AB%E3%81%AE%E7%B7%8F%E7%9D%A3-(deceiver-exarch)?utm_source=api"
+    },
+    {
+     "card": "Nykthos, Shrine to Nyx",
+     "oracle_text": "{T}: Add {C}.\n{2}, {T}: Choose a color. Add an amount of mana of that color equal to your devotion to that color. (Your devotion to a color is the number of mana symbols of that color in the mana costs of permanents you control.)",
+     "mana_cost": null,
+     "power": null,
+     "source": "current repository docs/metacube/data/cards.json",
+     "card_url": "https://scryfall.com/card/ths/223/ja/%E3%83%8B%E3%82%AF%E3%82%B9%E3%81%AE%E7%A5%AD%E6%AE%BF%E3%80%81%E3%83%8B%E3%82%AF%E3%82%BD%E3%82%B9-(nykthos-shrine-to-nyx)?utm_source=api"
+    }
+   ],
+   "verification": {
+    "mana": "Start with the source two mana. Nykthos costs two and generates D mana, where D>=6. Emiel costs three. The end-of-loop pool is D-3, compared with the starting two; net D-5>=1. Nykthos is untapped again and Exarch has returned, so devotion is restored before each subsequent Nykthos activation.",
+    "color": "The qualifying devotion can be to any single color, not necessarily blue. Only a color meeting that threshold produces the stated six or more mana.",
+    "optional_trigger": "Emiel also triggers when Exarch returns. Declining the optional payment preserves the stated mana recurrence; it is legal to do so."
+   }
+  },
+  {
+   "id": "2353-6574",
+   "status": "verified_local_repair",
+   "reason": "The draw-on-life-loss ability is on Kefka's back face and operates only during your turn.",
+   "expected_original": {
+    "notable": ""
+   },
+   "set": {
+    "notable": "It is your turn.\nKefka is transformed with its back face up."
+   },
+   "evidence": "Kefka, Ruler of Ruin: Whenever an opponent loses life during your turn, you draw that many cards."
+  }
+ ],
+ "excluded": [
+  {
+   "id": "618-3908--112",
+   "reason": "The initial copied/not-copied states conflict, and the instructions apply the legend rule to a nonlegendary Spark Double copy.",
+   "sourceRecord": {
+    "id": "618-3908--112",
+    "uses": [
+     {
+      "name": "Kiki-Jiki, Mirror Breaker",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519"
+     },
+     {
+      "name": "Spark Double",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "not copying anything",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "8dcb35e5-ae44-455f-86e3-4a77d496ff34"
+     }
+    ],
+    "requires": [
+     {
+      "template": {
+       "id": 112,
+       "name": "Effects that Alter a Creature's Power/Toughness (Anthem Effects)",
+       "scryfallQuery": null,
+       "scryfallApi": null
+      },
+      "zoneLocations": [
+       "B"
+      ],
+      "battlefieldCardState": "",
+      "exileCardState": "",
+      "libraryCardState": "",
+      "graveyardCardState": "",
+      "mustBeCommander": false,
+      "quantity": 1,
+      "name": "Effects that Alter a Creature's Power/Toughness (Anthem Effects)",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": ""
+     }
+    ],
+    "produces": [
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite tapped creature tokens until end of turn",
+      "quantity": 1
+     }
+    ],
+    "notable": "Spark Double is a copy of Kiki-Jiki.",
+    "easy": "",
+    "desc": "Activate Kiki-Jiki by tapping it, creating a token copy of Spark Double that has haste. Choose to have Spark Double enter as a copy of Kiki-Jiki.\nPut the oldest Kiki-Jiki into the graveyard due to the legend rule.\nRepeat step 1 using the Spark Double token instead.\nActivate Spark Double by tapping it, creating a token copy of itself with haste that will be sacrificed at the next end step.\nThe Spark Double token enters the battlefield as a nonlegendary copy of Kiki-Jiki with an additional +1/+1 counter.\nActivate the Spark Double token by tapping it, creating a token copy of itself with haste, exile that token at the end of turn.\nRepeat from step 2.",
+    "mana": "",
+    "identity": "UR",
+    "mv": 0,
+    "pop": 2055,
+    "status": "OK"
+   }
+  },
+  {
+   "id": "618-5361--112",
+   "reason": "The initial copied/not-copied states conflict, and the Auton Soldier instructions mix incompatible copy, legend-rule, counter and exile behavior.",
+   "sourceRecord": {
+    "id": "618-5361--112",
+    "uses": [
+     {
+      "name": "Kiki-Jiki, Mirror Breaker",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "a34b7416-cfe3-4a1e-a8c1-a3056b747519"
+     },
+     {
+      "name": "Auton Soldier",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "not copying anything",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "94357494-4ccc-43d4-b2d4-351581cbf9b6"
+     }
+    ],
+    "requires": [
+     {
+      "template": {
+       "id": 112,
+       "name": "Effects that Alter a Creature's Power/Toughness (Anthem Effects)",
+       "scryfallQuery": null,
+       "scryfallApi": null
+      },
+      "zoneLocations": [
+       "B"
+      ],
+      "battlefieldCardState": "",
+      "exileCardState": "",
+      "libraryCardState": "",
+      "graveyardCardState": "",
+      "mustBeCommander": false,
+      "quantity": 1,
+      "name": "Effects that Alter a Creature's Power/Toughness (Anthem Effects)",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": ""
+     }
+    ],
+    "produces": [
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite death triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature sacrifice triggers",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite tapped creature tokens until end of turn",
+      "quantity": 1
+     }
+    ],
+    "notable": "Auton Soldier is a copy of Kiki-Jiki.",
+    "easy": "",
+    "desc": "Activate Kiki-Jiki by tapping it, creating a token copy of Auton Soldier that has haste. Choose to have Auton Soldier enter as a copy of Kiki-Jiki.\nPut the oldest Kiki-Jiki into the graveyard due to the legend rule.\nRepeat step 1 using the Auton Soldier token instead.\nActivate Auton Soldier by tapping it, creating a token copy of itself with haste that will be sacrificed at the next end step.\nThe Auton Soldier token enters the battlefield as a nonlegendary copy of Kiki-Jiki with an additional +1/+1 counter.\nActivate the Auton Soldier token by tapping it, creating a token copy of itself with haste, exile that token at the end of turn.\nRepeat from step 2.",
+    "mana": "",
+    "identity": "UR",
+    "mv": 0,
+    "pop": 1605,
+    "status": "OK"
+   }
+  },
+  {
+   "id": "513-3682",
+   "reason": "The list omits its additional castable permanent, refers to absent Sol Ring instead of Mox Amber, and spending one mana per cycle does not yield the stated net mana.",
+   "sourceRecord": {
+    "id": "513-3682",
+    "uses": [
+     {
+      "name": "Hullbreaker Horror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "d4a84e78-d9b9-4c67-8a4b-4329e65f0f15"
+     },
+     {
+      "name": "Mox Amber",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "7a43bd27-fdd8-41f0-9bc4-92568f3408f1"
+     }
+    ],
+    "requires": [],
+    "produces": [
+     {
+      "name": "Infinite creature ETB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite creature LTB",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite colored mana",
+      "quantity": 1
+     },
+     {
+      "name": "Infinite storm count",
+      "quantity": 1
+     }
+    ],
+    "notable": "You control a legendary creature that has a color that matches the mana symbol in the other permanent's mana cost.",
+    "easy": "",
+    "desc": "Activate Mox Amber by tapping it, adding {1}.\nCast the permanent by paying at most one colored mana.\nHullbreaker Horror triggers, returning Sol Ring from the battlefield to your hand.\nCast Mox Amber by paying {0}\nHullbreaker Horror triggers, returning the permanent cast in step 2 from the battlefield to your hand.\nRepeat.",
+    "mana": "",
+    "identity": "U",
+    "mv": 0,
+    "pop": 70953,
+    "status": "OK"
+   }
+  }
+ ],
+ "templateExampleNotes": [
+  {
+   "id": "4222-5479-6702--119",
+   "templateId": 119
+  },
+  {
+   "id": "4289-4499--85--92",
+   "templateId": 92
+  },
+  {
+   "id": "4289-4499--85--92",
+   "templateId": 85
+  },
+  {
+   "id": "618-2897--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3122--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3455--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3504--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3668--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3680--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-3734--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-4089--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-4753--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-5400--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-6558--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-7193--112",
+   "templateId": 112
+  },
+  {
+   "id": "618-745--112",
+   "templateId": 112
+  },
+  {
+   "id": "971-4222-6702--119",
+   "templateId": 119
+  }
+ ]
+}

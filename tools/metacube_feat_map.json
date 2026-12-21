@@ -239,5 +239,22 @@
  "Opponents can't resolve any spell for the rest of the game": "対戦相手はこのゲームの残りの間、呪文を解決できない",
  "Players can only cast one spell per turn": "各プレイヤーは1ターンに1つしか呪文を唱えられない",
  "Skip your draw steps": "自分のドロー・ステップを飛ばす",
- "You control one opponent on each of their turns": "対戦相手1人の各ターンにそのプレイヤーをコントロールする"
+ "You control one opponent on each of their turns": "対戦相手1人の各ターンにそのプレイヤーをコントロールする",
+ "Destroy all lands opponents control": "対戦相手がコントロールしている土地をすべて破壊",
+ "Each opponent loses the game": "各対戦相手がゲームに敗北",
+ "Exile all nonland permanents opponents control": "対戦相手がコントロールしている土地でないパーマネントをすべて追放",
+ "Infinite +1/+1 counters on certain creatures": "特定のクリーチャーに無限の+1/+1カウンター",
+ "Infinite copies of creatures you control": "自軍のクリーチャーの無限のコピー",
+ "Infinite copies of instant or sorcery spells you cast": "自分が唱えるインスタント呪文やソーサリー呪文の無限のコピー",
+ "Infinite copies of permanents opponents control": "対戦相手がコントロールしているパーマネントの無限のコピー",
+ "Infinite mana a specific creature can produce": "特定のクリーチャーが生み出せる無限マナ",
+ "Infinite proliferate": "無限の増殖",
+ "Near-infinite mana artifacts you control can produce": "自軍のアーティファクトが生み出せる、ほぼ無限のマナ",
+ "Put all land cards from your library and graveyard onto the battlefield": "自分のライブラリーと墓地にあるすべての土地カードを戦場に出す",
+ "Put all lands from your library and graveyard onto the battlefield tapped": "自分のライブラリーと墓地にあるすべての土地カードをタップ状態で戦場に出す",
+ "Tap all creatures opponents control": "対戦相手がコントロールしているすべてのクリーチャーをタップ",
+ "Tap all permanents your opponents control": "対戦相手がコントロールしているすべてのパーマネントをタップ",
+ "Infinite creature tokens (with an additional hasty nontoken creature)": "無限のクリーチャー・トークン（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+ "Infinite colorless mana (with an additional hasty nontoken creature)": "無限の無色マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）",
+ "Infinite green mana (with an additional hasty nontoken creature)": "無限の緑マナ（戻るたびに速攻を持つ他の非トークン・クリーチャーを追加した場合）"
 }
