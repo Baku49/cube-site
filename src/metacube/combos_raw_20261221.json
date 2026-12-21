@@ -7222,7 +7222,7 @@
     "bf": "",
     "gy": "",
     "lib": "",
-    "ex": "",
+    "ex": "exiled by Panoptic Mirror",
     "quantity": 1,
     "oracleId": "6c1d22d4-f28e-4041-a9b6-1575e8929b61"
    }
@@ -34874,7 +34874,7 @@
     "bf": "",
     "gy": "",
     "lib": "",
-    "ex": "",
+    "ex": "exiled by Panoptic Mirror",
     "quantity": 1,
     "oracleId": "89aa65d9-2502-40b0-90b6-b25a8e9f6155"
    }
@@ -35117,7 +35117,7 @@
     "bf": "",
     "gy": "",
     "lib": "",
-    "ex": "",
+    "ex": "exiled by Panoptic Mirror",
     "quantity": 1,
     "oracleId": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e"
    }
@@ -41593,7 +41593,7 @@
     "bf": "",
     "gy": "",
     "lib": "",
-    "ex": "",
+    "ex": "exiled by Panoptic Mirror",
     "quantity": 1,
     "oracleId": "0ec36301-6282-49d4-85ea-6a46708e2f60"
    }
@@ -41643,7 +41643,7 @@
     "bf": "",
     "gy": "",
     "lib": "",
-    "ex": "",
+    "ex": "exiled by Panoptic Mirror",
     "quantity": 1,
     "oracleId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425"
    }
@@ -61751,7 +61751,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -61795,7 +61795,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{2}{U}",
@@ -82450,7 +82450,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -82494,7 +82494,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{2}{U}",
@@ -83391,7 +83391,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -83435,7 +83435,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Tainted Strike by paying {B}, giving Orcish Bowmasters infect until end of turn.\nCast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{2}{U}{B}",
@@ -83718,7 +83718,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -83762,7 +83762,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{2}{U}",
@@ -83777,7 +83777,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -83821,7 +83821,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Triumph of the Hordes by paying {2}{G}{G}, giving creatures you control infect until end of turn.\nCast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{4}{G}{G}{U}",
@@ -83836,7 +83836,7 @@
    {
     "name": "Windfall",
     "zones": [
-     "B"
+     "H"
     ],
     "cmd": false,
     "bf": "",
@@ -83880,7 +83880,7 @@
     "quantity": 1
    }
   ],
-  "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has.",
+  "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves.",
   "easy": "",
   "desc": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
   "mana": "{2}{U}",

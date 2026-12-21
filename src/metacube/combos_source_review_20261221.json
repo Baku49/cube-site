@@ -112,6 +112,12 @@
    "loops_per_state": 100,
    "net_mana_per_loop": "devotion - 5",
    "passed": true
+  },
+  "instant_sorcery_initial_zones": {
+   "checked_combos": 1151,
+   "invalid_battlefield_variants_repaired": 6,
+   "panoptic_mirror_exile_links_added": 5,
+   "scope": "Limited review of instant/sorcery battlefield and exile starting states."
   }
  },
  "cases": [
@@ -852,6 +858,939 @@
     "notable": "It is your turn.\nKefka is transformed with its back face up."
    },
    "evidence": "Kefka, Ruler of Ruin: Whenever an opponent loses life during your turn, you draw that many cards."
+  },
+  {
+   "id": "386-790-3862",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Glistening Oil",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "645a4dee-a4e0-4850-a781-522aa718827f"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Glistening Oil",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "645a4dee-a4e0-4850-a781-522aa718827f"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "731-790-3862",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Corrupted Conscience",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "c645fab4-51ac-440c-b112-57777c8f4676"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Corrupted Conscience",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "c645fab4-51ac-440c-b112-57777c8f4676"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "790-1218-3862",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Tainted Strike",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "95a53dd7-76dc-46f1-8833-fafd02ba49c4"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Tainted Strike",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "95a53dd7-76dc-46f1-8833-fafd02ba49c4"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Tainted Strike by paying {B}, giving Orcish Bowmasters infect until end of turn.\nCast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "790-3681-3862",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Grafted Exoskeleton",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "f4350c4e-7e53-4401-b889-14bed27bee9c"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Grafted Exoskeleton",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "f4350c4e-7e53-4401-b889-14bed27bee9c"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "790-3862-4179",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Triumph of the Hordes",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Triumph of the Hordes",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "3ded0c0c-40ce-4d14-a9a6-b023bc19ee0e"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Triumph of the Hordes by paying {2}{G}{G}, giving creatures you control infect until end of turn.\nCast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "790-3862-4651",
+   "status": "verified_local_repair",
+   "reason": "Windfall is a sorcery cast in the listed steps; it must start in hand, not on the battlefield. The required hand size is checked after casting Windfall and any preceding spell.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Phyresis",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "958628af-243c-4eb0-8620-5d483b6da768"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "A player has a number of cards in hand that is greater than or equal to 10 minus the lowest amount of poison counters an opponent has."
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Windfall",
+      "zones": [
+       "H"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "08becc07-28bc-4a2f-a6b0-28a2998d2f50"
+     },
+     {
+      "name": "Phyresis",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "attached to Orcish Bowmasters",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "958628af-243c-4eb0-8620-5d483b6da768"
+     },
+     {
+      "name": "Orcish Bowmasters",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "ea5103f5-27e0-4eb1-902c-7f34652d6bf3"
+     }
+    ],
+    "notable": "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.\nWhen checking your own hand, do not count Windfall or any other card cast before Windfall resolves."
+   },
+   "evidence": {
+    "source_steps": "Cast Windfall by paying {2}{U}, causing each player to discard their hand and then draw a number of cards equal to the greatest number of cards a player discarded this way.\nOrcish Bowmasters triggers for each card drawn this way, giving each opponent a poison counter for each card they drew.\nEach opponent loses the game due to having ten or more poison counters",
+    "card_type": "Sorcery",
+    "verification": "Windfall discards hands on resolution, so cards already cast cannot count toward the number drawn or the resulting poison counters."
+   }
+  },
+  {
+   "id": "1367-2468",
+   "status": "verified_local_repair",
+   "reason": "The extra-turn card must be exiled by this Panoptic Mirror, rather than merely being in exile.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Nexus of Fate",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "6c1d22d4-f28e-4041-a9b6-1575e8929b61"
+     }
+    ]
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Nexus of Fate",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "exiled by Panoptic Mirror",
+      "quantity": 1,
+      "oracleId": "6c1d22d4-f28e-4041-a9b6-1575e8929b61"
+     }
+    ]
+   },
+   "evidence": {
+    "card_ability": "Panoptic Mirror copies an instant or sorcery card exiled with it at the beginning of your upkeep.",
+    "source_steps": "At the beginning of your upkeep, Panoptic Mirror triggers, casting a copy of Nexus of Fate without paying its mana cost.\nResolve Nexus of Fate, causing you to take an extra turn after this one.\nRepeat each turn."
+   }
+  },
+  {
+   "id": "2103-2468",
+   "status": "verified_local_repair",
+   "reason": "The extra-turn card must be exiled by this Panoptic Mirror, rather than merely being in exile.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Capture of Jingzhou",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "89aa65d9-2502-40b0-90b6-b25a8e9f6155"
+     }
+    ]
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Capture of Jingzhou",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "exiled by Panoptic Mirror",
+      "quantity": 1,
+      "oracleId": "89aa65d9-2502-40b0-90b6-b25a8e9f6155"
+     }
+    ]
+   },
+   "evidence": {
+    "card_ability": "Panoptic Mirror copies an instant or sorcery card exiled with it at the beginning of your upkeep.",
+    "source_steps": "At the beginning of your upkeep, Panoptic Mirror triggers, casting a copy of Capture of Jingzhou without paying its mana cost.\nResolve Capture of Jingzhou, causing you to take an extra turn after this one.\nRepeat each turn."
+   }
+  },
+  {
+   "id": "2104-2468",
+   "status": "verified_local_repair",
+   "reason": "The extra-turn card must be exiled by this Panoptic Mirror, rather than merely being in exile.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Temporal Manipulation",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e"
+     }
+    ]
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Temporal Manipulation",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "exiled by Panoptic Mirror",
+      "quantity": 1,
+      "oracleId": "6b6ac99a-7548-4cad-9fe5-ea611618ab9e"
+     }
+    ]
+   },
+   "evidence": {
+    "card_ability": "Panoptic Mirror copies an instant or sorcery card exiled with it at the beginning of your upkeep.",
+    "source_steps": "At the beginning of your upkeep, Panoptic Mirror triggers, casting a copy of Temporal Manipulation without paying its mana cost.\nResolve Temporal Manipulation, causing you to take an extra turn after this one.\nRepeat each turn."
+   }
+  },
+  {
+   "id": "2468-4377",
+   "status": "verified_local_repair",
+   "reason": "The extra-turn card must be exiled by this Panoptic Mirror, rather than merely being in exile.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Walk the Aeons",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "0ec36301-6282-49d4-85ea-6a46708e2f60"
+     }
+    ]
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Walk the Aeons",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "exiled by Panoptic Mirror",
+      "quantity": 1,
+      "oracleId": "0ec36301-6282-49d4-85ea-6a46708e2f60"
+     }
+    ]
+   },
+   "evidence": {
+    "card_ability": "Panoptic Mirror copies an instant or sorcery card exiled with it at the beginning of your upkeep.",
+    "source_steps": "At the beginning of your upkeep, Panoptic Mirror triggers, casting a copy of Walk the Aeons without paying its mana cost.\nResolve Walk the Aeons, causing you to take an extra turn after this one.\nRepeat each turn."
+   }
+  },
+  {
+   "id": "2468-4872",
+   "status": "verified_local_repair",
+   "reason": "The extra-turn card must be exiled by this Panoptic Mirror, rather than merely being in exile.",
+   "expected_original": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Time Warp",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425"
+     }
+    ]
+   },
+   "set": {
+    "uses": [
+     {
+      "name": "Panoptic Mirror",
+      "zones": [
+       "B"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "",
+      "quantity": 1,
+      "oracleId": "505cb78d-b292-4d16-b3f2-110164b4cc93"
+     },
+     {
+      "name": "Time Warp",
+      "zones": [
+       "E"
+      ],
+      "cmd": false,
+      "bf": "",
+      "gy": "",
+      "lib": "",
+      "ex": "exiled by Panoptic Mirror",
+      "quantity": 1,
+      "oracleId": "dbd6a94b-62ff-4a10-9d52-bdd90b26e425"
+     }
+    ]
+   },
+   "evidence": {
+    "card_ability": "Panoptic Mirror copies an instant or sorcery card exiled with it at the beginning of your upkeep.",
+    "source_steps": "At the beginning of your upkeep, Panoptic Mirror triggers, casting a copy of Time Warp without paying its mana cost.\nResolve Time Warp, causing you to take an extra turn after this one.\nRepeat each turn."
+   }
   }
  ],
  "excluded": [

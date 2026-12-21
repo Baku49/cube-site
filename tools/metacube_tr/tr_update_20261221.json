@@ -2669,5 +2669,7 @@
  "Relic of Legends can tap the legendary Kilo. If using Earthcraft instead, you must also control a basic land to target.": "このキューブ内では《伝説の秘宝》で伝説のクリーチャーである《Kilo》をタップできる。《大地の知識》を使う場合は、対象にできる基本土地も必要である。",
  "One matching card in this cube is Breya, Etherium Shaper, whose enters-the-battlefield ability creates two Thopter tokens.": "このキューブ内の該当例は《エーテリウム造物師、ブレイヤ》。戦場に出たときの能力で飛行機械・トークンを2体生成する。",
  "Maelstrom Wanderer or Samut, Hazoret's Champion can meet the haste requirement while on the battlefield.": "このキューブ内では、戦場にある《大渦の放浪者》や《ハゾレトの勇者、サムト》で速攻の条件を満たせる。",
- "One matching card in this cube is Fecund Greenshell; its continuous +2/+2 bonus requires you to control at least ten lands.": "このキューブ内の該当例は《肥えた緑甲羅》。常在型能力による+2/+2の修整を与えるには、自分の土地が10枚以上必要である。"
+ "One matching card in this cube is Fecund Greenshell; its continuous +2/+2 bonus requires you to control at least ten lands.": "このキューブ内の該当例は《肥えた緑甲羅》。常在型能力による+2/+2の修整を与えるには、自分の土地が10枚以上必要である。",
+ "When Windfall resolves, at least one player has a number of cards in hand greater than or equal to 10 minus the lowest poison-counter total among opponents.": "《意外な授かり物》の解決時点で、いずれかのプレイヤーの手札の枚数が「10－対戦相手の毒カウンター数の最小値」以上である。",
+ "When checking your own hand, do not count Windfall or any other card cast before Windfall resolves.": "自分の手札で条件を満たす場合、《意外な授かり物》や、それ以前に唱えたカードを手札枚数に数えない。"
 }
