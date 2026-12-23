@@ -303,101 +303,43 @@ footer.site{border-top:1px solid var(--line);color:var(--muted);font-size:.82rem
     <nav class="main"><a href="../index.html">キューブ一覧</a><a href="index.html">キューブトップ</a><a href="rules.html">ルール</a><a href="summary.html" class="active">ルールサマリー</a><a href="floor.html">フロアルール</a><a href="glossary.html">用語集</a><a href="cards.html">カードリスト</a><a href="pack.html">ドラフトシミュレーター</a><a href="combos.html">コンボ</a><a href="changelog.html">変更履歴</a></nav>
   </div>
 </header>
-
-<main>
-<h1 class="page">メタキューブ ルールサマリー</h1>
-<div class="updated">最終更新日: 2026年11月22日 ｜ 統率者指定・固有色・対戦ルールの早見表</div>
-<div class="sum-grid">
-
-  <section class="sum-panel sum-span2">
-    <h2 class="sum-title"><span class="sum-num">⚔</span>特殊な対戦ルール</h2>
-    <div class="sum-stats">
-      <div class="sum-stat"><div class="v">30</div><div class="l">初期ライフ</div></div>
-      <div class="sum-stat"><div class="v">なし</div><div class="l">統率者ダメージのルール</div></div>
-      <div class="sum-stat"><div class="v">60枚</div><div class="l">デッキ枚数の下限<br><small>(統率者を含めて)</small></div></div>
-      <div class="sum-stat"><div class="v">《荒地》×4</div><div class="l">統率領域にある状態で開始</div></div>
-    </div>
-  </section>
-
-  <section class="sum-panel">
-    <h2 class="sum-title"><span class="sum-num">👑</span>統率者に指定できるのは……</h2>
-    <ul class="sum-list">
-      <li>伝説のクリーチャー</li>
-      <li>伝説の機体</li>
-      <li>パワー/タフネスがある伝説の宇宙船</li>
-      <li class="sum-em">伝説のプレインズウォーカー</li>
-      <li>その他「統率者になることができる」能力を持つカード</li>
-    </ul>
-    <div class="sum-cards">
-      <img src="../assets/summary/c-atraxa.webp" alt="伝説のクリーチャーの例" loading="lazy">
-      <img src="../assets/summary/c-skysovereign.webp" alt="伝説の機体の例" loading="lazy">
-      <img src="../assets/summary/c-spaceship.webp" alt="伝説の宇宙船の例" loading="lazy">
-      <img src="../assets/summary/c-jace1.webp" alt="伝説のプレインズウォーカーの例" loading="lazy">
-    </div>
-  </section>
-
-  <section class="sum-panel">
-    <h2 class="sum-title"><span class="sum-num">◈</span>固有色とは、そのカードの……</h2>
-    <p class="sum-formula">「色」+「テキスト中のマナ・シンボル」+「基本土地タイプ」</p>
-    <p class="sum-sub">テキスト中のマナ・シンボルには……</p>
-    <ul class="sum-list">
-      <li>「注釈文(括弧内の文章)中のマナ・シンボル」は含まない</li>
-    </ul>
-    <div class="sum-cards sum-cards-cap">
-      <figure>
-        <img src="../assets/summary/c-plains.webp" alt="平地" loading="lazy">
-        <figcaption>平地の固有色は白</figcaption>
-      </figure>
-      <figure>
-        <img src="../assets/summary/c-obedience.webp" alt="盲従" loading="lazy">
-        <figcaption>強請の注釈文中に「(白/黒)」のマナ・シンボルが書かれているが、これは固有色には関係ないので、盲従の固有色は白</figcaption>
-      </figure>
-    </div>
-    <div class="sum-banner">デッキには<br><strong>統率者の固有色(の合計)に含まれない固有色を持つカードを入れることができない</strong></div>
-  </section>
-
-  <section class="sum-panel sum-span2">
-    <h2 class="sum-title"><span class="sum-num">✦</span>統率者指定の特殊ルール <span class="sum-note">以下の順に適用する</span></h2>
-    <div class="sum-steps">
-      <div class="sum-step">
-        <div class="sum-step-head"><span class="step-badge">①</span>共闘</div>
-        <p>両方が「<strong>共闘</strong>」を持つなら、2枚の統率者を指定できる</p>
-        <div class="sum-cards">
-          <img src="../assets/summary/c-partner1.webp" alt="共闘を持つカードの例1" loading="lazy">
-          <img src="../assets/summary/c-partner2.webp" alt="共闘を持つカードの例2" loading="lazy">
-        </div>
-      </div>
-      <div class="sum-step">
-        <div class="sum-step-head"><span class="step-badge">②</span>トレードマークの呪文</div>
-        <p>統率者の全てがプレインズウォーカーなら、「<strong>トレードマークの呪文</strong>」を、統率者のプレインズウォーカーの数だけ追加で統率者に指定できる</p>
-        <p>（この判定において、両面カードについては、第1面がプレインズウォーカーである必要がある）</p>
-        <p>トレードマークの呪文は、いずれかのプレインズウォーカーである統率者について<strong>固有色のルールを満たしているインスタントかソーサリー</strong>でなければならない</p>
-        <p>トレードマークの呪文はプレインズウォーカーである統率者をコントロールしていなければ唱えられない</p>
-        <div class="sum-cards">
-          <img src="../assets/summary/c-jace2.webp" alt="プレインズウォーカーの統率者の例" loading="lazy">
-          <img src="../assets/summary/c-spell.webp" alt="トレードマークの呪文の例" loading="lazy">
-        </div>
-      </div>
-      <div class="sum-step">
-        <div class="sum-step-head"><span class="step-badge">③</span>背景・カード</div>
-        <p>この時点で統率者の<strong>固有色の合計が2色以下</strong>なら、以下の枚数だけ<strong>背景・カード</strong>を追加で統率者に指定できる</p>
-        <ul class="sum-list">
-          <li>統率者の固有色の合計が無色か1色 → 背景・カード2枚</li>
-          <li>統率者の固有色の合計が2色 → 背景・カード1枚</li>
-        </ul>
-        <div class="sum-cards">
-          <img src="../assets/summary/c-bg1.webp" alt="背景・カードの例1" loading="lazy">
-          <img src="../assets/summary/c-bg2.webp" alt="背景・カードの例2" loading="lazy">
-        </div>
-      </div>
-    </div>
-  </section>
-
-</div>
-
-</main>
+<main><h1 class="page">メタキューブ ルールサマリー</h1><div class="updated">最終更新日: 2026年12月23日</div><div class="sum-grid"><section class="sum-panel sum-span2"><h2 class="sum-title">特殊な対戦ルール</h2><ul class="sum-list">
+<li>初期ライフ　30</li>
+<li>統率者ダメージ　16で敗北（通常のコマンダー・プレインチェイス戦）</li>
+<li>デッキ枚数の下限　60枚（統率者を含めて）</li>
+<li>《荒地》×4　統率領域にある状態で開始</li>
+</ul>
+<p>デュエルコマンダー、双頭巨人戦、統率者アーチエネミー戦では、統率者ダメージのルールを用いない。双頭巨人戦の初期ライフはチームで30、統率者アーチエネミー戦の初期ライフは60。</p>
+</section><section class="sum-panel"><h2 class="sum-title">統率者に指定できるのは……</h2><ul class="sum-list">
+<li>伝説のクリーチャー</li>
+<li>伝説の機体</li>
+<li>パワー/タフネスがある伝説の宇宙船</li>
+<li>伝説のプレインズウォーカー</li>
+<li>その他「統率者になることができる」能力を持つカード</li>
+</ul>
+<div class="sum-cards"><img src="../assets/summary/c-atraxa.webp" alt="" loading="lazy"><img src="../assets/summary/c-skysovereign.webp" alt="" loading="lazy"><img src="../assets/summary/c-spaceship.webp" alt="" loading="lazy"><img src="../assets/summary/c-jace1.webp" alt="" loading="lazy"></div></section><section class="sum-panel"><h2 class="sum-title">固有色とは、そのカードの……</h2><p>「色」+「テキスト中のマナ・シンボル」+「基本土地タイプ」</p>
+<p>テキスト中のマナ・シンボルには、「注釈文（括弧内の文章）中のマナ・シンボル」は含まない。</p>
+<ul class="sum-list">
+<li>平地の固有色は白</li>
+<li>強請の注釈文中に「（白/黒）」のマナ・シンボルが書かれているが、これは固有色には関係ないので、盲従の固有色は白</li>
+</ul>
+<p>デッキには、<strong>統率者の固有色（の合計）に含まれない固有色を持つカードを入れることができない</strong>。</p>
+<div class="sum-cards"><img src="../assets/summary/c-plains.webp" alt="" loading="lazy"><img src="../assets/summary/c-obedience.webp" alt="" loading="lazy"></div></section><section class="sum-panel sum-span2"><h2 class="sum-title">統率者指定の特殊ルール</h2><p>以下の順に適用する。</p>
+<div class="sum-steps"><div class="sum-step"><h3 class="sum-step-head">①共闘</h3><p>両方が「<strong>共闘</strong>」を持つなら、2枚の統率者を指定できる。</p>
+<p>同様に、統率者が背景選択を持つなら背景1枚を追加で統率者に指定できる。</p>
+<div class="sum-cards"><img src="../assets/summary/c-partner1.webp" alt="" loading="lazy"><img src="../assets/summary/c-partner2.webp" alt="" loading="lazy"></div></div><div class="sum-step"><h3 class="sum-step-head">②トレードマークの呪文</h3><p>統率者の全てがプレインズウォーカーなら、「<strong>トレードマークの呪文</strong>」を、統率者のプレインズウォーカーの数だけ追加で統率者に指定する。</p>
+<p>この判定において、両面カードは第1面がプレインズウォーカーである必要がある。</p>
+<p>トレードマークの呪文は、対応するプレインズウォーカーである統率者について、<strong>固有色のルールを満たしているインスタントかソーサリー</strong>でなければならない。</p>
+<p>トレードマークの呪文は、対応するプレインズウォーカーである統率者をコントロールしている場合にのみ、統率領域から唱えられる。</p>
+<div class="sum-cards"><img src="../assets/summary/c-jace2.webp" alt="" loading="lazy"><img src="../assets/summary/c-spell.webp" alt="" loading="lazy"></div></div><div class="sum-step"><h3 class="sum-step-head">③背景・カード</h3><p>この時点で統率者の<strong>固有色の合計が2色以下</strong>なら、以下の枚数だけ<strong>背景・カード</strong>を追加で統率者に指定する。</p>
+<p>背景選択などによって既に背景を統率者に指定していても、このルールは適用される。</p>
+<ul class="sum-list">
+<li>統率者の固有色の合計が無色か1色 → 背景・カード2枚</li>
+<li>統率者の固有色の合計が2色 → 背景・カード1枚</li>
+</ul>
+<p>詳しい条件と裁定は<a href="https://baku49.github.io/cube-site/metacube/rules.html">メタキューブのルール</a>を参照。</p><div class="sum-cards"><img src="../assets/summary/c-bg1.webp" alt="" loading="lazy"><img src="../assets/summary/c-bg2.webp" alt="" loading="lazy"></div></div></div></section></div></main>
 <footer class="site">
-  最終更新日: 2026年11月22日<br>
+  最終更新日: 2026年12月23日<br>
   本サイトはファンコンテンツです。各カードゲームの名称・カード情報はそれぞれの権利者に帰属します。
 </footer>
 </body>

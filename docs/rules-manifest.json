@@ -1,0 +1,117 @@
+{
+  "documents": [
+    {
+      "byteLength": 20110,
+      "format": "markdown",
+      "id": "rule",
+      "outputPath": "docs/metacube/rules.html",
+      "sha256": "833084faee3a04d6fe2f37d20f9714c41f0fcd1ee0027b1dae32a7e08360b855",
+      "slug": "metacube",
+      "sourcePath": "src/metacube/rule.md",
+      "title": "メタキューブ ルール"
+    },
+    {
+      "byteLength": 42235,
+      "format": "markdown",
+      "id": "floor",
+      "outputPath": "docs/metacube/floor.html",
+      "sha256": "62ef5c180fa301483dff2671298fa7f071ac445bc2c0a2f4c834e6a5593cb87d",
+      "slug": "metacube",
+      "sourcePath": "src/metacube/floor.md",
+      "title": "メタキューブ フロアルール"
+    },
+    {
+      "byteLength": 77335,
+      "format": "markdown",
+      "id": "glossary",
+      "outputPath": "docs/metacube/glossary.html",
+      "sha256": "97219f8a3c122873cce9d14a8b3795f010c384439e4826089c2d12f50678b15c",
+      "slug": "metacube",
+      "sourcePath": "src/metacube/glossary.md",
+      "title": "メタキューブ 用語集"
+    },
+    {
+      "byteLength": 2997,
+      "format": "markdown",
+      "id": "summary",
+      "outputPath": "docs/metacube/summary.html",
+      "sha256": "c80980ccf69f900a1ca6852444a03422abbab31b0a9fa707b0039a601a47f27e",
+      "slug": "metacube",
+      "sourcePath": "src/metacube/summary.md",
+      "title": "メタキューブ ルールサマリー"
+    },
+    {
+      "byteLength": 4326,
+      "format": "markdown",
+      "id": "rule",
+      "outputPath": "docs/dm-powdra/rules.html",
+      "sha256": "0aeed1cb1670ff6f499601905983f780d59926aa90ce51bc685e80d6397ac43f",
+      "slug": "dm-powdra",
+      "sourcePath": "src/dm-powdra/rule.md",
+      "title": "デュエマパワドラ ルール"
+    },
+    {
+      "byteLength": 4525,
+      "format": "markdown",
+      "id": "glossary",
+      "outputPath": "docs/dm-powdra/glossary.html",
+      "sha256": "5d2542619b2357ebc39a359e1c983535d28d8b86e5473f0533653c481295fa67",
+      "slug": "dm-powdra",
+      "sourcePath": "src/dm-powdra/glossary.md",
+      "title": "デュエマパワドラ 用語集"
+    },
+    {
+      "byteLength": 10137,
+      "format": "markdown",
+      "id": "aid",
+      "outputPath": "docs/dm-powdra/aid.html",
+      "sha256": "63d0b97386cb634718638442e73a239654d3305e304f4276168f4c449b6241b3",
+      "slug": "dm-powdra",
+      "sourcePath": "src/dm-powdra/aid.md",
+      "title": "デュエマパワドラ ルールエイドとヒント"
+    },
+    {
+      "byteLength": 751,
+      "format": "markdown",
+      "id": "rule",
+      "outputPath": "docs/all-in/rules.html",
+      "sha256": "9ca7d2f610fc71bd18b7371d3ec2642899f5399b5e584bad9c6086da03dd3663",
+      "slug": "all-in",
+      "sourcePath": "src/all-in/rule.md",
+      "title": "オールイン ルール"
+    },
+    {
+      "byteLength": 11142,
+      "format": "markdown",
+      "id": "hint",
+      "outputPath": "docs/all-in/hint.html",
+      "sha256": "9d3c4feb607ad3f215d9c5198c8eff9359f5c19ce381112bfd1b48f775d5b7c5",
+      "slug": "all-in",
+      "sourcePath": "src/all-in/hint.md",
+      "title": "オールイン ヒント"
+    },
+    {
+      "byteLength": 1615,
+      "format": "markdown",
+      "id": "rule",
+      "outputPath": "docs/okido/rules.html",
+      "sha256": "f74cf6493dc99a2f623d2aa2276686f679c757becde7e4c8aa6979153912a287",
+      "slug": "okido",
+      "sourcePath": "src/okido/rule.md",
+      "title": "オーキドドラフト ルール"
+    },
+    {
+      "byteLength": 3959,
+      "format": "markdown",
+      "id": "aid",
+      "outputPath": "docs/okido/aid.html",
+      "sha256": "0e20cdb01d7adc0e13c828f931c05fbd3cb9643f0b219a58c85a2fbf1865944c",
+      "slug": "okido",
+      "sourcePath": "src/okido/aid.md",
+      "title": "オーキドドラフト ルールエイドとヒント"
+    }
+  ],
+  "schemaVersion": 1,
+  "sourceCommit": "694b48fd76911c1436a1f3fea9b409a61de0d795",
+  "sourceRepository": "Baku49/cube-site"
+}
