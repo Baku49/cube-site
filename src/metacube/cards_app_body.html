@@ -71,7 +71,7 @@ function cardCmp(a,b){
   }
   return typePri(a)-typePri(b) || (a.cmc||0)-(b.cmc||0) || (a.name<b.name?-1:(a.name>b.name?1:0));
 }
-let CARDS = [], OVR = {}, LOG = [], DIST = null, EXTRA = null, pool = "main", view = "img", query = "";
+let CARDS = [], OVR = {}, LOG = [], DIST = null, EXTRA = null, pool = "main", view = "img", query = "", mainUpdated = "-";
 
 const EXTRA_POOLS = {
   contraption: ["からくり", "からくりを組み立てる効果を解決したプレイヤーが、この組をゲームの外部から受け取る。《Widget Contraption》を一番上にしてからくりデッキにする。"],
@@ -107,6 +107,8 @@ function matches(c){
 }
 
 function render(){
+  const updated = pool === "dist" && DIST ? DIST.generated : mainUpdated;
+  document.getElementById("cl-meta").textContent = "最終更新日: "+(updated||"-")+" ｜ カードリストは Cube Cobra を元に Scryfall のデータで表示しています";
   const root = document.getElementById("cl-sections");
   root.innerHTML = "";
   let shown = 0, total = 0;
@@ -281,7 +283,7 @@ document.addEventListener("DOMContentLoaded", function(){
     CARDS.sort(cardCmp);
     if(DIST){ DIST.fixed.sort(cardCmp); DIST.bg.sort(cardCmp); }
     else document.getElementById("cl-pool-dist").style.display = "none";
-    document.getElementById("cl-meta").textContent = "最終更新日: "+(res[0].generated||"-")+" ｜ カードリストは Cube Cobra を元に Scryfall のデータで表示しています";
+    mainUpdated = res[0].generated || "-";
     render();
   }).catch(function(e){
     document.getElementById("cl-meta").textContent = "データの読み込みに失敗しました: "+e;
