@@ -114,7 +114,7 @@ function render(){
   if(pool === "dist"){
     groups = DIST ? [
       ["固定配布カード", "全プレイヤーに配布されるカード。", DIST.fixed],
-      ["背景カード", "ドラフト開始前に、ランダムに各プレイヤーへ2枚ずつ配布される。", DIST.bg]
+      ["背景カード", "ドラフト開始前に、ランダムに各プレイヤーへ3枚ずつ配布される。", DIST.bg]
     ] : [];
   } else if(EXTRA_POOLS[pool]){
     const ep = EXTRA_POOLS[pool];

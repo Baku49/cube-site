@@ -15,7 +15,7 @@
   <h2 class="g-section-title">ピック済み <span id="dr-poolinfo" class="cl-seccount"></span></h2>
   <div id="dr-pool" class="cl-grid" style="grid-template-columns:repeat(auto-fill,minmax(110px,1fr))"></div>
 
-  <h2 class="g-section-title">背景カード <span class="cl-seccount">2枚</span></h2>
+  <h2 class="g-section-title">背景カード <span class="cl-seccount">3枚</span></h2>
   <p class="g-section-note">あなたに配布された背景。ドラフト不要で、このページを開いている間は固定です。</p>
   <div id="dr-bg" class="cl-grid" style="grid-template-columns:repeat(auto-fill,minmax(140px,1fr))"></div>
 </div>
@@ -190,7 +190,7 @@ function closeModal(){
 
 /* ---------- ドラフト ---------- */
 function startDraft(){
-  BG = sample(DIST ? DIST.bg : [], 2);
+  BG = sample(DIST ? DIST.bg : [], 3);
   const pool = [];
   CARDS.forEach(c => { for(let i=0;i<(c.count||1);i++) pool.push(c); });
   const drawn = sample(pool, 240);
