@@ -64,7 +64,7 @@ CUBES = [
         "glossary_style": "dm",
         "cards_app": True,
         "pack": "ready",
-        "pack_size": 22,
+        "pack_size": 16,
     },
     {
         "slug": "all-in",

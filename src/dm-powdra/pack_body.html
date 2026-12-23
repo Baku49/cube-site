@@ -6,7 +6,7 @@
   <button id="pk-reroll" class="btn" style="cursor:pointer;font-family:inherit;background:none">↻ 再開封</button>
 </div>
 
-<h2 class="g-section-title">パック <span class="cl-seccount" id="pk-size">22枠</span></h2>
+<h2 class="g-section-title">パック <span class="cl-seccount" id="pk-size">16枠</span></h2>
 <div id="pk-pack" class="cl-grid"></div>
 </main>
 
@@ -107,7 +107,7 @@ function reroll(){
   const pool = DATA.rows.map(r=>r.name);
   const root = document.getElementById("pk-pack");
   root.innerHTML = "";
-  sample(pool, DATA.packSize || 22).forEach(function(n){
+  sample(pool, DATA.packSize || 16).forEach(function(n){
     const el = document.createElement("div");
     const c = card(n);
     if(c && c.set){
@@ -135,8 +135,9 @@ document.addEventListener("DOMContentLoaded", function(){
   document.getElementById("pk-reroll").addEventListener("click", reroll);
   fetch("data/cards.json?v="+Date.now()).then(r=>r.json()).then(function(d){
     DATA = d;
-    const packSize = d.packSize || 22;
-    document.getElementById("pk-meta").textContent = "カードリスト（全"+d.rows.length+"枠）からランダムに"+packSize+"枠を取り出したパックを表示します。1人3パックでドラフトします。セットは1枠として抽選します。カードをクリックで詳細表示。";
+    const packSize = d.packSize || 16;
+    const packsPerPlayer = d.packsPerPlayer || 4;
+    document.getElementById("pk-meta").textContent = "カードリスト（全"+d.rows.length+"枠）からランダムに"+packSize+"枠を取り出したパックを表示します。1人"+packsPerPlayer+"パック（計"+(packSize * packsPerPlayer)+"枠）でドラフトします。セットは1枠として抽選します。カードをクリックで詳細表示。";
     document.getElementById("pk-size").textContent = packSize+"枠";
     reroll();
   }).catch(function(e){
