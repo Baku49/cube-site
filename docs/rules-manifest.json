@@ -45,7 +45,7 @@
       "format": "markdown",
       "id": "rule",
       "outputPath": "docs/dm-powdra/rules.html",
-      "sha256": "0aeed1cb1670ff6f499601905983f780d59926aa90ce51bc685e80d6397ac43f",
+      "sha256": "8fc4a78a05314f85425127eb9cee1dcd784c8d905c9099eeb31425e8e5036746",
       "slug": "dm-powdra",
       "sourcePath": "src/dm-powdra/rule.md",
       "title": "デュエマパワドラ ルール"
@@ -112,6 +112,6 @@
     }
   ],
   "schemaVersion": 1,
-  "sourceCommit": "694b48fd76911c1436a1f3fea9b409a61de0d795",
+  "sourceCommit": "1bbb982d76694d0c08540a73322886db26d2b124",
   "sourceRepository": "Baku49/cube-site"
 }
