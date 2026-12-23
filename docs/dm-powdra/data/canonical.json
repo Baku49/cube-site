@@ -1,0 +1,14 @@
+{
+  "capturedAt": "2026-12-23T14:38:34.819Z",
+  "cubeId": "8tMxWWVDnrVVicTjxKjt",
+  "imageCount": 660,
+  "imageSource": "cube-builder",
+  "lifecycle": "operational",
+  "packSize": 24,
+  "packsPerPlayer": 3,
+  "physicalCards": 622,
+  "revisionId": "r-001798036714-818570000-39371270589b5c80-fa0048393039",
+  "schemaVersion": 1,
+  "slots": 600,
+  "snapshotSha256": "b23fad8fb8cafe35bb0dc1aa633d556182be46ca39857cf14a1abe7554c37e0c"
+}
