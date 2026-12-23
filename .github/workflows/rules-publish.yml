@@ -1,0 +1,147 @@
+name: ルールの検証と公開
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - src/metacube/rule.md
+      - src/metacube/floor.md
+      - src/metacube/glossary.md
+      - src/metacube/summary.md
+      - src/dm-powdra/rule.md
+      - src/dm-powdra/glossary.md
+      - src/dm-powdra/aid.md
+      - src/all-in/rule.md
+      - src/all-in/hint.md
+      - src/okido/rule.md
+      - src/okido/aid.md
+      - build.py
+      - requirements-rules.txt
+      - scripts/build_rules.py
+      - scripts/verify_rules_publication.py
+      - tests/test_build_rules.py
+      - tests/test_verify_rules_publication.py
+      - .github/workflows/rules-publish.yml
+  pull_request:
+    branches: [main]
+    paths:
+      - src/**/*.md
+      - build.py
+      - requirements-rules.txt
+      - scripts/build_rules.py
+      - scripts/verify_rules_publication.py
+      - tests/test_build_rules.py
+      - tests/test_verify_rules_publication.py
+      - .github/workflows/rules-publish.yml
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
+jobs:
+  validate:
+    name: 原稿と生成範囲を検証
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 依存ライブラリを準備
+        run: python -m pip install -r requirements-rules.txt
+      - name: 生成と公開確認のテスト
+        run: python -m unittest discover -s tests -p 'test_*.py' -v
+      - name: 原稿コミットを照合して生成差分を確認
+        run: python scripts/build_rules.py
+
+  publish:
+    name: ルールを公開して配信内容を確認
+    needs: validate
+    if: github.event_name != 'pull_request' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    concurrency:
+      group: rules-publish-main
+      cancel-in-progress: false
+    permissions:
+      contents: write
+      pages: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: 検証・生成・Pages公開
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          # mainの並行更新は上書きせず、最新の原稿から最大3回まで作り直す。
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin main
+            git checkout --detach origin/main
+            source_commit=$(git rev-parse HEAD)
+            python -m pip install -r requirements-rules.txt
+            python -m unittest discover -s tests -p 'test_*.py' -v
+            python scripts/build_rules.py --source-commit "$source_commit"
+            python scripts/build_rules.py --source-commit "$source_commit" --apply
+            git diff --check
+            # カードリスト・画像・他のページを生成コミットに含めない。
+            git add -- \
+              docs/metacube/rules.html docs/metacube/floor.html \
+              docs/metacube/glossary.html docs/metacube/summary.html \
+              docs/dm-powdra/rules.html docs/dm-powdra/glossary.html docs/dm-powdra/aid.html \
+              docs/all-in/rules.html docs/all-in/hint.html \
+              docs/okido/rules.html docs/okido/aid.html docs/rules-manifest.json
+            if ! git diff --cached --quiet; then
+              git -c user.name='github-actions[bot]' \
+                -c user.email='41898282+github-actions[bot]@users.noreply.github.com' \
+                commit -m "ルールページと公開manifestを更新"
+            fi
+            pages_commit=$(git rev-parse HEAD)
+            if ! git push --dry-run origin HEAD:main; then
+              git fetch --no-tags origin main
+              if [[ "$(git rev-parse origin/main)" != "$source_commit" ]]; then
+                continue
+              fi
+              exit 1
+            fi
+            if ! git push origin HEAD:main; then
+              git fetch --no-tags origin main
+              if [[ "$(git rev-parse origin/main)" != "$source_commit" ]]; then
+                continue
+              fi
+              exit 1
+            fi
+            # GITHUB_TOKENのpushはPagesを自動起動しないため、明示的に要求する。
+            # queuedの応答だけでは成功扱いせず、正しいコミットのbuiltと配信内容を待つ。
+            gh api --hostname github.com --method POST \
+              -H 'Accept: application/vnd.github+json' \
+              repos/Baku49/cube-site/pages/builds \
+              > "$RUNNER_TEMP/rules-pages-build-request.json"
+            if python scripts/verify_rules_publication.py --pages-commit "$pages_commit"; then
+              {
+                printf '## ルールの公開を確認しました\n\n'
+                printf -- '- 原稿コミット: `%s`\n' "$source_commit"
+                printf -- '- Pagesコミット: `%s`\n' "$pages_commit"
+                printf -- '- [公開manifest](https://baku49.github.io/cube-site/rules-manifest.json)の11文書が一致しました。\n'
+              } >> "$GITHUB_STEP_SUMMARY"
+              exit 0
+            else
+              result=$?
+              if [[ "$result" -ne 75 ]]; then
+                exit "$result"
+              fi
+            fi
+          done
+          printf 'mainが続けて更新されたため公開確認を完了できませんでした。最新のmainで再実行してください。\n' >&2
+          exit 1

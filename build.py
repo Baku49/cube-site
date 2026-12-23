@@ -549,18 +549,62 @@ def build_aid(cube):
 
 
 # ---------------- メタキューブ: ルールサマリー ----------------
+def summary_cards(names):
+    # 画像は装飾として再利用し、ルール本文や数値はMarkdownだけに持つ。
+    images = "".join(f'<img src="../assets/summary/{name}.webp" alt="" loading="lazy">' for name in names)
+    return f'<div class="sum-cards">{images}</div>' if images else ""
+
+
+def render_summary(cube, text):
+    body = markdown.markdown(text, extensions=["extra"])
+    title = f'{cube["name"]} ルールサマリー'
+    body = re.sub(r"^<h1>" + re.escape(html.escape(title)) + r"</h1>\s*", "", body, count=1)
+    panels, preamble = [], []
+    for section in re.split(r"(?=<h2>)", body):
+        match = re.fullmatch(r"<h2>(.*?)</h2>\s*(.*)", section, re.S)
+        if not match:
+            if section.strip():
+                preamble.append(section)
+            continue
+        heading, content = match.groups()
+        panel_index = len(panels)
+        content = content.replace("<ul>", '<ul class="sum-list">')
+        if panel_index == 1:
+            content += summary_cards(("c-atraxa", "c-skysovereign", "c-spaceship", "c-jace1"))
+        elif panel_index == 2:
+            content += summary_cards(("c-plains", "c-obedience"))
+        elif panel_index == 3:
+            steps, leading = [], []
+            decorations = (("c-partner1", "c-partner2"), ("c-jace2", "c-spell"), ("c-bg1", "c-bg2"))
+            for part in re.split(r"(?=<h3>)", content):
+                step = re.fullmatch(r"<h3>(.*?)</h3>\s*(.*)", part, re.S)
+                if not step:
+                    if part.strip():
+                        leading.append(part)
+                    continue
+                step_title, step_body = step.groups()
+                cards = summary_cards(decorations[len(steps)]) if len(steps) < len(decorations) else ""
+                steps.append(f'<div class="sum-step"><h3 class="sum-step-head">{step_title}</h3>{step_body}{cards}</div>')
+            if steps:
+                content = "".join(leading) + '<div class="sum-steps">' + "".join(steps) + "</div>"
+        span = " sum-span2" if panel_index in (0, 3) else ""
+        panels.append(f'<section class="sum-panel{span}"><h2 class="sum-title">{heading}</h2>{content}</section>')
+    if not panels:
+        raise ValueError("サマリーには##で始まる見出しを少なくとも1つ置いてください")
+    body = (
+        f'<main><h1 class="page">{html.escape(title)}</h1>'
+        f'<div class="updated">最終更新日: {UPDATED}</div>'
+        + "".join(preamble) + '<div class="sum-grid">' + "".join(panels) + "</div></main>"
+    )
+    return page(f'ルールサマリー | {cube["name"]}', body, cube=cube, active="summary", depth=1)
+
+
 def build_summary(cube):
-    frag = (SRC / cube["src_dir"] / "summary_content.html").read_text(encoding="utf-8")
-    body = f"""
-<main>
-<h1 class="page">{cube["name"]} ルールサマリー</h1>
-<div class="updated">最終更新日: {UPDATED} ｜ 統率者指定・固有色・対戦ルールの早見表</div>
-{frag}
-</main>"""
+    # 通常の全体ビルドも同じ編集正本を読む。旧summary_content.htmlへは戻さない。
+    text = (SRC / cube["src_dir"] / "summary.md").read_text(encoding="utf-8")
     out = OUT / cube["slug"]
     out.mkdir(exist_ok=True)
-    (out / "summary.html").write_text(
-        page(f'ルールサマリー | {cube["name"]}', body, cube=cube, active="summary", depth=1), encoding="utf-8")
+    (out / "summary.html").write_text(render_summary(cube, text), encoding="utf-8")
 
 
 # ---------------- メタキューブ: 用語集 ----------------
