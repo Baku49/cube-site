@@ -22,6 +22,8 @@ GitHubへのログインと、このリポジトリを編集する権限が必�
 
 保存後は[ルールの検証と公開](https://github.com/Baku49/cube-site/actions/workflows/rules-publish.yml)を開きます。成功すると、実際に公開されたコミットと11文書の一致まで確認済みです。生成エラーやPagesの失敗はこの画面に表示されます。mainへ保存した本文がWebに届くまで、さらにCube Builderの次回同期まで、それぞれ少し時間がかかります。
 
+Cube Builderへの反映結果は、管理者用の[正本同期の実行一覧](https://github.com/Baku49/vr-card/actions/workflows/canonical-sync.yml)で確認できます（privateリポジトリの閲覧権限が必要です）。同期は5分間隔で起動しますが、GitHubの混雑や進行中のカード更新によって遅れることがあります。[Cube Builder](https://vr-card-cube.web.app/)を開いたままなら、「最新の運用版を確認」を押してから「ルール文書」を開いてください。
+
 まとめて複数の文書を直すときは、[ブラウザのエディタ（github.dev）](https://github.dev/Baku49/cube-site)を使い、`src`の対象ファイルを編集して一度にコミットできます。公開前に下書きしたい場合は、新しいブランチに保存してPull requestを作成します。Pull requestでは検証だけを行い、mainへマージした時点で自動公開します。
 
 ## 原稿の書き方
