@@ -412,7 +412,7 @@ function reroll(){
   const pool = DATA.rows.map(r=>r.name);
   const root = document.getElementById("pk-pack");
   root.innerHTML = "";
-  sample(pool, DATA.packSize || 24).forEach(function(n){
+  sample(pool, DATA.packSize || 18).forEach(function(n){
     const el = document.createElement("div");
     const c = card(n);
     if(c && c.set){
@@ -440,8 +440,8 @@ document.addEventListener("DOMContentLoaded", function(){
   document.getElementById("pk-reroll").addEventListener("click", reroll);
   fetch("data/cards.json?v="+Date.now()).then(r=>r.json()).then(function(d){
     DATA = d;
-    const packSize = d.packSize || 24;
-    const packsPerPlayer = d.packsPerPlayer || 3;
+    const packSize = d.packSize || 18;
+    const packsPerPlayer = d.packsPerPlayer || 4;
     document.getElementById("pk-meta").textContent = "カードリスト（全"+d.rows.length+"枠）からランダムに"+packSize+"枠を取り出したパックを表示します。1人"+packsPerPlayer+"パック（計"+(packSize * packsPerPlayer)+"枠）でドラフトします。セットは1枠として抽選します。カードをクリックで詳細表示。";
     document.getElementById("pk-size").textContent = packSize+"枠";
     reroll();
