@@ -1,14 +1,14 @@
 {
-  "capturedAt": "2026-12-23T14:38:34.819Z",
+  "capturedAt": "2026-12-25T00:32:12.369Z",
   "cubeId": "8tMxWWVDnrVVicTjxKjt",
-  "imageCount": 660,
+  "imageCount": 664,
   "imageSource": "cube-builder",
   "lifecycle": "operational",
-  "packSize": 24,
-  "packsPerPlayer": 3,
+  "packSize": 18,
+  "packsPerPlayer": 4,
   "physicalCards": 622,
-  "revisionId": "r-001798036714-818570000-39371270589b5c80-fa0048393039",
+  "revisionId": "rules-v1-de57be683792aa2c3d72f96af4c7737e56f9852e660927b573e0e1e9e19811ea",
   "schemaVersion": 1,
   "slots": 600,
-  "snapshotSha256": "b23fad8fb8cafe35bb0dc1aa633d556182be46ca39857cf14a1abe7554c37e0c"
+  "snapshotSha256": "f263ce929e888b53ffc24c840b9bc452da98a97ac9c25048f9c02eab900cd031"
 }

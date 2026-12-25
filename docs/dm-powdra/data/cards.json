@@ -1041,38 +1041,6 @@
       "offName": "SUPREME-GUN・ザ・ジョニー",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26rp3-S001"
     },
-    "S級不死 デッドゾーン": {
-      "canonicalCardId": "dm_dmbd10-001",
-      "faceNames": [
-        "S級不死 デッドゾーン"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "Mikio Masuda",
-          "カードの種類": "進化クリーチャー",
-          "コスト": "6",
-          "パワー": "12000",
-          "フレーバー": "",
-          "マナ": "1",
-          "レアリティ": "sr",
-          "文明": "闇",
-          "特殊能力": "進化：自分の闇のクリーチャー１体の上に置く。\nS級侵略 [不死]：闇のコマンド（自分の闇のコマンドが攻撃する時、自分の手札または墓地にあるこのクリーチャーをその上に重ねてもよい）\nT・ブレイカー\nこのクリーチャーがバトルゾーンに出た時、相手のクリーチャーを１体選ぶ。そのターン、そのクリーチャーのパワーを －9000する。",
-          "種族": "ソニック・コマンド/S級侵略者"
-        }
-      ],
-      "id": "dmbd10-001",
-      "imageBackUrl": "",
-      "imageEdition": "dmbd10-001",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dmbd10-001.jpg",
-      "imageUrls": [
-        "../assets/dm/dmbd10-001.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "S級不死 デッドゾーン",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmr19-s05"
-    },
     "S級原始 サンマッド": {
       "canonicalCardId": "dm_dmr19-s09",
       "faceNames": [
@@ -2467,6 +2435,63 @@
       "offName": "アクア・サーファー / ボイル・チャージャー",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex4-074"
     },
+    "アクア・スペルブルー / インビンシブル・オーラ": {
+      "canonicalCardId": "dm_dm22ex1-038",
+      "collectorNumber": "38/130",
+      "faceNames": [
+        "アクア・スペルブルー",
+        "インビンシブル・オーラ"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "MATSUMOTO EIGHT/Masaki Hirooka",
+          "カードの種類": "クリーチャー",
+          "コスト": "7",
+          "パワー": "2000",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "vr",
+          "文明": "水",
+          "特殊能力": "S・トリガー\nこのクリーチャーが出た時、自分の山札をシャッフルし、その後、上から１枚目を表向きにする。そのカードが呪文なら、コストを支払わずに唱えてもよい。呪文でなければ、手札に加える。",
+          "種族": "リキッド・ピープル/ハンター"
+        },
+        {
+          "イラストレーター": "MATSUMOTO EIGHT/Masaki Hirooka",
+          "カードの種類": "呪文",
+          "コスト": "13",
+          "パワー": "",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "vr",
+          "文明": "光",
+          "特殊能力": "自分の山札の上から３枚まで、シールド化する。",
+          "種族": ""
+        }
+      ],
+      "id": "dm22ex1-038",
+      "imageBackUrl": "",
+      "imageEdition": "dm22ex1-038",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/3332798511f11e095d1fdf6a774db5140018380630c31892bee87abec47afe0f.jpg",
+      "imageUrls": [
+        "../assets/canonical/3332798511f11e095d1fdf6a774db5140018380630c31892bee87abec47afe0f.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "アクア・スペルブルー / インビンシブル・オーラ",
+      "officialFaceNames": [
+        "アクア・スペルブルー",
+        "インビンシブル・オーラ"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex1-038a.jpg"
+      ],
+      "officialPacks": [
+        "DM22EX1 38/130"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex1-038"
+    },
     "アクア・パトロール": {
       "canonicalCardId": "dm_dm15-002",
       "faceNames": [
@@ -2819,38 +2844,6 @@
       "offName": "ウィリデ・ゴル・ゲルス",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex1-013"
     },
-    "エメラル": {
-      "canonicalCardId": "dm_dm03-042",
-      "faceNames": [
-        "エメラル"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "Dai",
-          "カードの種類": "クリーチャー",
-          "コスト": "2",
-          "パワー": "1000",
-          "フレーバー": "",
-          "マナ": "1",
-          "レアリティ": "c",
-          "文明": "水",
-          "特殊能力": "このクリーチャーがバトルゾーンに出たとき、自分の手札からカードを１枚選び、裏向きにしてシールドに加えてよい。そうしたなら、自分のシールドを１枚裏向きのまま選び、自分の手札に加える。ただし、その「S(シールド)・トリガー」は使えない。",
-          "種族": "サイバーロード"
-        }
-      ],
-      "id": "dm03-042",
-      "imageBackUrl": "",
-      "imageEdition": "dm03-042",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dm03-042.jpg",
-      "imageUrls": [
-        "../assets/dm/dm03-042.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "エメラル",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm03-042"
-    },
     "カット 丙-二式": {
       "canonicalCardId": "dm_dmrp12-045",
       "faceNames": [
@@ -2882,6 +2875,63 @@
       "img2": 0,
       "offName": "カット 丙-二式",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmex19-047"
+    },
+    "カツラデランス / 「アフロ行きま～す!!」": {
+      "canonicalCardId": "dm_dm26sd1-n006",
+      "collectorNumber": "6/12",
+      "faceNames": [
+        "カツラデランス",
+        "「アフロ行きま～す!!」"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "hatapug",
+          "カードの種類": "クリーチャー",
+          "コスト": "7",
+          "パワー": "7000",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "vr",
+          "文明": "火",
+          "特殊能力": "W・ブレイカー（このクリーチャーはシールドを２つブレイクする）\nこのクリーチャーが出た時、自分の山札の下から１枚を墓地に置く。それがコスト６以下のジョーカーズ・クリーチャーなら出す。",
+          "種族": "ジョーカーズ"
+        },
+        {
+          "イラストレーター": "hatapug",
+          "カードの種類": "呪文",
+          "コスト": "2",
+          "パワー": "",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "vr",
+          "文明": "火",
+          "特殊能力": "自分の手札を１枚捨て、カードを２枚引く。",
+          "種族": ""
+        }
+      ],
+      "id": "dm26sd1-n006",
+      "imageBackUrl": "",
+      "imageEdition": "dm26sd1-n006",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/91aed9f7bfac6f3ae94e0d5d3e1963cb8ec5955131952995451083f0d50f49a2.jpg",
+      "imageUrls": [
+        "../assets/canonical/91aed9f7bfac6f3ae94e0d5d3e1963cb8ec5955131952995451083f0d50f49a2.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "カツラデランス / 「アフロ行きま～す!!」",
+      "officialFaceNames": [
+        "カツラデランス",
+        "「アフロ行きま～す!!」"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-n006a.jpg"
+      ],
+      "officialPacks": [
+        "DM26SD1 6/12"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-n006"
     },
     "カラフル・ダンス": {
       "canonicalCardId": "dm_dm27-030",
@@ -3388,48 +3438,6 @@
       "img2": 0,
       "offName": "クイーン&かぼちゃうちゃう",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex1-065"
-    },
-    "クサビタケノヌシ": {
-      "canonicalCardId": "dm_dm26ex4-097",
-      "faceNames": [
-        "クサビタケノヌシ"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "YUKIHIRO MARUO",
-          "カードの種類": "クリーチャー",
-          "コスト": "3",
-          "パワー": "2000+",
-          "フレーバー": "ツチガミは大地の力が満ちるほど強くなる。",
-          "マナ": "1",
-          "レアリティ": "C",
-          "文明": "自然",
-          "特殊能力": "マッハファイター（このクリーチャーは、出たターンの間、タップまたはアンタップしているクリーチャーを攻撃できる）\nこのクリーチャーが出た時、自分の山札の上から１枚をタップしてマナゾーンに置く。\n自分のマナゾーンにカードが８枚以上あれば、このクリーチャーのパワーを+5000し、「W・ブレイカー」を与える。（「W・ブレイカー」を持つクリーチャーはシールドを２つブレイクする）",
-          "種族": "ツチガミ/ロスト・クルセイダー"
-        }
-      ],
-      "id": "dm26ex4-097",
-      "imageBackUrl": "",
-      "imageEdition": "dm26ex4-097",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/canonical/498860bdf413ae673a29496c419b646c509bed481c192cde5a6e14df27a54f85.jpg",
-      "imageUrls": [
-        "../assets/canonical/498860bdf413ae673a29496c419b646c509bed481c192cde5a6e14df27a54f85.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "クサビタケノヌシ",
-      "officialFaceNames": [
-        "クサビタケノヌシ"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex4-097.jpg"
-      ],
-      "officialPacks": [
-        "DM26EX4 97/99"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex4-097"
     },
     "クサビナメコノヌシ": {
       "canonicalCardId": "dm_dm26ex4-070",
@@ -4537,48 +4545,6 @@
       "offName": "ジ・エンド・オブ・エックス",
       "sourceType": "official",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=promoy14-055"
-    },
-    "スイトン・クロウラー": {
-      "canonicalCardId": "dm_dm26rp1-SEC019",
-      "faceNames": [
-        "スイトン・クロウラー"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "Shin “JASON” Nagasawa",
-          "カードの種類": "クリーチャー",
-          "コスト": "4",
-          "パワー": "4000",
-          "フレーバー": "欲のおもむくままに大地を喰らっている。……と思わせるところまでが裏斬隠の戦略だった。",
-          "マナ": "1",
-          "レアリティ": "U",
-          "文明": "水",
-          "特殊能力": "ウラ・ニンジャ・ストライク４（水）\nブロッカー\nジャストダイバー",
-          "種族": "アースイーター/オリジン/シノビ"
-        }
-      ],
-      "id": "dm26rp1-SEC019",
-      "imageBackUrl": "",
-      "imageEdition": "dm26rp1-SEC019",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/canonical/e9e250ac7bb02f32c77319758bf1d62da6afead8d531ded1e347a485342f9e1a.jpg",
-      "imageUrls": [
-        "../assets/canonical/e9e250ac7bb02f32c77319758bf1d62da6afead8d531ded1e347a485342f9e1a.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "スイトン・クロウラー",
-      "officialFaceNames": [
-        "スイトン・クロウラー"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26rp1-SEC019.jpg"
-      ],
-      "officialPacks": [
-        "DM26RP1 ㊙19/㊙24"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26rp1-SEC019"
     },
     "スケルトン・バイス": {
       "canonicalCardId": "dm_dm08-014",
@@ -5910,6 +5876,52 @@
       ],
       "sourceType": "official",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp05-s09"
+    },
+    "ハニー＝マーガニー／「こっちは甘いぞー」": {
+      "canonicalCardId": "dm_dm23rp3-050",
+      "faceNames": [
+        "ハニー＝マーガニー",
+        "「こっちは甘いぞー」"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "Miyamoto Satoru",
+          "カードの種類": "クリーチャー",
+          "コスト": "2",
+          "パワー": "2000",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "闇",
+          "特殊能力": "アビスラッシュ：このクリーチャーを自分の墓地から召喚してもよい。そうしたら、このターン、このクリーチャーはプレイヤーを攻撃でき、ターンの終わりに山札の下に置かれる。",
+          "種族": "アビスロイヤル"
+        },
+        {
+          "イラストレーター": "Miyamoto Satoru",
+          "カードの種類": "呪文",
+          "コスト": "2",
+          "パワー": "",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "自然",
+          "特殊能力": "S・トリガー\n自分の山札の上から３枚を表向きにする。その中からクリーチャーを１体手札に加え、残りを墓地に置く。",
+          "種族": "アビスへの誘い"
+        }
+      ],
+      "id": "dm23rp3-050",
+      "imageBackUrl": "",
+      "imageEdition": "dm23rp3-050",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/542cae93d91afd2e24f3d225273fa9bb7bfb332766352d6c0b611fb76ec36cb9.jpg",
+      "imageUrls": [
+        "../assets/canonical/542cae93d91afd2e24f3d225273fa9bb7bfb332766352d6c0b611fb76ec36cb9.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "ハニー＝マーガニー / 「こっちは甘いぞー」",
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp3-050"
     },
     "ハンプティ・ルピア": {
       "canonicalCardId": "dm_dm24ex3-td14",
@@ -7287,48 +7299,6 @@
       "img2": 0,
       "offName": "ホーガン・ブラスター",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmbd18-012"
-    },
-    "ボイル・チャージャー": {
-      "canonicalCardId": "dm_dm26ex3-097",
-      "faceNames": [
-        "ボイル・チャージャー"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "Plott",
-          "カードの種類": "呪文",
-          "コスト": "3",
-          "パワー": "",
-          "フレーバー": "でもギャイが思ってるより怖い人じゃないかもよ？ドラゴンだとしても助けてくれたんだし",
-          "マナ": "1",
-          "レアリティ": "C",
-          "文明": "火",
-          "特殊能力": "バトルゾーンにある相手の、コスト２以下のカードを１枚選び、破壊する。\nチャージャー（この呪文を唱えた後、墓地のかわりにマナゾーンに置く）",
-          "種族": ""
-        }
-      ],
-      "id": "dm26ex3-097",
-      "imageBackUrl": "",
-      "imageEdition": "dm26ex3-097",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/canonical/0033c608c1f90a7c4543ad03b2e134001a5d9fdfca6adb938a54f0cd6b099c88.jpg",
-      "imageUrls": [
-        "../assets/canonical/0033c608c1f90a7c4543ad03b2e134001a5d9fdfca6adb938a54f0cd6b099c88.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "ボイル・チャージャー",
-      "officialFaceNames": [
-        "ボイル・チャージャー"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex3-097.jpg"
-      ],
-      "officialPacks": [
-        "DM26EX3 97/100"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex3-097"
     },
     "ボルシャック・カモン・ピッピー": {
       "canonicalCardId": "dm_dm25ex4-019",
@@ -8981,48 +8951,6 @@
         "https://dm.takaratomy.co.jp/product/dm26rp4/"
       ]
     },
-    "伊達人形ナスロスチャ": {
-      "canonicalCardId": "dm_dm22ex2-058",
-      "faceNames": [
-        "伊達人形ナスロスチャ"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "nuisuke",
-          "カードの種類": "クリーチャー",
-          "コスト": "3",
-          "パワー": "4000",
-          "フレーバー": "邪眼財閥の始祖、キング・ロマノフは煉獄に「マッド・ロック・チェスター」と共に封じられたのち、自身の声を聞くことができるものに「ロマノフ」の名を与え、邪眼財閥への影響力を持ち続けた。 — ミスティ・レポート 第十九章『邪眼一族について』より",
-          "マナ": "1",
-          "レアリティ": "C",
-          "文明": "闇",
-          "特殊能力": "このクリーチャーが出た時、自分の山札を見て、その中からカードを１枚墓地に置く。その後、自分の山札をシャッフルする。",
-          "種族": "デスパペット"
-        }
-      ],
-      "id": "dm22ex2-058",
-      "imageBackUrl": "",
-      "imageEdition": "dm22ex2-058",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dm22ex2-058.jpg",
-      "imageUrls": [
-        "../assets/dm/dm22ex2-058.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "伊達人形ナスロスチャ",
-      "officialFaceNames": [
-        "伊達人形ナスロスチャ"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm22ex2-058.jpg"
-      ],
-      "officialPacks": [
-        "DM22EX2 58/75"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex2-058"
-    },
     "侵革目 パラスラプト": {
       "canonicalCardId": "dm_dmr20-008",
       "faceNames": [
@@ -9441,6 +9369,63 @@
       "offName": "光開の精霊サイフォゲート",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25bd2-009"
     },
+    "全員集合！アクア・三兄弟 / 超次元ジェイシーエイ・ホール": {
+      "canonicalCardId": "dm_dm25ex4-T01",
+      "collectorNumber": "T1/T30",
+      "faceNames": [
+        "全員集合！アクア・三兄弟",
+        "超次元ジェイシーエイ・ホール"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "Taro Yamazaki",
+          "カードの種類": "クリーチャー",
+          "コスト": "3",
+          "パワー": "3000",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "r",
+          "文明": "水",
+          "特殊能力": "相手のターンに、相手のクリーチャーがコストを支払わずに出た時、そのクリーチャーを持ち主の手札に戻してもよい。",
+          "種族": "リキッド・ピープル/ハンター"
+        },
+        {
+          "イラストレーター": "Taro Yamazaki",
+          "カードの種類": "呪文",
+          "コスト": "7",
+          "パワー": "",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "r",
+          "文明": "水",
+          "特殊能力": "S・トリガー\nカードを２枚引き、自分の手札を１枚山札の下に置く。\n水のコスト７以下のサイキック・クリーチャーを１体、自分の超次元ゾーンから出す。",
+          "種族": ""
+        }
+      ],
+      "id": "dm25ex4-T01",
+      "imageBackUrl": "",
+      "imageEdition": "dm25ex4-T01",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/1ea72899a12925e9ba2cc96e1385b5e60dbdfff75dbbe9e3e43cb6ffb2ebedc0.jpg",
+      "imageUrls": [
+        "../assets/canonical/1ea72899a12925e9ba2cc96e1385b5e60dbdfff75dbbe9e3e43cb6ffb2ebedc0.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "全員集合！アクア・三兄弟 / 超次元ジェイシーエイ・ホール",
+      "officialFaceNames": [
+        "全員集合！アクア・三兄弟",
+        "超次元ジェイシーエイ・ホール"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex4-T01a.jpg"
+      ],
+      "officialPacks": [
+        "DM25EX4 T1/T30"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex4-T01"
+    },
     "全能ゼンノー": {
       "canonicalCardId": "dm_dmex07-001",
       "faceNames": [
@@ -9517,6 +9502,39 @@
       "img2": 0,
       "offName": "八頭竜 ACE-Yamata / 神秘の宝剣",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm22ex1-033"
+    },
+    "再誕の社": {
+      "canonicalCardId": "dm_dm36-069",
+      "faceNames": [
+        "再誕の社"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "kou1",
+          "カードの種類": "呪文",
+          "コスト": "3",
+          "パワー": "",
+          "フレーバー": "安らかな眠りにつくのだ！",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "自然",
+          "特殊能力": "カードを２枚まで、自分の墓地からマナゾーンに置く。",
+          "種族": ""
+        }
+      ],
+      "id": "dm36-069",
+      "imageBackUrl": "",
+      "imageEdition": "dm36-069",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/9d2cb6027e670793c1796c4f4b14fd618d723bf12907c5078e35f5a59cb6bc44.jpg",
+      "imageUrls": [
+        "../assets/canonical/9d2cb6027e670793c1796c4f4b14fd618d723bf12907c5078e35f5a59cb6bc44.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "再誕の社",
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm36-069"
     },
     "冥土人形クリン・ラビィ": {
       "canonicalCardId": "dm_dm26ex1-N017",
@@ -11056,6 +11074,49 @@
       "offName": "地龍神の魔陣",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25sp2-016"
     },
+    "堕呪 エアヴォ": {
+      "canonicalCardId": "dm_dm26sd1-d008",
+      "collectorNumber": "8/13",
+      "faceNames": [
+        "堕呪 エアヴォ"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "HIRO”WO”NORI",
+          "カードの種類": "呪文",
+          "コスト": "4",
+          "パワー": "",
+          "フレーバー": "S・トリガーは防御の要！相手のまだ攻撃していないクリーチャーを手札に戻して、次のターンに逆転だ!!",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "水",
+          "特殊能力": "S・トリガー（このカードを自分のシールドゾーンから手札に加える時、コストを支払わずにすぐ実行してもよい）\nバトルゾーンにあるコスト７以下のカードを１枚選び、持ち主の手札に戻す。",
+          "種族": "魔導具"
+        }
+      ],
+      "id": "dm26sd1-d008",
+      "imageBackUrl": "",
+      "imageEdition": "dm26sd1-d008",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/5b05b96aef8f620749748439a04879c969f5b91980f250de2a0da27692612157.jpg",
+      "imageUrls": [
+        "../assets/canonical/5b05b96aef8f620749748439a04879c969f5b91980f250de2a0da27692612157.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "堕呪 エアヴォ",
+      "officialFaceNames": [
+        "堕呪 エアヴォ"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26sd1-d008.jpg"
+      ],
+      "officialPacks": [
+        "DM26SD1 8/13"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26sd1-d008"
+    },
     "境界主クゥオーン・ゲルド": {
       "canonicalCardId": "dm_unreleased-69ea9b4143385e",
       "compositeSet": true,
@@ -12451,6 +12512,49 @@
       "offName": "忍蛇の聖沌 c0br4",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25sd1-007"
     },
+    "怨念怪人ギャスカ": {
+      "canonicalCardId": "dm_dm25ex2-Cho043",
+      "collectorNumber": "超43/超50",
+      "faceNames": [
+        "怨念怪人ギャスカ"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "Yocky",
+          "カードの種類": "クリーチャー",
+          "コスト": "1",
+          "パワー": "4000",
+          "フレーバー": "怨念こそが邪道だ。",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "闇",
+          "特殊能力": "このクリーチャーが出た時、自分の手札をすべて捨てる。",
+          "種族": "デビルマスク"
+        }
+      ],
+      "id": "dm25ex2-Cho043",
+      "imageBackUrl": "",
+      "imageEdition": "dm25ex2-Cho043",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/b8cbb49d2ed622093a65dfca804ba1fc1cde02cef1b4225d4947d75679c665ca.jpg",
+      "imageUrls": [
+        "../assets/canonical/b8cbb49d2ed622093a65dfca804ba1fc1cde02cef1b4225d4947d75679c665ca.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "怨念怪人ギャスカ",
+      "officialFaceNames": [
+        "怨念怪人ギャスカ"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex2-Cho043.jpg"
+      ],
+      "officialPacks": [
+        "DM25EX2 超43/超50"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-Cho043"
+    },
     "悪名き侵略 レッドアウト": {
       "canonicalCardId": "dm_dm25ex2-007",
       "faceNames": [
@@ -12620,38 +12724,6 @@
       "img2": 0,
       "offName": "我竜塔第七層 ハッスル・キャッスル",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26rp1-047"
-    },
-    "我竜塔第三層 超鯱城": {
-      "canonicalCardId": "dm_dm26rp1-072",
-      "faceNames": [
-        "我竜塔第三層 超鯱城"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "AI NANAHIRA",
-          "カードの種類": "G城",
-          "コスト": "2",
-          "パワー": "",
-          "フレーバー": "我竜塔の第三層。そこは激情なる「S」の領域。「R」と「S」の同時攻撃に戦士は心身ともにすべてを奪われて敗北するしかない。",
-          "マナ": "1",
-          "レアリティ": "c",
-          "文明": "火",
-          "特殊能力": "（G城は実行したら、表向きでシールド化される。このカードが表向きで自分のシールドゾーンを離れる時、かわりに墓地に置く）\n相手のマナゾーンにあるカードの枚数よりコストが大きい相手のクリーチャーが出た時、そのクリーチャーを破壊する。",
-          "種族": ""
-        }
-      ],
-      "id": "dm26rp1-072",
-      "imageBackUrl": "",
-      "imageEdition": "dm26rp1-072",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dm26rp1-072.jpg",
-      "imageUrls": [
-        "../assets/dm/dm26rp1-072.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "我竜塔第三層 超鯱城",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26rp1-072"
     },
     "戦略の芸術家、バンキッシュ": {
       "canonicalCardId": "dm_dm25ex4-SPR02",
@@ -14224,6 +14296,39 @@
       "offName": "機術士ディール / 「本日のラッキーナンバー！」",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm22bd2-011"
     },
+    "次世代龍覇 Q.E.Deux": {
+      "canonicalCardId": "dm_dm25ex2-042",
+      "faceNames": [
+        "次世代龍覇 Q.E.Deux"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "Adachi Yosuke",
+          "カードの種類": "クリーチャー",
+          "コスト": "7",
+          "パワー": "4000",
+          "フレーバー": "我が名はQ.E.Deux。Q.E.D.の意志を継ぐ者。 ー 次世代龍覇 Q.E.Deux",
+          "マナ": "1",
+          "レアリティ": "r",
+          "文明": "水",
+          "特殊能力": "S・トリガー\nこのクリーチャーが出た時、相手のエレメントを１つ選び、持ち主の手札に戻す。\nこのクリーチャーが出た時、自分のマナゾーンにあるカードと同じ文明を持つ、コスト４以下のドラグハート・ウエポンを１つ、自分の超次元ゾーンから出し、このクリーチャーに装備する。",
+          "種族": "クリスタル・コマンド・ドラゴン/リキッド・ピープル閃/ドラグナー"
+        }
+      ],
+      "id": "dm25ex2-042",
+      "imageBackUrl": "",
+      "imageEdition": "dm25ex2-042",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/c7e663d4cb32e861ca5b408d802f891a2272da23beb0aaad013df3340b69e654.jpg",
+      "imageUrls": [
+        "../assets/canonical/c7e663d4cb32e861ca5b408d802f891a2272da23beb0aaad013df3340b69e654.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "次世代龍覇 Q.E.Deux",
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-042"
+    },
     "次元の嵐 スコーラー": {
       "canonicalCardId": "dm_dm22rp1-TR3",
       "faceNames": [
@@ -14393,6 +14498,49 @@
       "img2": 0,
       "offName": "死神XENARCH・ハンド",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm23rp2x-019"
+    },
+    "死神術士デスマーチ": {
+      "canonicalCardId": "dm_dmex16-079",
+      "collectorNumber": "79/100",
+      "faceNames": [
+        "死神術士デスマーチ"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "MATSUMOTO EIGHT",
+          "カードの種類": "進化クリーチャー",
+          "コスト": "1",
+          "パワー": "1000",
+          "フレーバー": "超強いけど、赤ん坊だからまだまだ伸びしろのあるジョージ。そんなジョージの将来性が連続進化戦略として今蘇る！",
+          "マナ": "1",
+          "レアリティ": "u",
+          "文明": "闇",
+          "特殊能力": "ブロッカー（このクリーチャーをタップして、相手クリーチャーの攻撃先をこのクリーチャーに変更してもよい）\n墓地進化：闇のクリーチャーを１体自分の墓地から選び、このクリーチャーをその上に重ねつつ出す。\nこのクリーチャーがバトルする時、そのバトルの終わりまで、バトルしている相手クリーチャーのパワーを－4000する。（パワー０以下のクリーチャーは破壊される）",
+          "種族": "デスパペット"
+        }
+      ],
+      "id": "dmex16-079",
+      "imageBackUrl": "",
+      "imageEdition": "dmex16-079",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/d9e5a8f59891e6dc609969eb9a5e1e2a486a0ffdebb019f6e78b062e3f3eddf3.jpg",
+      "imageUrls": [
+        "../assets/canonical/d9e5a8f59891e6dc609969eb9a5e1e2a486a0ffdebb019f6e78b062e3f3eddf3.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "死神術士デスマーチ",
+      "officialFaceNames": [
+        "死神術士デスマーチ"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmex16-079.jpg"
+      ],
+      "officialPacks": [
+        "DMEX16 79/100"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmex16-079"
     },
     "死罪 デ墓スマーチ": {
       "canonicalCardId": "dm_dm26ex4-090",
@@ -15556,6 +15704,39 @@
       "offName": "爆勇王剣 ラッシュ・ギガハート / 龍覇合体 モルトWORLD",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-055"
     },
+    "爆炎龍覇 モルトSAGA": {
+      "canonicalCardId": "dm_dm22bd1-010",
+      "faceNames": [
+        "爆炎龍覇 モルトSAGA"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "akagi",
+          "カードの種類": "クリーチャー",
+          "コスト": "8",
+          "パワー": "10000",
+          "フレーバー": "",
+          "マナ": "1",
+          "レアリティ": "-",
+          "文明": "火",
+          "特殊能力": "W・ブレイカー\nスピードアタッカー\n同じ名前のウエポンを２枚以上、このクリーチャーに装備できない。\nこのクリーチャーが出た時、火のドラグハートを、コストの合計が自分のマナゾーンにあるドラゴンの数以下になるように好きな数選び、自分の超次元ゾーンから選んで出す。（それがウエポンであれば、このクリーチャーに装備して出す）\nマナ武装７：このクリーチャーが攻撃する時、自分のマナゾーンに火のカードが７枚以上あれば、その攻撃の終わりに、自分のドラグハートをすべてクリーチャー側に裏返し、アンタップする。",
+          "種族": "ガイアール・コマンド・ドラゴン/ヒューマノイド爆/ドラグナー"
+        }
+      ],
+      "id": "dm22bd1-010",
+      "imageBackUrl": "",
+      "imageEdition": "dm22bd1-010",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/1b54451d9567fb8f92482d55d53bd989619e3b20418fd4f066e8dcb9e0012046.jpg",
+      "imageUrls": [
+        "../assets/canonical/1b54451d9567fb8f92482d55d53bd989619e3b20418fd4f066e8dcb9e0012046.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "爆炎龍覇 モルトSAGA",
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm22bd1-010"
+    },
     "爆熱剣 バトライ刃": {
       "canonicalCardId": "dm_dmx18-001",
       "faceNames": [
@@ -15940,48 +16121,6 @@
       ],
       "sourceType": "official",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-100"
-    },
-    "王道ダチ ケントナーク": {
-      "canonicalCardId": "dm_dm25ex2-084",
-      "faceNames": [
-        "王道ダチ ケントナーク"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "500siki",
-          "カードの種類": "クリーチャー",
-          "コスト": "4",
-          "パワー": "4000",
-          "フレーバー": "モモキングの強さは王道だケーン！ ー 王道ダチ ケントナーク",
-          "マナ": "1",
-          "レアリティ": "U",
-          "文明": "火/自然",
-          "特殊能力": "スピードアタッカー（このクリーチャーは召喚酔いしない）\nこのクリーチャーが出た時、自分のマナゾーンにあるカードを４枚アンタップする。",
-          "種族": "ジョーカーズ/チーム切札"
-        }
-      ],
-      "id": "dm25ex2-084",
-      "imageBackUrl": "",
-      "imageEdition": "dm25ex2-084",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/canonical/232f09ffeabb4ef04ba0a6a864e5d0e724a8dcc4bfd42dc44f1cb395f2d0e6e9.jpg",
-      "imageUrls": [
-        "../assets/canonical/232f09ffeabb4ef04ba0a6a864e5d0e724a8dcc4bfd42dc44f1cb395f2d0e6e9.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "王道ダチ ケントナーク",
-      "officialFaceNames": [
-        "王道ダチ ケントナーク"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm25ex2-084.jpg"
-      ],
-      "officialPacks": [
-        "DM25EX2 84/105"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex2-084"
     },
     "理想と平和の決断": {
       "canonicalCardId": "dm_dm26rp3-SP001",
@@ -16440,90 +16579,6 @@
       "img2": 0,
       "offName": "瞬閃と疾駆と双撃の決断",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm23sd3-002"
-    },
-    "知識と流転と時空の決断": {
-      "canonicalCardId": "dm_dmrp10-s05",
-      "faceNames": [
-        "知識と流転と時空の決断"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "akagi",
-          "カードの種類": "呪文",
-          "コスト": "4",
-          "パワー": "",
-          "フレーバー": "",
-          "マナ": "1",
-          "レアリティ": "sr",
-          "文明": "水",
-          "特殊能力": "自分の墓地に呪文が４枚以上あり、この呪文が自分のシールドゾーンにあれば、この呪文に「S・トリガー」を与える。\n次の中から２回選ぶ。（同じものを選んでもよい）\n\n　▶カードを１枚引く。　\n\n　▶GR召喚する。\n\n　▶相手のクリーチャーを１体選び、持ち主の手札に戻す。",
-          "種族": ""
-        }
-      ],
-      "id": "dmrp10-s05",
-      "imageBackUrl": "",
-      "imageEdition": "dmrp10-s05",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dmrp10-s05.jpg",
-      "imageUrls": [
-        "../assets/dm/dmrp10-s05.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "知識と流転と時空の決断",
-      "officialFaceNames": [
-        "知識と流転と時空の決断"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dmrp21-SP2.jpg"
-      ],
-      "officialPacks": [
-        "DMRP21 SP2/SP5"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmrp21-SP2"
-    },
-    "砕慄接続 グレイトフル・ベン": {
-      "canonicalCardId": "dm_dmrp18-s09",
-      "faceNames": [
-        "砕慄接続 グレイトフル・ベン"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "KISUKE",
-          "カードの種類": "クリーチャー",
-          "コスト": "8",
-          "パワー": "13000",
-          "フレーバー": "運命の鐘は鳴った。大地崩壊の旋律とともに。",
-          "マナ": "1",
-          "レアリティ": "sr",
-          "文明": "光/闇/自然",
-          "特殊能力": "EXライフ（このクリーチャーを出す時、自分の山札の上から１枚目をシールド化する。このクリーチャーが離れる時、かわりにそのシールドを墓地に置く）\n\n ブロッカー\nT・ブレイカー\nこのクリーチャーが出た時、自分の墓地のカードをすべて、タップしてマナゾーンに置いてもよい。\n各ターンに一度、クリーチャーを１体、自分のマナゾーンから召喚してもよい。それがディスタスならコストを支払わずに召喚する。",
-          "種族": "ディスペクター/キング・コマンド・ドラゴン/ガイア・コマンド"
-        }
-      ],
-      "id": "dmrp18-s09",
-      "imageBackUrl": "",
-      "imageEdition": "dmrp18-s09",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dmrp18-s09.jpg",
-      "imageUrls": [
-        "../assets/dm/dmrp18-s09.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "砕慄接続 グレイトフル・ベン",
-      "officialFaceNames": [
-        "砕慄接続 グレイトフル・ベン"
-      ],
-      "officialImageUrls": [
-        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex3-023.jpg"
-      ],
-      "officialPacks": [
-        "DM26EX3 23/100"
-      ],
-      "sourceType": "official",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex3-023"
     },
     "破壊の儀": {
       "canonicalCardId": "dm_dmrp12-mz4",
@@ -17253,38 +17308,6 @@
       "img2": 1,
       "offName": "紅蓮の怒 鬼流院 刃 / バンカラ大親分 メンチ斬ルゾウ",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dmx06-v01"
-    },
-    "終斗の閃き マトリクス": {
-      "canonicalCardId": "dm_dm23ex3-037",
-      "faceNames": [
-        "終斗の閃き マトリクス"
-      ],
-      "faces": [
-        {
-          "イラストレーター": "neko61",
-          "カードの種類": "クリーチャー",
-          "コスト": "4",
-          "パワー": "3000",
-          "フレーバー": "なぁ、リローデッド……俺たちはなんのために生きているんだ？ 　— 終斗の閃き マトリクス",
-          "マナ": "1",
-          "レアリティ": "u",
-          "文明": "水",
-          "特殊能力": "このクリーチャーが出た時、コスト３以下の呪文を１枚、自分の手札または墓地からコストを支払わずに唱えてもよい。\n各ターンの終わりに、このターン、自分が呪文を唱えていたら、自分のマナゾーンのカードを１枚、裏向きにしてもよい。（マナゾーンにある裏向きのカードは、マナの数字が１の無色カードとして扱う。その持ち主はそれをいつでも見てもよい）",
-          "種族": "オラクル・セレス/マジック・コマンド"
-        }
-      ],
-      "id": "dm23ex3-037",
-      "imageBackUrl": "",
-      "imageEdition": "dm23ex3-037",
-      "imageSource": "cube-builder",
-      "imageUrl": "../assets/dm/dm23ex3-037.jpg",
-      "imageUrls": [
-        "../assets/dm/dm23ex3-037.jpg"
-      ],
-      "img": 1,
-      "img2": 0,
-      "offName": "終斗の閃き マトリクス",
-      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm23ex3-037"
     },
     "終末の時計 ザ・クロック": {
       "canonicalCardId": "dm_dmr09-021",
@@ -22423,6 +22446,49 @@
       "offName": "龍素記号ｗD サイクルペディア",
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm24ex4-018"
     },
+    "龍脈術 落城の計": {
+      "canonicalCardId": "dm_dm26ex3-096",
+      "collectorNumber": "96/100",
+      "faceNames": [
+        "龍脈術 落城の計"
+      ],
+      "faces": [
+        {
+          "イラストレーター": "Miyamoto Satoru",
+          "カードの種類": "呪文",
+          "コスト": "3",
+          "パワー": "",
+          "フレーバー": "ふー、いっぱい遊んだばい！ — 蒼斬しのぶ",
+          "マナ": "1",
+          "レアリティ": "c",
+          "文明": "水",
+          "特殊能力": "S・トリガー（このカードを自分のシールドゾーンから手札に加える時、コストを支払わずにすぐ実行してもよい）\nバトルゾーンにあるコスト６以下のカードを１枚選び、持ち主の手札に戻す。",
+          "種族": ""
+        }
+      ],
+      "id": "dm26ex3-096",
+      "imageBackUrl": "",
+      "imageEdition": "dm26ex3-096",
+      "imageSource": "cube-builder",
+      "imageUrl": "../assets/canonical/f57161e63b970f3e662fecac54739f9895007c8ebb06db46a2473064a5d07af0.jpg",
+      "imageUrls": [
+        "../assets/canonical/f57161e63b970f3e662fecac54739f9895007c8ebb06db46a2473064a5d07af0.jpg"
+      ],
+      "img": 1,
+      "img2": 0,
+      "offName": "龍脈術 落城の計",
+      "officialFaceNames": [
+        "龍脈術 落城の計"
+      ],
+      "officialImageUrls": [
+        "https://dm.takaratomy.co.jp/wp-content/card/cardimage/dm26ex3-096.jpg"
+      ],
+      "officialPacks": [
+        "DM26EX3 96/100"
+      ],
+      "sourceType": "official",
+      "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm26ex3-096"
+    },
     "龍装者 バルチュリス": {
       "canonicalCardId": "dm_dm24ex4-pr032",
       "faceNames": [
@@ -22658,8 +22724,8 @@
       "sourceUrl": "https://dm.takaratomy.co.jp/card/detail/?id=dm25ex3-rp1Sec07"
     }
   },
-  "packSize": 24,
-  "packsPerPlayer": 3,
+  "packSize": 18,
+  "packsPerPlayer": 4,
   "rows": [
     {
       "color": "01. C",
@@ -23244,9 +23310,9 @@
     },
     {
       "color": "03. U",
-      "cost": "02",
+      "cost": "03",
       "deck": "1.メイン",
-      "name": "エメラル",
+      "name": "全員集合！アクア・三兄弟 / 超次元ジェイシーエイ・ホール",
       "type": "01.クリーチャー"
     },
     {
@@ -23372,8 +23438,8 @@
       "color": "03. U",
       "cost": "04",
       "deck": "1.メイン",
-      "name": "スイトン・クロウラー",
-      "type": "01.クリーチャー"
+      "name": "堕呪 エアヴォ",
+      "type": "02.呪文"
     },
     {
       "color": "03. U",
@@ -23391,9 +23457,9 @@
     },
     {
       "color": "03. U",
-      "cost": "04",
+      "cost": "07",
       "deck": "1.メイン",
-      "name": "終斗の閃き マトリクス",
+      "name": "次世代龍覇 Q.E.Deux",
       "type": "01.クリーチャー"
     },
     {
@@ -23629,9 +23695,9 @@
     },
     {
       "color": "03. U",
-      "cost": "04",
+      "cost": "03",
       "deck": "1.メイン",
-      "name": "知識と流転と時空の決断",
+      "name": "龍脈術 落城の計",
       "type": "02.呪文"
     },
     {
@@ -23769,9 +23835,9 @@
     },
     {
       "color": "04. B",
-      "cost": "03",
+      "cost": "01",
       "deck": "1.メイン",
-      "name": "伊達人形ナスロスチャ",
+      "name": "怨念怪人ギャスカ",
       "type": "01.クリーチャー"
     },
     {
@@ -23881,9 +23947,9 @@
     },
     {
       "color": "04. B",
-      "cost": "06",
+      "cost": "01",
       "deck": "1.メイン",
-      "name": "S級不死 デッドゾーン",
+      "name": "死神術士デスマーチ",
       "type": "01.クリーチャー"
     },
     {
@@ -24651,10 +24717,10 @@
     },
     {
       "color": "05. R",
-      "cost": "03",
+      "cost": "08",
       "deck": "1.メイン",
-      "name": "ボイル・チャージャー",
-      "type": "02.呪文"
+      "name": "爆炎龍覇 モルトSAGA",
+      "type": "01.クリーチャー"
     },
     {
       "color": "05. R",
@@ -24679,10 +24745,10 @@
     },
     {
       "color": "05. R",
-      "cost": "02",
+      "cost": "07",
       "deck": "1.メイン",
-      "name": "我竜塔第三層 超鯱城",
-      "type": "04.城"
+      "name": "カツラデランス / 「アフロ行きま～す!!」",
+      "type": "01.クリーチャー"
     },
     {
       "color": "06. G",
@@ -24807,8 +24873,8 @@
       "color": "06. G",
       "cost": "03",
       "deck": "1.メイン",
-      "name": "クサビタケノヌシ",
-      "type": "01.クリーチャー"
+      "name": "再誕の社",
+      "type": "02.呪文"
     },
     {
       "color": "06. G",
@@ -25378,10 +25444,10 @@
       "type": "01.クリーチャー"
     },
     {
-      "color": "10. RG",
-      "cost": "04",
+      "color": "07. WU",
+      "cost": "07",
       "deck": "1.メイン",
-      "name": "王道ダチ ケントナーク",
+      "name": "アクア・スペルブルー / インビンシブル・オーラ",
       "type": "01.クリーチャー"
     },
     {
@@ -25987,10 +26053,10 @@
       "type": "01.クリーチャー"
     },
     {
-      "color": "24. WBG",
-      "cost": "08",
+      "color": "14. BG",
+      "cost": "02",
       "deck": "1.メイン",
-      "name": "砕慄接続 グレイトフル・ベン",
+      "name": "ハニー＝マーガニー／「こっちは甘いぞー」",
       "type": "01.クリーチャー"
     },
     {
@@ -26862,5 +26928,5 @@
       "type": "01.クリーチャー"
     }
   ],
-  "updated": "2026年12月24日"
+  "updated": "2026年12月25日"
 }
